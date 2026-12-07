@@ -29,10 +29,10 @@ export const LANGUAGES = {
 
 export const ROLES = ['Assassin', 'Fighter', 'Mage', 'Marksman', 'Support', 'Tank'];
 
-// "#/champion/Aatrox" -> { page: 'champion', id: 'Aatrox' }
+// "#/champion/Aatrox/builds" -> { page: 'champion', id: 'Aatrox', tab: 'builds' }
 export function parseRoute(hash) {
-  const [, page = '', id = ''] = hash.replace(/^#/, '').split('/');
-  return { page, id: decodeURIComponent(id) };
+  const [, page = '', id = '', tab = ''] = hash.replace(/^#/, '').split('/');
+  return { page, id: decodeURIComponent(id), tab };
 }
 
 export function filterChamps(champs, query, role) {

@@ -34,9 +34,10 @@ test('matchSpotlights maps champion ids to their newest spotlight video', () => 
 });
 
 test('parseRoute', () => {
-  assert.deepEqual(parseRoute(''), { page: '', id: '' });
-  assert.deepEqual(parseRoute('#/contact'), { page: 'contact', id: '' });
-  assert.deepEqual(parseRoute('#/champion/MonkeyKing'), { page: 'champion', id: 'MonkeyKing' });
+  assert.deepEqual(parseRoute(''), { page: '', id: '', tab: '' });
+  assert.deepEqual(parseRoute('#/contact'), { page: 'contact', id: '', tab: '' });
+  assert.deepEqual(parseRoute('#/champion/MonkeyKing'), { page: 'champion', id: 'MonkeyKing', tab: '' });
+  assert.deepEqual(parseRoute('#/champion/Ahri/builds'), { page: 'champion', id: 'Ahri', tab: 'builds' });
 });
 
 test('filterChamps matches name or id, and role', () => {

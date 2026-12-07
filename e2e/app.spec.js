@@ -152,3 +152,74 @@ test('page changes skip the view transition under reduced motion', async ({ page
   await expect(page.getByRole('heading', { level: 1, name: 'Got an idea?' })).toBeVisible();
   expect(await page.evaluate(() => window.viewTransitions)).toBe(0);
 });
+
+const BUILDS = {
+  patch: '16.23',
+  generatedAt: '2026-12-07T04:00:00Z',
+  region: 'EUW',
+  queue: 'Ranked Solo/Duo, Master+',
+  games: 4000,
+  champions: {
+    Ahri: {
+      MIDDLE: {
+        games: 100,
+        wins: 54,
+        items: [
+          { id: 6655, games: 80, wins: 44 },
+          { id: 3089, games: 60, wins: 33 },
+          { id: 3157, games: 40, wins: 20 },
+        ],
+        boots: { id: 3020, games: 70, wins: 38 },
+        runes: { keystone: 8112, secondary: 8300, games: 75, wins: 41 },
+        spells: { ids: [4, 14], games: 90, wins: 49 },
+      },
+      UTILITY: {
+        games: 30,
+        wins: 12,
+        items: [{ id: 3157, games: 20, wins: 8 }],
+        boots: null,
+        runes: { keystone: 8112, secondary: 8300, games: 30, wins: 12 },
+        spells: { ids: [4, 3], games: 30, wins: 12 },
+      },
+    },
+  },
+};
+
+async function stubBuilds(page) {
+  await page.route('**/builds.json', (route) => route.fulfill({ json: BUILDS }));
+}
+
+test('builds tab shows the most played role, and role chips switch it', async ({ page }) => {
+  await stubBuilds(page);
+  await page.goto('./#/champion/Ahri');
+  await page.getByRole('link', { name: 'Builds', exact: true }).click();
+  await expect(page).toHaveURL(/#\/champion\/Ahri\/builds$/);
+  await expect(page.getByRole('link', { name: 'Builds', exact: true })).toHaveAttribute('aria-current', 'page');
+
+  const roles = page.getByRole('group', { name: 'Roles' });
+  await expect(roles.getByRole('button', { name: 'Mid' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByText('100 games')).toBeVisible();
+  await expect(page.getByText("Rabadon's Deathcap")).toBeVisible();
+  await expect(page.getByText('Electrocute')).toBeVisible();
+  await expect(page.getByText('Flash')).toBeVisible();
+
+  await roles.getByRole('button', { name: 'Support' }).click();
+  await expect(page.getByText('30 games')).toBeVisible();
+  await expect(page.getByText("Rabadon's Deathcap")).toHaveCount(0);
+
+  await page.goBack();
+  await expect(page.getByRole('heading', { level: 2, name: 'Lore' })).toBeVisible();
+});
+
+test('builds tab deep link shows an empty state when a champion has no data', async ({ page }) => {
+  await stubBuilds(page);
+  await page.goto('./#/champion/Garen/builds');
+  await expect(page.getByRole('heading', { level: 1, name: 'Garen' })).toBeVisible();
+  await expect(page.getByText('Not enough Master+ games for Garen on patch 16.23 yet.')).toBeVisible();
+});
+
+test('builds tab explains when the builds file has not been generated', async ({ page }) => {
+  await page.route('**/builds.json', (route) => route.fulfill({ status: 404, body: 'Not found' }));
+  await page.goto('./#/champion/Ahri/builds');
+  await expect(page.getByText('Builds are not available yet.')).toBeVisible();
+});
