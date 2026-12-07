@@ -54,8 +54,8 @@ export default function Contact() {
           {status === 'sending' ? 'Sending…' : 'Send your idea'}
         </button>
         <p role="status" className="form-status">
-          {status === 'sent' && 'Thanks! Your idea has been sent.'}
-          {status === 'error' && 'Sorry, that did not send. Please try again later.'}
+          {status === 'sent' && <span>Thanks! Your idea has been sent.</span>}
+          {status === 'error' && <span>Sorry, that did not send. Please try again later.</span>}
         </p>
       </form>
     </section>
