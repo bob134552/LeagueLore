@@ -9,8 +9,10 @@ const STATS = [
   ['difficulty', 'Difficulty'],
 ];
 const KEYS = ['Q', 'W', 'E', 'R'];
+const ROLE_LABELS = { TOP: 'Top', JUNGLE: 'Jungle', MIDDLE: 'Mid', BOTTOM: 'Bot', UTILITY: 'Support' };
+const percent = (part, whole) => `${Math.round((part / whole) * 100)}%`;
 
-export default function Champion({ id, patch, lang }) {
+export default function Champion({ id, patch, lang, tab }) {
   const [champ, setChamp] = useState(null);
   const [error, setError] = useState(null);
   const [skin, setSkin] = useState(0);
@@ -82,74 +84,85 @@ export default function Champion({ id, patch, lang }) {
         </div>
       )}
 
-      <section className="section">
-        <div className="container lore">
-          <div className="lore-text">
-            <h2>Lore</h2>
-            <p>{champ.lore}</p>
-          </div>
-          <aside className="facts">
-            <div>
-              <h3>Role</h3>
-              <p>{champ.tags.join(', ')}</p>
-            </div>
-            <div>
-              <h3>Stats</h3>
-              <dl className="stats">
-                {STATS.map(([k, label]) => (
-                  <div key={k} className={`stat stat-${k}`}>
-                    <dt>{label}</dt>
-                    <dd>
-                      <meter min="0" max="10" value={champ.info[k]} />
-                      <span>{champ.info[k]}/10</span>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </aside>
-        </div>
-      </section>
+      <nav className="container tabs" aria-label="Champion sections">
+        <a href={`#/champion/${id}`} aria-current={tab !== 'builds' ? 'page' : undefined}>Overview</a>
+        <a href={`#/champion/${id}/builds`} aria-current={tab === 'builds' ? 'page' : undefined}>Builds</a>
+      </nav>
 
-      <section className="section">
-        <div className="container abilities-wrap">
-          <h2>Abilities</h2>
-          <ul className="abilities">
-            {abilities.map((a) => (
-              <li key={a.key}>
-                <img src={`${DD}/cdn/${patch}/img/${a.img}`} alt="" width="64" height="64" />
+      {tab === 'builds' ? (
+        <Builds id={id} name={champ.name} patch={patch} lang={lang} />
+      ) : (
+        <>
+          <section className="section">
+            <div className="container lore">
+              <div className="lore-text">
+                <h2>Lore</h2>
+                <p>{champ.lore}</p>
+              </div>
+              <aside className="facts">
                 <div>
-                  <h3>
-                    <span className="key">{a.key}</span> {a.name}
-                  </h3>
-                  <p>{plainText(a.text)}</p>
+                  <h3>Role</h3>
+                  <p>{champ.tags.join(', ')}</p>
                 </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+                <div>
+                  <h3>Stats</h3>
+                  <dl className="stats">
+                    {STATS.map(([k, label]) => (
+                      <div key={k} className={`stat stat-${k}`}>
+                        <dt>{label}</dt>
+                        <dd>
+                          <meter min="0" max="10" value={champ.info[k]} />
+                          <span>{champ.info[k]}/10</span>
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
+              </aside>
+            </div>
+          </section>
 
-      {(champ.allytips.length > 0 || champ.enemytips.length > 0) && (
-        <section className="section">
-          <div className="container tips">
-            {champ.allytips.length > 0 && (
-              <div>
-                <h2>Playing as {champ.name}</h2>
-                <ul>{champ.allytips.map((t) => <li key={t}>{t}</li>)}</ul>
+          <section className="section">
+            <div className="container abilities-wrap">
+              <h2>Abilities</h2>
+              <ul className="abilities">
+                {abilities.map((a) => (
+                  <li key={a.key}>
+                    <img src={`${DD}/cdn/${patch}/img/${a.img}`} alt="" width="64" height="64" />
+                    <div>
+                      <h3>
+                        <span className="key">{a.key}</span> {a.name}
+                      </h3>
+                      <p>{plainText(a.text)}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+
+          {(champ.allytips.length > 0 || champ.enemytips.length > 0) && (
+            <section className="section">
+              <div className="container tips">
+                {champ.allytips.length > 0 && (
+                  <div>
+                    <h2>Playing as {champ.name}</h2>
+                    <ul>{champ.allytips.map((t) => <li key={t}>{t}</li>)}</ul>
+                  </div>
+                )}
+                {champ.enemytips.length > 0 && (
+                  <div>
+                    <h2>Playing against {champ.name}</h2>
+                    <ul>{champ.enemytips.map((t) => <li key={t}>{t}</li>)}</ul>
+                  </div>
+                )}
               </div>
-            )}
-            {champ.enemytips.length > 0 && (
-              <div>
-                <h2>Playing against {champ.name}</h2>
-                <ul>{champ.enemytips.map((t) => <li key={t}>{t}</li>)}</ul>
-              </div>
-            )}
-          </div>
-        </section>
+            </section>
+          )}
+
+          {spotlights[id] && <Spotlight name={champ.name} video={spotlights[id]} />}
+        </>
       )}
-
-      {spotlights[id] && <Spotlight name={champ.name} video={spotlights[id]} />}
     </article>
   );
 }
@@ -168,6 +181,118 @@ function Spotlight({ name, video }) {
             allowFullScreen
           />
         </div>
+      </div>
+    </section>
+  );
+}
+
+// Rune trees and their runes by id, with full icon URLs.
+function indexRunes(trees) {
+  const runes = {};
+  for (const tree of trees) {
+    runes[tree.id] = { name: tree.name, icon: `${DD}/cdn/img/${tree.icon}` };
+    for (const slot of tree.slots) for (const r of slot.runes) runes[r.id] = { name: r.name, icon: `${DD}/cdn/img/${r.icon}` };
+  }
+  return runes;
+}
+
+function Builds({ id, name, patch, lang }) {
+  const [data, setData] = useState(null);
+  const [error, setError] = useState(null);
+  const [role, setRole] = useState(null);
+
+  useEffect(() => {
+    Promise.all([
+      getJSON(`${import.meta.env.BASE_URL}builds.json`),
+      getJSON(`${DD}/cdn/${patch}/data/${lang}/item.json`),
+      getJSON(`${DD}/cdn/${patch}/data/${lang}/runesReforged.json`),
+      getJSON(`${DD}/cdn/${patch}/data/${lang}/summoner.json`),
+    ]).then(([builds, items, runeTrees, spells]) => {
+      const spellsByKey = Object.fromEntries(Object.values(spells.data).map((s) => [s.key, s]));
+      setData({ builds, items: items.data, runes: indexRunes(runeTrees), spells: spellsByKey });
+    }, setError);
+  }, [patch, lang]);
+
+  if (error) return <p className="status">Builds are not available yet.</p>;
+  if (!data) return <p className="status">Loading builds…</p>;
+
+  const byRole = data.builds.champions[id];
+  if (!byRole) {
+    return <p className="status">Not enough Master+ games for {name} on patch {data.builds.patch} yet.</p>;
+  }
+  const roles = Object.keys(ROLE_LABELS).filter((r) => byRole[r]);
+  const mostPlayed = roles.reduce((a, b) => (byRole[b].games > byRole[a].games ? b : a));
+  const shown = role && byRole[role] ? role : mostPlayed;
+  const build = byRole[shown];
+  const itemName = (itemId) => data.items[itemId]?.name ?? `Item ${itemId}`;
+  const itemIcon = (itemId) => `${DD}/cdn/${patch}/img/item/${itemId}.png`;
+  const rates = (pick) => `${percent(pick.games, build.games)} pick · ${percent(pick.wins, pick.games)} win`;
+
+  return (
+    <section className="section">
+      <div className="container builds">
+        <div className="builds-head">
+          <h2>Builds</h2>
+          <p className="builds-meta">
+            {build.games} games · {percent(build.wins, build.games)} win rate · Patch {data.builds.patch},{' '}
+            {data.builds.region} {data.builds.queue}
+          </p>
+          <div className="roles" role="group" aria-label="Roles">
+            {roles.map((r) => (
+              <button key={r} type="button" className="chip" aria-pressed={r === shown} onClick={() => setRole(r)}>
+                {ROLE_LABELS[r]}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="builds-main">
+          <h3>Core items</h3>
+          <ul className="build-items">
+            {build.items.map((item) => (
+              <li key={item.id}>
+                <img src={itemIcon(item.id)} alt="" width="48" height="48" />
+                <div>
+                  <p className="build-name">{itemName(item.id)}</p>
+                  <p className="build-rate">{rates(item)}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <aside className="facts">
+          {build.boots && (
+            <div>
+              <h3>Boots</h3>
+              <p className="pick">
+                <img src={itemIcon(build.boots.id)} alt="" width="32" height="32" />
+                {itemName(build.boots.id)}
+              </p>
+              <p className="build-rate">{rates(build.boots)}</p>
+            </div>
+          )}
+          <div>
+            <h3>Runes</h3>
+            {[build.runes.keystone, build.runes.secondary].map((runeId) => (
+              <p key={runeId} className="pick">
+                <img src={data.runes[runeId]?.icon} alt="" width="32" height="32" />
+                {data.runes[runeId]?.name}
+              </p>
+            ))}
+            <p className="build-rate">{rates(build.runes)}</p>
+          </div>
+          <div>
+            <h3>Summoner spells</h3>
+            {build.spells.ids.map((spellId) => (
+              <p key={spellId} className="pick">
+                <img src={`${DD}/cdn/${patch}/img/spell/${data.spells[spellId]?.image.full}`} alt="" width="32" height="32" />
+                {data.spells[spellId]?.name}
+              </p>
+            ))}
+            <p className="build-rate">{rates(build.spells)}</p>
+          </div>
+        </aside>
       </div>
     </section>
   );

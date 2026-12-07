@@ -15,10 +15,15 @@ export default function App() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
+    let last = parseRoute(location.hash);
     const onHash = () => {
+      const next = parseRoute(location.hash);
+      // Switching tabs on the same champion keeps the scroll position.
+      const samePage = next.page === last.page && next.id === last.id;
+      last = next;
       const update = () => {
-        setRoute(parseRoute(location.hash));
-        window.scrollTo(0, 0);
+        setRoute(next);
+        if (!samePage) window.scrollTo(0, 0);
       };
       // Crossfade pages where the browser supports it; otherwise switch instantly.
       if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) update();
@@ -38,7 +43,7 @@ export default function App() {
   if (error) page = <p className="status">Could not reach Riot’s Data Dragon: {error.message}</p>;
   else if (!patch) page = <p className="status">Loading…</p>;
   else if (route.page === 'champion')
-    page = <Champion key={`${route.id}-${lang}`} id={route.id} patch={patch} lang={lang} />;
+    page = <Champion key={`${route.id}-${lang}`} id={route.id} tab={route.tab} patch={patch} lang={lang} />;
   else if (route.page === 'contact') page = <Contact />;
   else page = <Home patch={patch} lang={lang} />;
 

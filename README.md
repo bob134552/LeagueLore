@@ -16,6 +16,7 @@ Originally built in 2020 as my Code Institute Milestone Project 2 (Interactive F
 - **24 languages** from Riot's Data Dragon. Your choice is saved in `localStorage`.
 - **Always current.** The site reads the latest patch from Data Dragon on load, so new champions appear without code changes.
 - **Champion spotlight video** from the official League of Legends YouTube channel (video IDs are stored in `src/spotlights.json`, so no API key ships with the site).
+- **Champion builds** per role: the most common items, boots, runes and summoner spells in EUW Master+ ranked games, refreshed daily from the Riot API. See [docs/champion-builds.md](docs/champion-builds.md).
 - **Contact form** that sends ideas through EmailJS.
 
 ## What changed in the rebuild
@@ -48,6 +49,7 @@ npm test         # unit tests for routing, search and text helpers
 npm run e2e      # Playwright end-to-end tests (desktop and mobile Chrome)
 npm run build    # production build in dist/
 npm run spotlights  # refresh src/spotlights.json (needs YT_API_KEY in .env.local)
+npm run builds      # refresh public/builds.json (needs Python and RIOT_API_KEY in .env.local)
 ```
 
 Spotlight videos come from `src/spotlights.json`, which is committed. To refresh it (for example after a new champion), copy `.env.example` to `.env.local`, set `YT_API_KEY`, run `npm run spotlights` and commit the result. The key is only used by that script; restrict it in Google Cloud Console to the YouTube Data API. See [docs/youtube-spotlight.md](docs/youtube-spotlight.md).
@@ -58,7 +60,7 @@ Pushing to `main` runs `.github/workflows/deploy.yml`, which runs the unit and P
 
 One-time setup:
 
-In **Settings → Pages**, set **Source** to **GitHub Actions**. No secrets are needed.
+In **Settings → Pages**, set **Source** to **GitHub Actions**. For champion builds, add a `RIOT_API_KEY` secret (a Riot personal API key) and allow read and write in **Settings → Actions → General → Workflow permissions**; `.github/workflows/builds.yml` then refreshes `public/builds.json` daily.
 
 ## Design
 
