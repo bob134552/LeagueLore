@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { DD, LANGUAGES, getJSON, parseRoute } from './lib.js';
 import Home from './Home.jsx';
 import Champion from './Champion.jsx';
@@ -15,8 +16,13 @@ export default function App() {
 
   useEffect(() => {
     const onHash = () => {
-      setRoute(parseRoute(location.hash));
-      window.scrollTo(0, 0);
+      const update = () => {
+        setRoute(parseRoute(location.hash));
+        window.scrollTo(0, 0);
+      };
+      // Crossfade pages where the browser supports it; otherwise switch instantly.
+      if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) update();
+      else document.startViewTransition(() => flushSync(update));
     };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);

@@ -14,6 +14,8 @@ export default function Champion({ id, patch, lang }) {
   const [champ, setChamp] = useState(null);
   const [error, setError] = useState(null);
   const [skin, setSkin] = useState(0);
+  // The previous splash stays underneath until the new one has faded in.
+  const [underSrc, setUnderSrc] = useState(null);
 
   useEffect(() => {
     getJSON(`${DD}/cdn/${patch}/data/${lang}/champion/${encodeURIComponent(id)}.json`).then(
@@ -38,17 +40,26 @@ export default function Champion({ id, patch, lang }) {
   ];
   const skins = realSkins(champ.skins);
   const current = skins[skin];
+  const splashSrc = `${DD}/cdn/img/champion/splash/${id}_${current.num}.jpg`;
+  const showLoaded = (e) => e.currentTarget.classList.add('is-loaded');
 
   return (
     <article className="champion">
       <header className="poster">
+        {underSrc && underSrc !== splashSrc && (
+          <img className="poster-art poster-under" src={underSrc} alt="" width="1215" height="717" />
+        )}
         <img
-          className="poster-art"
-          src={`${DD}/cdn/img/champion/splash/${id}_${current.num}.jpg`}
+          key={splashSrc}
+          className="poster-art poster-fade keep-motion"
+          src={splashSrc}
           alt={`${champ.name} splash art`}
           width="1215"
           height="717"
           fetchPriority="high"
+          onLoad={showLoaded}
+          onError={showLoaded}
+          onTransitionEnd={() => setUnderSrc(splashSrc)}
         />
         <div className="container">
           <a href="#/" className="back">All champions</a>
