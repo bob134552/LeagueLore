@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test src/",
+    "test": "node --test \"src/**/*.test.js\"",
     "e2e": "playwright test",
     "spotlights": "node --env-file-if-exists=.env.local scripts/spotlights.mjs"
   },
