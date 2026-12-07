@@ -32,10 +32,12 @@ export default function Contact() {
 
   return (
     <section className="container contact">
-      <img src={heimer} alt="" />
-      <form onSubmit={onSubmit}>
+      <div className="contact-intro">
         <h1>Got an idea?</h1>
-        <p>Let us know what you'd like to see on League Lore.</p>
+        <p className="lead">Let us know what you’d like to see on League Lore.</p>
+        <img src={heimer} alt="" width="640" height="360" />
+      </div>
+      <form onSubmit={onSubmit}>
         <label>
           Name
           <input name="name" autoComplete="name" required />
@@ -48,7 +50,7 @@ export default function Contact() {
           Your idea
           <textarea name="idea" rows="5" required />
         </label>
-        <button type="submit" disabled={status === 'sending'}>
+        <button type="submit" className="btn" disabled={status === 'sending'} aria-busy={status === 'sending'}>
           {status === 'sending' ? 'Sending…' : 'Send your idea'}
         </button>
         <p role="status" className="form-status">

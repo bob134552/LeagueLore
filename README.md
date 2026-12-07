@@ -15,7 +15,7 @@ Originally built in 2020 as my Code Institute Milestone Project 2 (Interactive F
 - **Shareable links.** Each champion has its own URL, such as `#/champion/Aatrox`, and the browser back button works.
 - **24 languages** from Riot's Data Dragon. Your choice is saved in `localStorage`.
 - **Always current.** The site reads the latest patch from Data Dragon on load, so new champions appear without code changes.
-- **Champion spotlight video** from the official League of Legends YouTube channel (optional; needs an API key).
+- **Champion spotlight video** from the official League of Legends YouTube channel (video IDs are stored in `src/spotlights.json`, so no API key ships with the site).
 - **Contact form** that sends ideas through EmailJS.
 
 ## What changed in the rebuild
@@ -28,7 +28,7 @@ Originally built in 2020 as my Code Institute Milestone Project 2 (Interactive F
 | Pagination on small screens only | Responsive CSS grid with search and role filters |
 | `http://` asset URLs | `https://` throughout |
 | Vietnamese used `vn_VN` (broken) | `vi_VN` |
-| YouTube API key in source | Key read from an env var at build time |
+| YouTube API key in source, one search per page view | Video IDs built once into `src/spotlights.json`; no key in the site |
 | No Riot disclaimer | Riot's required legal notice in the footer |
 
 ## Tech
@@ -47,18 +47,18 @@ npm run dev      # http://localhost:5173/LeagueLore/
 npm test         # unit tests for routing, search and text helpers
 npm run e2e      # Playwright end-to-end tests (desktop and mobile Chrome)
 npm run build    # production build in dist/
+npm run spotlights  # refresh src/spotlights.json (needs YT_API_KEY in .env.local)
 ```
 
-To show spotlight videos, copy `.env.example` to `.env.local` and set `VITE_YT_API_KEY`. The key ends up in the public JavaScript bundle, so restrict it in Google Cloud Console to HTTP referrers (`localhost:5173/*` and `bob134552.github.io/*`) and to the YouTube Data API only.
+Spotlight videos come from `src/spotlights.json`, which is committed. To refresh it (for example after a new champion), copy `.env.example` to `.env.local`, set `YT_API_KEY`, run `npm run spotlights` and commit the result. The key is only used by that script; restrict it in Google Cloud Console to the YouTube Data API. See [docs/youtube-spotlight.md](docs/youtube-spotlight.md).
 
 ## Deployment
 
-Pushing to `master` runs `.github/workflows/deploy.yml`, which runs the unit and Playwright tests, builds the site and publishes it to GitHub Pages.
+Pushing to `main` runs `.github/workflows/deploy.yml`, which runs the unit and Playwright tests, builds the site and publishes it to GitHub Pages.
 
 One-time setup:
 
-1. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-2. Optional: in **Settings → Secrets and variables → Actions**, add a `YT_API_KEY` secret for spotlight videos.
+In **Settings → Pages**, set **Source** to **GitHub Actions**. No secrets are needed.
 
 ## Design
 

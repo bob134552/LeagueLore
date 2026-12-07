@@ -44,6 +44,26 @@ export function filterChamps(champs, query, role) {
   );
 }
 
+// Chromas are recolours listed with a parentSkin (which can be 0) and have no splash art of their own.
+export const realSkins = (skins) => skins.filter((s) => !('parentSkin' in s));
+
+// videos: newest first, as the channel's uploads playlist lists them, so a rework's spotlight wins.
+export function matchSpotlights(videos, champs) {
+  // Titles vary: "Ahri: Champion Spotlight", "Kai’Sa Champion Spotlight", "Quinn and Valor: Champion Spotlight".
+  const clean = (text) => text.toLowerCase().replace(/’/g, "'");
+  const spotlights = videos
+    .map((v) => ({ id: v.id, title: clean(v.title.split('|')[0]) }))
+    .filter((v) => v.title.includes('champion spotlight'));
+  const map = {};
+  for (const { id, name } of champs) {
+    const prefix = clean(name);
+    // The name must end at a word boundary, so "Vi" does not match "Viktor".
+    const video = spotlights.find((v) => v.title.startsWith(prefix) && !/[a-z0-9]/.test(v.title[prefix.length] ?? ''));
+    if (video) map[id] = video.id;
+  }
+  return map;
+}
+
 // Riot descriptions hold markup like <br> and <magicDamage>; render them as plain text.
 export const plainText = (html = '') =>
   html.replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]*>/g, '').trim();

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { DD, getJSON, plainText } from './lib.js';
+import { DD, getJSON, plainText, realSkins } from './lib.js';
+import spotlights from './spotlights.json';
 
 const STATS = [
   ['attack', 'Attack'],
@@ -8,8 +9,6 @@ const STATS = [
   ['difficulty', 'Difficulty'],
 ];
 const KEYS = ['Q', 'W', 'E', 'R'];
-const YT_KEY = import.meta.env.VITE_YT_API_KEY;
-const LOL_CHANNEL = 'UC2t5bjwHdUX4vM2g8TRDq5g';
 
 export default function Champion({ id, patch, lang }) {
   const [champ, setChamp] = useState(null);
@@ -37,131 +36,127 @@ export default function Champion({ id, patch, lang }) {
     { key: 'Passive', name: champ.passive.name, text: champ.passive.description, img: `passive/${champ.passive.image.full}` },
     ...champ.spells.map((s, i) => ({ key: KEYS[i], name: s.name, text: s.description, img: `spell/${s.image.full}` })),
   ];
-  const current = champ.skins[skin];
+  const skins = realSkins(champ.skins);
+  const current = skins[skin];
 
   return (
-    <article className="container champion">
-      <a href="#/" className="back">← All champions</a>
-
-      <figure className="splash">
+    <article className="champion">
+      <header className="poster">
         <img
+          className="poster-art"
           src={`${DD}/cdn/img/champion/splash/${id}_${current.num}.jpg`}
           alt={`${champ.name} splash art`}
           width="1215"
           height="717"
           fetchPriority="high"
         />
-        <figcaption>
+        <div className="container">
+          <a href="#/" className="back">All champions</a>
           <h1>{champ.name}</h1>
-          <p className="title">{champ.title}</p>
-        </figcaption>
-      </figure>
+          <p className="lead">{champ.title}</p>
+        </div>
+      </header>
 
-      {champ.skins.length > 1 && (
-        <div className="skins" role="group" aria-label="Skins">
-          {champ.skins.map((s, i) => (
-            <button key={s.num} type="button" aria-pressed={skin === i} onClick={() => setSkin(i)}>
-              {s.num === 0 ? champ.name : s.name}
-            </button>
-          ))}
+      {skins.length > 1 && (
+        <div className="skins-band">
+          <div className="container">
+            <div className="skins" role="group" aria-label="Skins">
+              {skins.map((s, i) => (
+                <button key={s.num} type="button" className="chip" aria-pressed={skin === i} onClick={() => setSkin(i)}>
+                  {s.num === 0 ? champ.name : s.name}
+                </button>
+              ))}
+            </div>
+          </div>
         </div>
       )}
 
-      <div className="columns">
-        <section>
-          <h2>Lore</h2>
-          <p>{champ.lore}</p>
-        </section>
+      <section className="section">
+        <div className="container lore">
+          <div className="lore-text">
+            <h2>Lore</h2>
+            <p>{champ.lore}</p>
+          </div>
+          <aside className="facts">
+            <div>
+              <h3>Role</h3>
+              <p>{champ.tags.join(', ')}</p>
+            </div>
+            <div>
+              <h3>Stats</h3>
+              <dl className="stats">
+                {STATS.map(([k, label]) => (
+                  <div key={k} className={`stat stat-${k}`}>
+                    <dt>{label}</dt>
+                    <dd>
+                      <meter min="0" max="10" value={champ.info[k]} />
+                      <span>{champ.info[k]}/10</span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </section>
 
-        <aside>
-          <h2>Role</h2>
-          <p>{champ.tags.join(', ')}</p>
-          <h2>Stats</h2>
-          <dl className="stats">
-            {STATS.map(([k, label]) => (
-              <div key={k} className={`stat stat-${k}`}>
-                <dt>{label}</dt>
-                <dd>
-                  <meter min="0" max="10" value={champ.info[k]} />
-                  <span>{champ.info[k]}/10</span>
-                </dd>
-              </div>
+      <section className="section">
+        <div className="container abilities-wrap">
+          <h2>Abilities</h2>
+          <ul className="abilities">
+            {abilities.map((a) => (
+              <li key={a.key}>
+                <img src={`${DD}/cdn/${patch}/img/${a.img}`} alt="" width="64" height="64" />
+                <div>
+                  <h3>
+                    <span className="key">{a.key}</span> {a.name}
+                  </h3>
+                  <p>{plainText(a.text)}</p>
+                </div>
+              </li>
             ))}
-          </dl>
-        </aside>
-      </div>
-
-      <section>
-        <h2>Abilities</h2>
-        <ul className="abilities">
-          {abilities.map((a) => (
-            <li key={a.key}>
-              <img src={`${DD}/cdn/${patch}/img/${a.img}`} alt="" width="64" height="64" />
-              <div>
-                <h3>
-                  <span className="key">{a.key}</span> {a.name}
-                </h3>
-                <p>{plainText(a.text)}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
+          </ul>
+        </div>
       </section>
 
       {(champ.allytips.length > 0 || champ.enemytips.length > 0) && (
-        <div className="columns tips">
-          {champ.allytips.length > 0 && (
-            <section>
-              <h2>Playing as {champ.name}</h2>
-              <ul>{champ.allytips.map((t) => <li key={t}>{t}</li>)}</ul>
-            </section>
-          )}
-          {champ.enemytips.length > 0 && (
-            <section>
-              <h2>Playing against {champ.name}</h2>
-              <ul>{champ.enemytips.map((t) => <li key={t}>{t}</li>)}</ul>
-            </section>
-          )}
-        </div>
+        <section className="section">
+          <div className="container tips">
+            {champ.allytips.length > 0 && (
+              <div>
+                <h2>Playing as {champ.name}</h2>
+                <ul>{champ.allytips.map((t) => <li key={t}>{t}</li>)}</ul>
+              </div>
+            )}
+            {champ.enemytips.length > 0 && (
+              <div>
+                <h2>Playing against {champ.name}</h2>
+                <ul>{champ.enemytips.map((t) => <li key={t}>{t}</li>)}</ul>
+              </div>
+            )}
+          </div>
+        </section>
       )}
 
-      {YT_KEY && <Spotlight name={champ.name} />}
+      {spotlights[id] && <Spotlight name={champ.name} video={spotlights[id]} />}
     </article>
   );
 }
 
-function Spotlight({ name }) {
-  const [video, setVideo] = useState(null);
-
-  useEffect(() => {
-    const params = new URLSearchParams({
-      part: 'snippet',
-      maxResults: '1',
-      channelId: LOL_CHANNEL,
-      q: `${name} champion spotlight`,
-      key: YT_KEY,
-    });
-    getJSON(`https://www.googleapis.com/youtube/v3/search?${params}`).then(
-      (d) => {
-        const item = d.items?.[0];
-        // Only show it if YouTube returned this champion's video, not a near match.
-        if (item?.snippet.title.includes(name)) setVideo(item.id.videoId);
-      },
-      () => {}, // Quota or key errors just hide the video.
-    );
-  }, [name]);
-
-  if (!video) return null;
+function Spotlight({ name, video }) {
   return (
-    <section>
-      <h2>{name} Champion Spotlight</h2>
-      <div className="video">
-        <iframe
-          src={`https://www.youtube-nocookie.com/embed/${video}`}
-          title={`${name} Champion Spotlight`}
-          allow="encrypted-media; picture-in-picture"
-          allowFullScreen
-        />
+    <section className="section">
+      <div className="container">
+        <h2>{name} Champion Spotlight</h2>
+        <div className="video">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${video}`}
+            title={`${name} Champion Spotlight`}
+            loading="lazy"
+            allow="encrypted-media; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
       </div>
     </section>
   );

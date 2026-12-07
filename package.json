@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "node --test src/",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "spotlights": "node --env-file-if-exists=.env.local scripts/spotlights.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^5.0.3",
