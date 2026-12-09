@@ -54,6 +54,8 @@ def aggregate(participants, item_data, champion_ids, min_games=20):
         "items": Counter(), "item_wins": Counter(),
         "boots": Counter(), "boot_wins": Counter(),
         "runes": Counter(), "rune_wins": Counter(),
+        "rune_rows": defaultdict(lambda: [Counter(), Counter(), Counter()]),
+        "rune_pairs": defaultdict(Counter),
         "spells": Counter(), "spell_wins": Counter(),
     })
     for player in participants:
@@ -77,9 +79,14 @@ def aggregate(participants, item_data, champion_ids, min_games=20):
             entry["boot_wins"][boot] += won
 
         primary, secondary = player["perks"]["styles"][:2]
-        runes = (primary["selections"][0]["perk"], secondary["style"])
+        keystone, *minors = (selection["perk"] for selection in primary["selections"])
+        runes = (primary["style"], keystone, secondary["style"])
         entry["runes"][runes] += 1
         entry["rune_wins"][runes] += won
+        for row, perk in zip(entry["rune_rows"][runes], minors):
+            row[perk] += 1
+        pair = tuple(sorted(selection["perk"] for selection in secondary["selections"]))
+        entry["rune_pairs"][runes][pair] += 1
 
         spells = tuple(sorted((player["summoner1Id"], player["summoner2Id"])))
         entry["spells"][spells] += 1
@@ -88,8 +95,20 @@ def aggregate(participants, item_data, champion_ids, min_games=20):
     def by_id(item_id):
         return {"id": item_id}
 
-    def by_runes(runes):
-        return {"keystone": runes[0], "secondary": runes[1]}
+    def rune_page(entry):
+        # The most common keystone and secondary tree, filled in with the most common
+        # pick per row among those games, so votes are not split across full pages.
+        (runes, games), = entry["runes"].most_common(1)
+        primary, keystone, secondary = runes
+        return {
+            "primary": primary,
+            "keystone": keystone,
+            "primaryRunes": [row.most_common(1)[0][0] for row in entry["rune_rows"][runes] if row],
+            "secondary": secondary,
+            "secondaryRunes": list(entry["rune_pairs"][runes].most_common(1)[0][0]),
+            "games": games,
+            "wins": entry["rune_wins"][runes],
+        }
 
     def by_spells(spells):
         return {"ids": list(spells)}
@@ -104,7 +123,7 @@ def aggregate(participants, item_data, champion_ids, min_games=20):
             "wins": entry["wins"],
             "items": _top(entry["items"], entry["item_wins"], 6, by_id),
             "boots": top_boots[0] if top_boots else None,
-            "runes": _top(entry["runes"], entry["rune_wins"], 1, by_runes)[0],
+            "runes": rune_page(entry),
             "spells": _top(entry["spells"], entry["spell_wins"], 1, by_spells)[0],
         }
     return dict(result)

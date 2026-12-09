@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { DD, getJSON, plainText, realSkins } from './lib.js';
 import spotlights from './spotlights.json';
 
@@ -186,14 +186,51 @@ function Spotlight({ name, video }) {
   );
 }
 
-// Rune trees and their runes by id, with full icon URLs.
-function indexRunes(trees) {
-  const runes = {};
-  for (const tree of trees) {
-    runes[tree.id] = { name: tree.name, icon: `${DD}/cdn/img/${tree.icon}` };
-    for (const slot of tree.slots) for (const r of slot.runes) runes[r.id] = { name: r.name, icon: `${DD}/cdn/img/${r.icon}` };
-  }
-  return runes;
+const runeIcon = (path) => `${DD}/cdn/img/${path}`;
+
+// One rune tree laid out like the in-game page: every rune in each row, with the picked ones lit.
+function RuneTree({ tree, rows, picked }) {
+  return (
+    <div className="rune-tree">
+      <p className="rune-tree-name">
+        <img src={runeIcon(tree.icon)} alt="" width="24" height="24" />
+        {tree.name}
+      </p>
+      {rows.map((slot) => (
+        <ul key={slot.runes[0].id} className={slot === tree.slots[0] ? 'rune-row keystones' : 'rune-row'}>
+          {slot.runes.map((rune) => {
+            const isPicked = picked.has(rune.id);
+            const tip = (
+              <>
+                <strong>{rune.name}</strong>
+                {'\n'}
+                {plainText(rune.shortDesc)}
+              </>
+            );
+            return (
+              <Tipped key={rune.id} tip={tip} className={isPicked ? 'is-picked' : undefined}>
+                <img src={runeIcon(rune.icon)} alt={isPicked ? `${rune.name} (picked)` : rune.name} width="44" height="44" />
+              </Tipped>
+            );
+          })}
+        </ul>
+      ))}
+    </div>
+  );
+}
+
+// A focusable element that shows `tip` on hover, keyboard focus or tap.
+function Tipped({ as: Tag = 'li', tip, className = '', children }) {
+  const tipId = useId();
+  if (!tip) return <Tag className={className}>{children}</Tag>;
+  return (
+    <Tag className={`${className} has-tip`.trim()} tabIndex={0} aria-describedby={tipId}>
+      {children}
+      <span role="tooltip" id={tipId} className="tip">
+        {tip}
+      </span>
+    </Tag>
+  );
 }
 
 function Builds({ id, name, patch, lang }) {
@@ -209,7 +246,7 @@ function Builds({ id, name, patch, lang }) {
       getJSON(`${DD}/cdn/${patch}/data/${lang}/summoner.json`),
     ]).then(([builds, items, runeTrees, spells]) => {
       const spellsByKey = Object.fromEntries(Object.values(spells.data).map((s) => [s.key, s]));
-      setData({ builds, items: items.data, runes: indexRunes(runeTrees), spells: spellsByKey });
+      setData({ builds, items: items.data, trees: runeTrees, spells: spellsByKey });
     }, setError);
   }, [patch, lang]);
 
@@ -226,6 +263,15 @@ function Builds({ id, name, patch, lang }) {
   const build = byRole[shown];
   const itemName = (itemId) => data.items[itemId]?.name ?? `Item ${itemId}`;
   const itemIcon = (itemId) => `${DD}/cdn/${patch}/img/item/${itemId}.png`;
+  const itemTip = (itemId) => {
+    const item = data.items[itemId];
+    return item && `${item.gold.total} gold\n\n${plainText(item.description)}`;
+  };
+  const { runes } = build;
+  // Files from before the full rune page was stored have only the keystone and secondary tree.
+  const picked = new Set([runes.keystone, ...(runes.primaryRunes ?? []), ...(runes.secondaryRunes ?? [])]);
+  const primaryTree = data.trees.find((tree) => tree.slots[0].runes.some((rune) => rune.id === runes.keystone));
+  const secondaryTree = data.trees.find((tree) => tree.id === runes.secondary);
   const rates = (pick) => `${percent(pick.games, build.games)} pick · ${percent(pick.wins, pick.games)} win`;
 
   return (
@@ -250,38 +296,37 @@ function Builds({ id, name, patch, lang }) {
           <h3>Core items</h3>
           <ul className="build-items">
             {build.items.map((item) => (
-              <li key={item.id}>
+              <Tipped key={item.id} tip={itemTip(item.id)}>
                 <img src={itemIcon(item.id)} alt="" width="48" height="48" />
                 <div>
                   <p className="build-name">{itemName(item.id)}</p>
                   <p className="build-rate">{rates(item)}</p>
                 </div>
-              </li>
+              </Tipped>
             ))}
           </ul>
+        </div>
+
+        <div className="build-runes">
+          <h3>Runes</h3>
+          <p className="build-rate">{rates(runes)}</p>
+          <div className="rune-trees">
+            {primaryTree && <RuneTree tree={primaryTree} rows={primaryTree.slots} picked={picked} />}
+            {secondaryTree && <RuneTree tree={secondaryTree} rows={secondaryTree.slots.slice(1)} picked={picked} />}
+          </div>
         </div>
 
         <aside className="facts">
           {build.boots && (
             <div>
               <h3>Boots</h3>
-              <p className="pick">
+              <Tipped as="p" className="pick" tip={itemTip(build.boots.id)}>
                 <img src={itemIcon(build.boots.id)} alt="" width="32" height="32" />
                 {itemName(build.boots.id)}
-              </p>
+              </Tipped>
               <p className="build-rate">{rates(build.boots)}</p>
             </div>
           )}
-          <div>
-            <h3>Runes</h3>
-            {[build.runes.keystone, build.runes.secondary].map((runeId) => (
-              <p key={runeId} className="pick">
-                <img src={data.runes[runeId]?.icon} alt="" width="32" height="32" />
-                {data.runes[runeId]?.name}
-              </p>
-            ))}
-            <p className="build-rate">{rates(build.runes)}</p>
-          </div>
           <div>
             <h3>Summoner spells</h3>
             {build.spells.ids.map((spellId) => (
