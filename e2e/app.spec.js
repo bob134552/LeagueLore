@@ -170,7 +170,15 @@ const BUILDS = {
           { id: 3157, games: 40, wins: 20 },
         ],
         boots: { id: 3020, games: 70, wins: 38 },
-        runes: { keystone: 8112, secondary: 8300, games: 75, wins: 41 },
+        runes: {
+          primary: 8100,
+          keystone: 8112,
+          primaryRunes: [8126, 8137, 8135],
+          secondary: 8200,
+          secondaryRunes: [8237, 8210],
+          games: 75,
+          wins: 41,
+        },
         spells: { ids: [4, 14], games: 90, wins: 49 },
       },
       UTILITY: {
@@ -200,7 +208,7 @@ test('builds tab shows the most played role, and role chips switch it', async ({
   await expect(roles.getByRole('button', { name: 'Mid' })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByText('100 games')).toBeVisible();
   await expect(page.getByText("Rabadon's Deathcap")).toBeVisible();
-  await expect(page.getByText('Electrocute')).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Electrocute (picked)' })).toBeVisible();
   await expect(page.getByText('Flash')).toBeVisible();
 
   await roles.getByRole('button', { name: 'Support' }).click();
@@ -209,6 +217,57 @@ test('builds tab shows the most played role, and role chips switch it', async ({
 
   await page.goBack();
   await expect(page.getByRole('heading', { level: 2, name: 'Lore' })).toBeVisible();
+});
+
+test('builds tab shows both rune trees like the in-game page, with the picks lit', async ({ page }) => {
+  await stubBuilds(page);
+  await page.goto('./#/champion/Ahri/builds');
+  const runes = page.locator('.build-runes');
+  await expect(runes.getByRole('heading', { name: 'Runes' })).toBeVisible();
+  await expect(runes.locator('.rune-tree-name')).toHaveText(['Domination', 'Sorcery']);
+  expect(await runes.locator('.is-picked img').evaluateAll((imgs) => imgs.map((img) => img.alt))).toEqual([
+    'Electrocute (picked)',
+    'Cheap Shot (picked)',
+    'Sixth Sense (picked)',
+    'Treasure Hunter (picked)',
+    'Transcendence (picked)',
+    'Scorch (picked)',
+  ]);
+  // Unpicked runes are shown too, and the secondary tree has no keystone row.
+  await expect(runes.getByRole('img', { name: 'Dark Harvest', exact: true })).toBeVisible();
+  await expect(runes.getByRole('img', { name: 'Celerity', exact: true })).toBeVisible();
+  await expect(runes.getByRole('img', { name: 'Summon Aery', exact: true })).toHaveCount(0);
+});
+
+test('builds tab falls back to the keystone tree for older data', async ({ page }) => {
+  await stubBuilds(page);
+  await page.goto('./#/champion/Ahri/builds');
+  await page.getByRole('group', { name: 'Roles' }).getByRole('button', { name: 'Support' }).click();
+  const runes = page.locator('.build-runes');
+  await expect(runes.locator('.rune-tree-name')).toHaveText(['Domination', 'Inspiration']);
+  expect(await runes.locator('.is-picked img').evaluateAll((imgs) => imgs.map((img) => img.alt))).toEqual([
+    'Electrocute (picked)',
+  ]);
+});
+
+test('hovering or focusing an item or rune shows its description', async ({ page }) => {
+  await stubBuilds(page);
+  await page.goto('./#/champion/Ahri/builds');
+
+  const deathcap = page.locator('.build-items li', { hasText: "Rabadon's Deathcap" });
+  const itemTip = page.getByRole('tooltip', { name: /Magical Opus/ });
+  await expect(itemTip).toBeHidden();
+  await deathcap.hover();
+  await expect(itemTip).toBeVisible();
+  await expect(itemTip).toContainText('130 Ability Power');
+  await expect(itemTip).toContainText('3500 gold');
+  await expect(deathcap).toHaveAttribute('aria-describedby', await itemTip.getAttribute('id'));
+
+  await page.mouse.move(0, 0);
+  await expect(itemTip).toBeHidden();
+  const electrocute = page.locator('.build-runes li').filter({ has: page.getByRole('img', { name: 'Electrocute (picked)' }) });
+  await electrocute.focus();
+  await expect(page.getByRole('tooltip', { name: /adaptive damage/ })).toBeVisible();
 });
 
 test('builds tab deep link shows an empty state when a champion has no data', async ({ page }) => {

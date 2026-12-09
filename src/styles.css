@@ -134,8 +134,27 @@ input:user-invalid, textarea:user-invalid { border-color: var(--color-error); }
 .builds-meta { color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .builds-head .roles { justify-content: flex-start; }
 .tabs + .section { padding-top: var(--space-2xl); }
-.builds-main { grid-column: 1 / span 7; }
-.builds-main h3, .facts h3 { font-size: var(--text-xl); }
+.builds-main { grid-column: 1 / span 4; }
+.build-runes { grid-column: 5 / span 4; }
+.build-runes > .build-rate { margin-top: var(--space-xs); }
+/* Rune trees, laid out like the in-game page: unpicked runes dimmed, picks lit with an accent ring. */
+.rune-trees { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: var(--space-lg); margin-top: var(--space-md); }
+.rune-tree { display: grid; gap: var(--space-xs); align-content: start; }
+.rune-tree-name { display: flex; align-items: center; gap: var(--space-xs); padding-bottom: var(--space-xs); border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.06em; }
+.rune-row { display: flex; justify-content: space-around; margin: 0; padding: var(--space-xs) 0; list-style: none; }
+.rune-row li { border-radius: 50%; }
+.rune-row img { display: block; width: 32px; height: 32px; border-radius: 50%; opacity: 0.35; filter: grayscale(1); transition: opacity var(--dur-micro) var(--ease-out), filter var(--dur-micro) var(--ease-out); }
+.rune-row.keystones img { width: 44px; height: 44px; }
+.rune-row li:hover img, .rune-row li:focus img { opacity: 0.75; filter: none; }
+.rune-row .is-picked img { opacity: 1; filter: none; box-shadow: 0 0 0 2px var(--color-accent); }
+.rune-row .tip { left: 50%; transform: translateX(-50%); }
+.tip strong { color: var(--color-ink); font-weight: 600; }
+/* Tooltips: shown on hover, focus and tap (tap focuses the row). */
+.has-tip { position: relative; cursor: help; }
+.has-tip:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.tip { position: absolute; z-index: 5; left: 0; bottom: calc(100% + var(--space-xs)); width: max-content; max-width: min(320px, 85vw); padding: var(--space-md); background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); color: var(--color-ink-2); font-size: var(--text-sm); line-height: 1.5; white-space: pre-line; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity var(--dur-micro) var(--ease-out), visibility 0s linear var(--dur-micro); }
+.has-tip:hover .tip, .has-tip:focus .tip { opacity: 1; visibility: visible; transition-delay: 0s; }
+.builds-main h3, .build-runes h3, .facts h3 { font-size: var(--text-xl); }
 .build-items { list-style: none; margin: var(--space-md) 0 0; padding: 0; }
 .build-items li { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: center; gap: var(--space-md); padding: var(--space-md) 0; border-top: var(--rule-hair) solid var(--color-rule); }
 .build-items li:last-child { border-bottom: var(--rule-hair) solid var(--color-rule); }
@@ -193,7 +212,7 @@ footer { margin-top: var(--section-gap); padding: var(--space-2xl) 0; background
 .footer-legal { grid-column: 8 / span 5; display: grid; gap: var(--space-sm); }
 
 @media (max-width: 60rem) {
-  .lore-text, .builds-main, .facts, .abilities-wrap > h2, .abilities, .contact-intro, .contact form, .footer-mark, .footer-links, .footer-legal { grid-column: 1 / -1; }
+  .lore-text, .builds-main, .build-runes, .facts, .abilities-wrap > h2, .abilities, .contact-intro, .contact form, .footer-mark, .footer-links, .footer-legal { grid-column: 1 / -1; }
   .abilities-wrap > h2 { position: static; }
   .tips { grid-template-columns: minmax(0, 1fr); }
   .roster-head { grid-template-columns: minmax(0, 1fr); }
