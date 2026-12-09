@@ -18,7 +18,17 @@ ITEM_DATA = {
 CHAMPION_IDS = {103: "Ahri", 86: "Garen"}
 
 
-def participant(champion_id, position, items, win=True, spells=(4, 14), keystone=8112, secondary=8300):
+def participant(
+    champion_id,
+    position,
+    items,
+    win=True,
+    spells=(4, 14),
+    keystone=8112,
+    secondary=8300,
+    minors=(8126, 8138, 8135),
+    secondary_runes=(8345, 8347),
+):
     slots = {f"item{slot}": item_id for slot, item_id in enumerate(list(items) + [0] * (7 - len(items)))}
     return {
         "championId": champion_id,
@@ -26,7 +36,12 @@ def participant(champion_id, position, items, win=True, spells=(4, 14), keystone
         "win": win,
         "summoner1Id": spells[0],
         "summoner2Id": spells[1],
-        "perks": {"styles": [{"style": 8100, "selections": [{"perk": keystone}]}, {"style": secondary}]},
+        "perks": {
+            "styles": [
+                {"style": 8100, "selections": [{"perk": perk} for perk in (keystone, *minors)]},
+                {"style": secondary, "selections": [{"perk": perk} for perk in secondary_runes]},
+            ]
+        },
         **slots,
     }
 
@@ -58,7 +73,31 @@ class AggregateTest(unittest.TestCase):
     def test_runes_take_the_most_common_keystone_and_secondary_tree(self):
         extra = [participant(103, "MIDDLE", [3089], keystone=8229, secondary=8200) for _ in range(5)]
         mid = aggregate(self.ahri_mid + extra, ITEM_DATA, CHAMPION_IDS, min_games=20)["Ahri"]["MIDDLE"]
-        self.assertEqual(mid["runes"], {"keystone": 8112, "secondary": 8300, "games": 25, "wins": 15})
+        self.assertEqual(
+            mid["runes"],
+            {
+                "primary": 8100,
+                "keystone": 8112,
+                "primaryRunes": [8126, 8138, 8135],
+                "secondary": 8300,
+                "secondaryRunes": [8345, 8347],
+                "games": 25,
+                "wins": 15,
+            },
+        )
+
+    def test_rune_rows_count_only_games_with_the_top_keystone_and_tree(self):
+        other_minors = [participant(103, "MIDDLE", [3089], minors=(8139, 8136, 8105)) for _ in range(8)]
+        other_tree = [
+            participant(103, "MIDDLE", [3089], keystone=8229, secondary=8200, minors=(8139, 8136, 8105))
+            for _ in range(20)
+        ]
+        swapped = [participant(103, "MIDDLE", [3089], secondary_runes=(8347, 8345)) for _ in range(5)]
+        players = self.ahri_mid + other_minors + other_tree + swapped
+        runes = aggregate(players, ITEM_DATA, CHAMPION_IDS, min_games=20)["Ahri"]["MIDDLE"]["runes"]
+        self.assertEqual(runes["keystone"], 8112)
+        self.assertEqual(runes["primaryRunes"], [8126, 8138, 8135])
+        self.assertEqual(runes["secondaryRunes"], [8345, 8347])
 
     def test_roles_below_the_minimum_and_unknown_positions_are_dropped(self):
         garen_top = [participant(86, "TOP", [3089]) for _ in range(5)]
