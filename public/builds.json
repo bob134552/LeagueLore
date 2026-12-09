@@ -1,8 +1,1130 @@
 {
- "patch": "16.24",
- "generatedAt": "2026-12-09T12:28:16Z",
+ "patch": "16.23",
+ "generatedAt": "2026-12-07T17:23:11Z",
  "region": "EUW",
  "queue": "Ranked Solo/Duo, Master+",
- "games": 32,
- "champions": {}
+ "games": 200,
+ "champions": {
+  "Ahri": {
+   "MIDDLE": {
+    "games": 33,
+    "wins": 21,
+    "items": [
+     {
+      "id": 2503,
+      "games": 19,
+      "wins": 11
+     },
+     {
+      "id": 3100,
+      "games": 15,
+      "wins": 9
+     },
+     {
+      "id": 3118,
+      "games": 14,
+      "wins": 10
+     },
+     {
+      "id": 3157,
+      "games": 11,
+      "wins": 7
+     },
+     {
+      "id": 4629,
+      "games": 7,
+      "wins": 6
+     },
+     {
+      "id": 3135,
+      "games": 5,
+      "wins": 2
+     }
+    ],
+    "boots": {
+     "id": 3171,
+     "games": 25,
+     "wins": 16
+    },
+    "runes": {
+     "keystone": 8112,
+     "secondary": 8200,
+     "games": 29,
+     "wins": 18
+    },
+    "spells": {
+     "ids": [
+      4,
+      14
+     ],
+     "games": 22,
+     "wins": 16
+    }
+   }
+  },
+  "Alistar": {
+   "UTILITY": {
+    "games": 26,
+    "wins": 13,
+    "items": [
+     {
+      "id": 3050,
+      "games": 23,
+      "wins": 12
+     },
+     {
+      "id": 3109,
+      "games": 11,
+      "wins": 6
+     },
+     {
+      "id": 3190,
+      "games": 8,
+      "wins": 4
+     },
+     {
+      "id": 8020,
+      "games": 2,
+      "wins": 1
+     },
+     {
+      "id": 2065,
+      "games": 1,
+      "wins": 1
+     },
+     {
+      "id": 3222,
+      "games": 1,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8360,
+     "secondary": 8200,
+     "games": 13,
+     "wins": 6
+    },
+    "spells": {
+     "ids": [
+      4,
+      7
+     ],
+     "games": 23,
+     "wins": 12
+    }
+   }
+  },
+  "AurelionSol": {
+   "BOTTOM": {
+    "games": 21,
+    "wins": 10,
+    "items": [
+     {
+      "id": 3116,
+      "games": 18,
+      "wins": 10
+     },
+     {
+      "id": 6653,
+      "games": 13,
+      "wins": 8
+     },
+     {
+      "id": 8010,
+      "games": 8,
+      "wins": 5
+     },
+     {
+      "id": 2503,
+      "games": 7,
+      "wins": 2
+     },
+     {
+      "id": 4645,
+      "games": 2,
+      "wins": 1
+     },
+     {
+      "id": 3089,
+      "games": 2,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8992,
+     "secondary": 8000,
+     "games": 13,
+     "wins": 6
+    },
+    "spells": {
+     "ids": [
+      3,
+      4
+     ],
+     "games": 18,
+     "wins": 10
+    }
+   }
+  },
+  "Bard": {
+   "UTILITY": {
+    "games": 30,
+    "wins": 16,
+    "items": [
+     {
+      "id": 3742,
+      "games": 23,
+      "wins": 13
+     },
+     {
+      "id": 6653,
+      "games": 8,
+      "wins": 4
+     },
+     {
+      "id": 3109,
+      "games": 5,
+      "wins": 2
+     },
+     {
+      "id": 3190,
+      "games": 5,
+      "wins": 3
+     },
+     {
+      "id": 3222,
+      "games": 5,
+      "wins": 3
+     },
+     {
+      "id": 2504,
+      "games": 3,
+      "wins": 3
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8112,
+     "secondary": 8300,
+     "games": 23,
+     "wins": 11
+    },
+    "spells": {
+     "ids": [
+      4,
+      7
+     ],
+     "games": 17,
+     "wins": 10
+    }
+   }
+  },
+  "Ezreal": {
+   "BOTTOM": {
+    "games": 40,
+    "wins": 16,
+    "items": [
+     {
+      "id": 3078,
+      "games": 33,
+      "wins": 13
+     },
+     {
+      "id": 3161,
+      "games": 12,
+      "wins": 6
+     },
+     {
+      "id": 2517,
+      "games": 11,
+      "wins": 6
+     },
+     {
+      "id": 3508,
+      "games": 4,
+      "wins": 1
+     },
+     {
+      "id": 3036,
+      "games": 4,
+      "wins": 1
+     },
+     {
+      "id": 3146,
+      "games": 3,
+      "wins": 3
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8008,
+     "secondary": 8300,
+     "games": 37,
+     "wins": 14
+    },
+    "spells": {
+     "ids": [
+      3,
+      4
+     ],
+     "games": 23,
+     "wins": 11
+    }
+   }
+  },
+  "JarvanIV": {
+   "JUNGLE": {
+    "games": 32,
+    "wins": 13,
+    "items": [
+     {
+      "id": 6333,
+      "games": 22,
+      "wins": 12
+     },
+     {
+      "id": 3071,
+      "games": 15,
+      "wins": 8
+     },
+     {
+      "id": 6692,
+      "games": 13,
+      "wins": 2
+     },
+     {
+      "id": 6698,
+      "games": 9,
+      "wins": 5
+     },
+     {
+      "id": 3026,
+      "games": 8,
+      "wins": 6
+     },
+     {
+      "id": 6696,
+      "games": 6,
+      "wins": 3
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8010,
+     "secondary": 8300,
+     "games": 32,
+     "wins": 13
+    },
+    "spells": {
+     "ids": [
+      4,
+      11
+     ],
+     "games": 32,
+     "wins": 13
+    }
+   }
+  },
+  "Jayce": {
+   "TOP": {
+    "games": 24,
+    "wins": 13,
+    "items": [
+     {
+      "id": 3142,
+      "games": 16,
+      "wins": 8
+     },
+     {
+      "id": 6695,
+      "games": 9,
+      "wins": 4
+     },
+     {
+      "id": 6694,
+      "games": 6,
+      "wins": 1
+     },
+     {
+      "id": 6699,
+      "games": 4,
+      "wins": 3
+     },
+     {
+      "id": 3071,
+      "games": 4,
+      "wins": 3
+     },
+     {
+      "id": 3036,
+      "games": 3,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8437,
+     "secondary": 8300,
+     "games": 9,
+     "wins": 7
+    },
+    "spells": {
+     "ids": [
+      4,
+      12
+     ],
+     "games": 16,
+     "wins": 8
+    }
+   }
+  },
+  "Jhin": {
+   "BOTTOM": {
+    "games": 38,
+    "wins": 19,
+    "items": [
+     {
+      "id": 3142,
+      "games": 25,
+      "wins": 10
+     },
+     {
+      "id": 3031,
+      "games": 19,
+      "wins": 13
+     },
+     {
+      "id": 3095,
+      "games": 19,
+      "wins": 11
+     },
+     {
+      "id": 3094,
+      "games": 14,
+      "wins": 7
+     },
+     {
+      "id": 3036,
+      "games": 13,
+      "wins": 8
+     },
+     {
+      "id": 6676,
+      "games": 9,
+      "wins": 5
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8021,
+     "secondary": 8300,
+     "games": 23,
+     "wins": 11
+    },
+    "spells": {
+     "ids": [
+      4,
+      21
+     ],
+     "games": 26,
+     "wins": 11
+    }
+   }
+  },
+  "KSante": {
+   "TOP": {
+    "games": 26,
+    "wins": 11,
+    "items": [
+     {
+      "id": 6662,
+      "games": 19,
+      "wins": 9
+     },
+     {
+      "id": 6665,
+      "games": 12,
+      "wins": 3
+     },
+     {
+      "id": 2504,
+      "games": 10,
+      "wins": 6
+     },
+     {
+      "id": 3065,
+      "games": 4,
+      "wins": 3
+     },
+     {
+      "id": 3050,
+      "games": 4,
+      "wins": 1
+     },
+     {
+      "id": 3143,
+      "games": 3,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8437,
+     "secondary": 8300,
+     "games": 11,
+     "wins": 6
+    },
+    "spells": {
+     "ids": [
+      4,
+      12
+     ],
+     "games": 25,
+     "wins": 11
+    }
+   }
+  },
+  "LeeSin": {
+   "JUNGLE": {
+    "games": 41,
+    "wins": 20,
+    "items": [
+     {
+      "id": 3071,
+      "games": 30,
+      "wins": 14
+     },
+     {
+      "id": 6692,
+      "games": 24,
+      "wins": 14
+     },
+     {
+      "id": 6333,
+      "games": 22,
+      "wins": 11
+     },
+     {
+      "id": 3026,
+      "games": 9,
+      "wins": 5
+     },
+     {
+      "id": 6699,
+      "games": 4,
+      "wins": 1
+     },
+     {
+      "id": 3156,
+      "games": 4,
+      "wins": 3
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8010,
+     "secondary": 8300,
+     "games": 40,
+     "wins": 19
+    },
+    "spells": {
+     "ids": [
+      4,
+      11
+     ],
+     "games": 41,
+     "wins": 20
+    }
+   }
+  },
+  "Locke": {
+   "MIDDLE": {
+    "games": 21,
+    "wins": 10,
+    "items": [
+     {
+      "id": 3100,
+      "games": 20,
+      "wins": 9
+     },
+     {
+      "id": 4646,
+      "games": 15,
+      "wins": 9
+     },
+     {
+      "id": 4645,
+      "games": 8,
+      "wins": 2
+     },
+     {
+      "id": 3157,
+      "games": 7,
+      "wins": 3
+     },
+     {
+      "id": 3089,
+      "games": 3,
+      "wins": 2
+     },
+     {
+      "id": 8010,
+      "games": 2,
+      "wins": 2
+     }
+    ],
+    "boots": {
+     "id": 3175,
+     "games": 18,
+     "wins": 10
+    },
+    "runes": {
+     "keystone": 8112,
+     "secondary": 8400,
+     "games": 16,
+     "wins": 8
+    },
+    "spells": {
+     "ids": [
+      4,
+      14
+     ],
+     "games": 13,
+     "wins": 7
+    }
+   }
+  },
+  "Lulu": {
+   "UTILITY": {
+    "games": 27,
+    "wins": 15,
+    "items": [
+     {
+      "id": 3504,
+      "games": 22,
+      "wins": 13
+     },
+     {
+      "id": 3222,
+      "games": 14,
+      "wins": 10
+     },
+     {
+      "id": 3109,
+      "games": 12,
+      "wins": 6
+     },
+     {
+      "id": 2065,
+      "games": 5,
+      "wins": 2
+     },
+     {
+      "id": 6617,
+      "games": 2,
+      "wins": 1
+     },
+     {
+      "id": 4005,
+      "games": 2,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8214,
+     "secondary": 8300,
+     "games": 17,
+     "wins": 10
+    },
+    "spells": {
+     "ids": [
+      4,
+      7
+     ],
+     "games": 24,
+     "wins": 14
+    }
+   }
+  },
+  "Nautilus": {
+   "UTILITY": {
+    "games": 44,
+    "wins": 25,
+    "items": [
+     {
+      "id": 3190,
+      "games": 36,
+      "wins": 23
+     },
+     {
+      "id": 3109,
+      "games": 21,
+      "wins": 12
+     },
+     {
+      "id": 2525,
+      "games": 13,
+      "wins": 8
+     },
+     {
+      "id": 3050,
+      "games": 3,
+      "wins": 2
+     },
+     {
+      "id": 2524,
+      "games": 3,
+      "wins": 1
+     },
+     {
+      "id": 3222,
+      "games": 2,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8439,
+     "secondary": 8300,
+     "games": 41,
+     "wins": 23
+    },
+    "spells": {
+     "ids": [
+      4,
+      7
+     ],
+     "games": 39,
+     "wins": 23
+    }
+   }
+  },
+  "Nidalee": {
+   "JUNGLE": {
+    "games": 25,
+    "wins": 14,
+    "items": [
+     {
+      "id": 3100,
+      "games": 25,
+      "wins": 14
+     },
+     {
+      "id": 3157,
+      "games": 16,
+      "wins": 8
+     },
+     {
+      "id": 3152,
+      "games": 14,
+      "wins": 8
+     },
+     {
+      "id": 3089,
+      "games": 13,
+      "wins": 8
+     },
+     {
+      "id": 3135,
+      "games": 2,
+      "wins": 0
+     },
+     {
+      "id": 4645,
+      "games": 1,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8128,
+     "secondary": 8200,
+     "games": 13,
+     "wins": 8
+    },
+    "spells": {
+     "ids": [
+      4,
+      11
+     ],
+     "games": 25,
+     "wins": 14
+    }
+   }
+  },
+  "Rakan": {
+   "UTILITY": {
+    "games": 20,
+    "wins": 12,
+    "items": [
+     {
+      "id": 3050,
+      "games": 14,
+      "wins": 8
+     },
+     {
+      "id": 3190,
+      "games": 9,
+      "wins": 5
+     },
+     {
+      "id": 3109,
+      "games": 6,
+      "wins": 2
+     },
+     {
+      "id": 2065,
+      "games": 2,
+      "wins": 2
+     },
+     {
+      "id": 3222,
+      "games": 1,
+      "wins": 1
+     },
+     {
+      "id": 2524,
+      "games": 1,
+      "wins": 0
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8465,
+     "secondary": 8100,
+     "games": 10,
+     "wins": 6
+    },
+    "spells": {
+     "ids": [
+      4,
+      7
+     ],
+     "games": 17,
+     "wins": 11
+    }
+   }
+  },
+  "RekSai": {
+   "JUNGLE": {
+    "games": 20,
+    "wins": 14,
+    "items": [
+     {
+      "id": 3748,
+      "games": 19,
+      "wins": 13
+     },
+     {
+      "id": 3161,
+      "games": 11,
+      "wins": 7
+     },
+     {
+      "id": 6333,
+      "games": 6,
+      "wins": 4
+     },
+     {
+      "id": 3053,
+      "games": 4,
+      "wins": 3
+     },
+     {
+      "id": 3026,
+      "games": 3,
+      "wins": 2
+     },
+     {
+      "id": 3033,
+      "games": 3,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 9923,
+     "secondary": 8000,
+     "games": 17,
+     "wins": 12
+    },
+    "spells": {
+     "ids": [
+      4,
+      11
+     ],
+     "games": 20,
+     "wins": 14
+    }
+   }
+  },
+  "Rell": {
+   "UTILITY": {
+    "games": 23,
+    "wins": 11,
+    "items": [
+     {
+      "id": 3050,
+      "games": 17,
+      "wins": 8
+     },
+     {
+      "id": 3190,
+      "games": 13,
+      "wins": 8
+     },
+     {
+      "id": 3109,
+      "games": 8,
+      "wins": 5
+     },
+     {
+      "id": 8020,
+      "games": 3,
+      "wins": 2
+     },
+     {
+      "id": 2525,
+      "games": 2,
+      "wins": 1
+     },
+     {
+      "id": 3222,
+      "games": 1,
+      "wins": 0
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8439,
+     "secondary": 8300,
+     "games": 21,
+     "wins": 10
+    },
+    "spells": {
+     "ids": [
+      4,
+      7
+     ],
+     "games": 18,
+     "wins": 8
+    }
+   }
+  },
+  "Thresh": {
+   "UTILITY": {
+    "games": 21,
+    "wins": 9,
+    "items": [
+     {
+      "id": 3190,
+      "games": 16,
+      "wins": 6
+     },
+     {
+      "id": 3109,
+      "games": 8,
+      "wins": 3
+     },
+     {
+      "id": 3222,
+      "games": 6,
+      "wins": 4
+     },
+     {
+      "id": 2524,
+      "games": 4,
+      "wins": 2
+     },
+     {
+      "id": 3050,
+      "games": 1,
+      "wins": 0
+     },
+     {
+      "id": 2525,
+      "games": 1,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8439,
+     "secondary": 8300,
+     "games": 16,
+     "wins": 6
+    },
+    "spells": {
+     "ids": [
+      4,
+      14
+     ],
+     "games": 12,
+     "wins": 5
+    }
+   }
+  },
+  "Vi": {
+   "JUNGLE": {
+    "games": 21,
+    "wins": 10,
+    "items": [
+     {
+      "id": 3078,
+      "games": 20,
+      "wins": 10
+     },
+     {
+      "id": 3071,
+      "games": 11,
+      "wins": 5
+     },
+     {
+      "id": 6333,
+      "games": 9,
+      "wins": 6
+     },
+     {
+      "id": 3026,
+      "games": 7,
+      "wins": 3
+     },
+     {
+      "id": 6610,
+      "games": 2,
+      "wins": 2
+     },
+     {
+      "id": 6695,
+      "games": 1,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8010,
+     "secondary": 8300,
+     "games": 21,
+     "wins": 10
+    },
+    "spells": {
+     "ids": [
+      4,
+      11
+     ],
+     "games": 21,
+     "wins": 10
+    }
+   }
+  },
+  "Yunara": {
+   "BOTTOM": {
+    "games": 31,
+    "wins": 19,
+    "items": [
+     {
+      "id": 3085,
+      "games": 28,
+      "wins": 18
+     },
+     {
+      "id": 3031,
+      "games": 21,
+      "wins": 14
+     },
+     {
+      "id": 3032,
+      "games": 19,
+      "wins": 14
+     },
+     {
+      "id": 3036,
+      "games": 16,
+      "wins": 9
+     },
+     {
+      "id": 6672,
+      "games": 10,
+      "wins": 4
+     },
+     {
+      "id": 2523,
+      "games": 5,
+      "wins": 3
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8008,
+     "secondary": 8300,
+     "games": 30,
+     "wins": 19
+    },
+    "spells": {
+     "ids": [
+      4,
+      21
+     ],
+     "games": 12,
+     "wins": 5
+    }
+   }
+  },
+  "Zeri": {
+   "BOTTOM": {
+    "games": 20,
+    "wins": 9,
+    "items": [
+     {
+      "id": 3085,
+      "games": 19,
+      "wins": 9
+     },
+     {
+      "id": 3031,
+      "games": 15,
+      "wins": 6
+     },
+     {
+      "id": 3032,
+      "games": 15,
+      "wins": 6
+     },
+     {
+      "id": 3036,
+      "games": 8,
+      "wins": 3
+     },
+     {
+      "id": 3095,
+      "games": 5,
+      "wins": 3
+     },
+     {
+      "id": 2523,
+      "games": 2,
+      "wins": 1
+     }
+    ],
+    "boots": null,
+    "runes": {
+     "keystone": 8008,
+     "secondary": 8300,
+     "games": 13,
+     "wins": 8
+    },
+    "spells": {
+     "ids": [
+      4,
+      21
+     ],
+     "games": 8,
+     "wins": 6
+    }
+   }
+  }
+ }
 }

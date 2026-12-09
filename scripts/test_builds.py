@@ -1,6 +1,6 @@
 import unittest
 
-from builds import aggregate, classify_items
+from builds import aggregate, classify_items, most_played_patch
 
 ITEM_DATA = {
     "1001": {"gold": {"total": 300, "purchasable": True}, "into": ["3006"], "tags": ["Boots"], "maps": {"11": True}},
@@ -72,6 +72,19 @@ class AggregateTest(unittest.TestCase):
         players = [participant(103, "MIDDLE", [4000 + n, 4001 + n % 9, 4009]) for n in range(30)]
         mid = aggregate(players, {**ITEM_DATA, **many}, CHAMPION_IDS, min_games=20)["Ahri"]["MIDDLE"]
         self.assertEqual(len(mid["items"]), 6)
+
+
+class MostPlayedPatchTest(unittest.TestCase):
+    def test_keeps_previous_patch_until_new_one_has_more_games(self):
+        versions = ["16.24.640.1", "16.23.636.7", "16.23.636.7", "16.24.640.1", "16.23.630.2"]
+        self.assertEqual(most_played_patch(versions), "16.23")
+
+    def test_switches_once_new_patch_leads(self):
+        versions = ["16.24.640.1", "16.24.640.1", "16.23.636.7"]
+        self.assertEqual(most_played_patch(versions), "16.24")
+
+    def test_no_matches(self):
+        self.assertIsNone(most_played_patch([]))
 
 
 if __name__ == "__main__":
