@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m unittest discover scripts
-      - run: python scripts/builds.py
+      - run: python -u scripts/builds.py
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
       - name: Commit builds.json if it changed

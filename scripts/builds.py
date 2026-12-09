@@ -153,6 +153,15 @@ class RiotClient:
         raise RuntimeError(f"Gave up on {url}")
 
 
+def most_played_patch(game_versions):
+    """Return the major.minor patch with the most matches, or None.
+
+    Right after a patch ships most recent matches are still on the old one, so
+    this keeps the previous patch until the new one has more games."""
+    patches = Counter(".".join(version.split(".")[:2]) for version in game_versions)
+    return patches.most_common(1)[0][0] if patches else None
+
+
 def get_json(url):
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -192,7 +201,6 @@ def main():
 
     client = RiotClient(read_api_key())
     version = get_json(f"{DD}/api/versions.json")[0]
-    patch = ".".join(version.split(".")[:2])
     item_data = get_json(f"{DD}/cdn/{version}/data/en_US/item.json")["data"]
     champions = get_json(f"{DD}/cdn/{version}/data/en_US/champion.json")["data"].values()
     champion_ids = {int(champion["key"]): champion["id"] for champion in champions}
@@ -212,17 +220,22 @@ def main():
         if len(match_ids) >= args.max_matches:
             break
 
-    participants = []
-    used = 0
+    matches = []
     for number, match_id in enumerate(match_ids[: args.max_matches], 1):
         match = client.get(f"{REGION}/lol/match/v5/matches/{match_id}")
-        if match and match["info"]["gameVersion"].startswith(f"{patch}."):
-            participants += match["info"]["participants"]
-            used += 1
+        if match:
+            matches.append(match["info"])
         if number % 100 == 0:
             print(f"{number}/{min(len(match_ids), args.max_matches)} matches read", flush=True)
 
+    patch = most_played_patch(info["gameVersion"] for info in matches)
+    on_patch = [info for info in matches if info["gameVersion"].startswith(f"{patch}.")]
+    used = len(on_patch)
+    participants = [participant for info in on_patch for participant in info["participants"]]
     builds = aggregate(participants, item_data, champion_ids, min_games=args.min_games)
+    if not builds:
+        # Keep the last good file rather than publish an empty one.
+        sys.exit(f"Only {used} matches on patch {patch}: no champion reached {args.min_games} games. builds.json not changed.")
     OUTPUT.parent.mkdir(exist_ok=True)
     OUTPUT.write_text(json.dumps({
         "patch": patch,
