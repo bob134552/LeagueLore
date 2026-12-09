@@ -1,13 +1,13 @@
 {
  "patch": "16.23",
- "generatedAt": "2026-12-09T15:07:49Z",
+ "generatedAt": "2026-12-09T18:39:27Z",
  "region": "EUW",
  "queue": "Ranked Solo/Duo, Master+",
- "games": 2552,
+ "games": 2464,
  "champions": {
   "Aatrox": {
    "TOP": {
-    "games": 85,
+    "games": 84,
     "wins": 38,
     "items": [
      {
@@ -22,7 +22,7 @@
      },
      {
       "id": 3071,
-      "games": 27,
+      "games": 26,
       "wins": 9
      },
      {
@@ -32,7 +32,7 @@
      },
      {
       "id": 6610,
-      "games": 20,
+      "games": 19,
       "wins": 15
      },
      {
@@ -55,7 +55,7 @@
       8453,
       8473
      ],
-     "games": 60,
+     "games": 59,
      "wins": 26
     },
     "spells": {
@@ -63,18 +63,18 @@
       4,
       12
      ],
-     "games": 44,
+     "games": 43,
      "wins": 21
     }
    },
    "JUNGLE": {
-    "games": 66,
-    "wins": 36,
+    "games": 63,
+    "wins": 34,
     "items": [
      {
       "id": 6610,
-      "games": 52,
-      "wins": 29
+      "games": 50,
+      "wins": 27
      },
      {
       "id": 6697,
@@ -83,18 +83,18 @@
      },
      {
       "id": 6333,
-      "games": 25,
-      "wins": 16
+      "games": 23,
+      "wins": 14
      },
      {
       "id": 6699,
-      "games": 16,
-      "wins": 7
+      "games": 14,
+      "wins": 6
      },
      {
       "id": 3161,
-      "games": 13,
-      "wins": 7
+      "games": 12,
+      "wins": 6
      },
      {
       "id": 3033,
@@ -116,48 +116,48 @@
       8304,
       8347
      ],
-     "games": 62,
-     "wins": 36
+     "games": 59,
+     "wins": 34
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 66,
-     "wins": 36
+     "games": 63,
+     "wins": 34
     }
    }
   },
   "Ahri": {
    "MIDDLE": {
-    "games": 332,
-    "wins": 172,
+    "games": 317,
+    "wins": 168,
     "items": [
      {
       "id": 3118,
-      "games": 166,
-      "wins": 84
-     },
-     {
-      "id": 2503,
-      "games": 156,
+      "games": 162,
       "wins": 83
      },
      {
+      "id": 2503,
+      "games": 147,
+      "wins": 81
+     },
+     {
       "id": 3100,
-      "games": 143,
-      "wins": 76
+      "games": 139,
+      "wins": 75
      },
      {
       "id": 4629,
-      "games": 87,
-      "wins": 48
+      "games": 80,
+      "wins": 46
      },
      {
       "id": 3157,
-      "games": 68,
-      "wins": 42
+      "games": 65,
+      "wins": 40
      },
      {
       "id": 3089,
@@ -167,8 +167,8 @@
     ],
     "boots": {
      "id": 3171,
-     "games": 236,
-     "wins": 123
+     "games": 227,
+     "wins": 120
     },
     "runes": {
      "primary": 8100,
@@ -183,25 +183,25 @@
       8226,
       8237
      ],
-     "games": 274,
-     "wins": 141
+     "games": 260,
+     "wins": 137
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 176,
-     "wins": 91
+     "games": 166,
+     "wins": 87
     }
    },
    "TOP": {
-    "games": 24,
-    "wins": 16,
+    "games": 22,
+    "wins": 15,
     "items": [
      {
       "id": 2503,
-      "games": 12,
+      "games": 11,
       "wins": 6
      },
      {
@@ -211,23 +211,23 @@
      },
      {
       "id": 4629,
-      "games": 9,
-      "wins": 7
+      "games": 8,
+      "wins": 6
      },
      {
       "id": 3100,
-      "games": 8,
-      "wins": 5
-     },
-     {
-      "id": 3116,
-      "games": 5,
+      "games": 7,
       "wins": 5
      },
      {
       "id": 3137,
       "games": 5,
       "wins": 3
+     },
+     {
+      "id": 3116,
+      "games": 4,
+      "wins": 4
      }
     ],
     "boots": null,
@@ -244,7 +244,7 @@
       8226,
       8237
      ],
-     "games": 17,
+     "games": 16,
      "wins": 10
     },
     "spells": {
@@ -259,22 +259,22 @@
   },
   "Akali": {
    "TOP": {
-    "games": 95,
-    "wins": 45,
+    "games": 93,
+    "wins": 44,
     "items": [
      {
       "id": 3146,
-      "games": 82,
-      "wins": 40
+      "games": 80,
+      "wins": 39
      },
      {
       "id": 4645,
-      "games": 56,
+      "games": 55,
       "wins": 27
      },
      {
       "id": 3157,
-      "games": 24,
+      "games": 23,
       "wins": 15
      },
      {
@@ -284,13 +284,13 @@
      },
      {
       "id": 3135,
-      "games": 14,
+      "games": 13,
       "wins": 1
      },
      {
       "id": 4646,
-      "games": 14,
-      "wins": 8
+      "games": 13,
+      "wins": 7
      }
     ],
     "boots": null,
@@ -307,30 +307,30 @@
       8451,
       8473
      ],
-     "games": 71,
-     "wins": 35
+     "games": 69,
+     "wins": 34
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 77,
-     "wins": 39
+     "games": 75,
+     "wins": 38
     }
    },
    "MIDDLE": {
-    "games": 187,
-    "wins": 93,
+    "games": 183,
+    "wins": 92,
     "items": [
      {
       "id": 3146,
-      "games": 167,
-      "wins": 85
+      "games": 163,
+      "wins": 84
      },
      {
       "id": 4645,
-      "games": 119,
+      "games": 117,
       "wins": 60
      },
      {
@@ -340,13 +340,13 @@
      },
      {
       "id": 3089,
-      "games": 41,
+      "games": 40,
       "wins": 16
      },
      {
       "id": 4646,
-      "games": 32,
-      "wins": 14
+      "games": 30,
+      "wins": 13
      },
      {
       "id": 3135,
@@ -356,8 +356,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 148,
-     "wins": 75
+     "games": 146,
+     "wins": 74
     },
     "runes": {
      "primary": 8100,
@@ -372,48 +372,48 @@
       8444,
       8451
      ],
-     "games": 136,
-     "wins": 68
+     "games": 132,
+     "wins": 67
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 100,
+     "games": 99,
      "wins": 46
     }
    }
   },
   "Akshan": {
    "MIDDLE": {
-    "games": 56,
-    "wins": 25,
+    "games": 52,
+    "wins": 21,
     "items": [
      {
       "id": 6676,
-      "games": 43,
-      "wins": 20
+      "games": 41,
+      "wins": 18
      },
      {
       "id": 3031,
-      "games": 37,
-      "wins": 16
+      "games": 33,
+      "wins": 12
      },
      {
       "id": 3036,
-      "games": 33,
-      "wins": 14
+      "games": 31,
+      "wins": 12
      },
      {
       "id": 3094,
-      "games": 12,
-      "wins": 4
+      "games": 11,
+      "wins": 3
      },
      {
       "id": 3095,
-      "games": 10,
-      "wins": 4
+      "games": 8,
+      "wins": 2
      },
      {
       "id": 2523,
@@ -439,53 +439,53 @@
       8233,
       8236
      ],
-     "games": 38,
-     "wins": 16
+     "games": 36,
+     "wins": 14
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 47,
-     "wins": 20
+     "games": 44,
+     "wins": 17
     }
    }
   },
   "Alistar": {
    "UTILITY": {
-    "games": 410,
-    "wins": 213,
+    "games": 391,
+    "wins": 201,
     "items": [
      {
       "id": 3050,
-      "games": 292,
-      "wins": 154
+      "games": 276,
+      "wins": 145
      },
      {
       "id": 3109,
-      "games": 194,
-      "wins": 108
+      "games": 186,
+      "wins": 102
      },
      {
       "id": 3190,
-      "games": 156,
-      "wins": 80
+      "games": 151,
+      "wins": 77
      },
      {
       "id": 2525,
-      "games": 33,
-      "wins": 24
+      "games": 32,
+      "wins": 23
      },
      {
       "id": 8020,
-      "games": 20,
-      "wins": 12
+      "games": 19,
+      "wins": 11
      },
      {
       "id": 3222,
-      "games": 17,
-      "wins": 11
+      "games": 16,
+      "wins": 10
      }
     ],
     "boots": null,
@@ -502,43 +502,43 @@
       8234,
       8275
      ],
-     "games": 198,
-     "wins": 109
+     "games": 187,
+     "wins": 102
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 345,
-     "wins": 182
+     "games": 327,
+     "wins": 171
     }
    }
   },
   "Ambessa": {
    "TOP": {
-    "games": 211,
-    "wins": 87,
+    "games": 206,
+    "wins": 86,
     "items": [
      {
       "id": 6692,
-      "games": 167,
-      "wins": 68
+      "games": 163,
+      "wins": 67
      },
      {
       "id": 6333,
-      "games": 101,
-      "wins": 53
-     },
-     {
-      "id": 3161,
-      "games": 60,
-      "wins": 21
+      "games": 98,
+      "wins": 52
      },
      {
       "id": 3071,
-      "games": 60,
+      "games": 59,
       "wins": 26
+     },
+     {
+      "id": 3161,
+      "games": 58,
+      "wins": 20
      },
      {
       "id": 2517,
@@ -565,30 +565,30 @@
       8345,
       8347
      ],
-     "games": 83,
-     "wins": 35
+     "games": 79,
+     "wins": 34
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 141,
-     "wins": 54
+     "games": 136,
+     "wins": 53
     }
    },
    "JUNGLE": {
-    "games": 40,
+    "games": 39,
     "wins": 15,
     "items": [
      {
       "id": 6333,
-      "games": 23,
+      "games": 22,
       "wins": 9
      },
      {
       "id": 6698,
-      "games": 22,
+      "games": 21,
       "wins": 7
      },
      {
@@ -598,7 +598,7 @@
      },
      {
       "id": 6699,
-      "games": 16,
+      "games": 15,
       "wins": 5
      },
      {
@@ -634,29 +634,29 @@
       4,
       11
      ],
-     "games": 40,
+     "games": 39,
      "wins": 15
     }
    }
   },
   "Anivia": {
    "MIDDLE": {
-    "games": 89,
+    "games": 87,
     "wins": 50,
     "items": [
      {
       "id": 6657,
-      "games": 86,
+      "games": 84,
       "wins": 48
      },
      {
       "id": 3118,
-      "games": 68,
+      "games": 66,
       "wins": 38
      },
      {
       "id": 3157,
-      "games": 27,
+      "games": 26,
       "wins": 18
      },
      {
@@ -677,7 +677,7 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 50,
+     "games": 49,
      "wins": 29
     },
     "runes": {
@@ -701,7 +701,7 @@
       4,
       14
      ],
-     "games": 65,
+     "games": 64,
      "wins": 37
     }
    },
@@ -769,33 +769,33 @@
   },
   "Annie": {
    "MIDDLE": {
-    "games": 69,
-    "wins": 35,
+    "games": 66,
+    "wins": 34,
     "items": [
      {
       "id": 3118,
-      "games": 63,
-      "wins": 30
+      "games": 60,
+      "wins": 29
      },
      {
       "id": 3152,
-      "games": 28,
-      "wins": 15
-     },
-     {
-      "id": 4645,
-      "games": 11,
-      "wins": 5
-     },
-     {
-      "id": 4646,
-      "games": 11,
-      "wins": 3
+      "games": 27,
+      "wins": 14
      },
      {
       "id": 3116,
       "games": 11,
       "wins": 4
+     },
+     {
+      "id": 4645,
+      "games": 10,
+      "wins": 5
+     },
+     {
+      "id": 4646,
+      "games": 10,
+      "wins": 3
      },
      {
       "id": 6653,
@@ -805,8 +805,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 52,
-     "wins": 28
+     "games": 49,
+     "wins": 27
     },
     "runes": {
      "primary": 8100,
@@ -821,28 +821,28 @@
       8226,
       8237
      ],
-     "games": 43,
-     "wins": 22
+     "games": 40,
+     "wins": 21
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 44,
-     "wins": 22
+     "games": 41,
+     "wins": 21
     }
    }
   },
   "Aphelios": {
    "BOTTOM": {
-    "games": 112,
-    "wins": 47,
+    "games": 111,
+    "wins": 46,
     "items": [
      {
       "id": 3031,
-      "games": 93,
-      "wins": 44
+      "games": 92,
+      "wins": 43
      },
      {
       "id": 3036,
@@ -851,8 +851,8 @@
      },
      {
       "id": 2523,
-      "games": 50,
-      "wins": 20
+      "games": 49,
+      "wins": 19
      },
      {
       "id": 3095,
@@ -884,8 +884,8 @@
       8321,
       8347
      ],
-     "games": 92,
-     "wins": 42
+     "games": 91,
+     "wins": 41
     },
     "spells": {
      "ids": [
@@ -899,23 +899,23 @@
   },
   "Ashe": {
    "BOTTOM": {
-    "games": 137,
-    "wins": 62,
+    "games": 133,
+    "wins": 61,
     "items": [
      {
       "id": 3046,
-      "games": 113,
-      "wins": 52
+      "games": 110,
+      "wins": 51
      },
      {
       "id": 2523,
-      "games": 81,
-      "wins": 33
+      "games": 77,
+      "wins": 32
      },
      {
       "id": 3031,
-      "games": 78,
-      "wins": 40
+      "games": 75,
+      "wins": 39
      },
      {
       "id": 3032,
@@ -924,13 +924,13 @@
      },
      {
       "id": 3033,
-      "games": 30,
+      "games": 29,
       "wins": 18
      },
      {
       "id": 3036,
-      "games": 27,
-      "wins": 12
+      "games": 25,
+      "wins": 11
      }
     ],
     "boots": null,
@@ -947,28 +947,28 @@
       8321,
       8410
      ],
-     "games": 137,
-     "wins": 62
+     "games": 133,
+     "wins": 61
     },
     "spells": {
      "ids": [
       4,
       6
      ],
-     "games": 79,
+     "games": 78,
      "wins": 37
     }
    }
   },
   "AurelionSol": {
    "BOTTOM": {
-    "games": 95,
-    "wins": 44,
+    "games": 94,
+    "wins": 43,
     "items": [
      {
       "id": 3116,
-      "games": 90,
-      "wins": 44
+      "games": 89,
+      "wins": 43
      },
      {
       "id": 6653,
@@ -977,8 +977,8 @@
      },
      {
       "id": 2503,
-      "games": 53,
-      "wins": 25
+      "games": 52,
+      "wins": 24
      },
      {
       "id": 8010,
@@ -1010,31 +1010,31 @@
       8009,
       8017
      ],
-     "games": 48,
-     "wins": 20
+     "games": 47,
+     "wins": 19
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 52,
-     "wins": 29
+     "games": 51,
+     "wins": 28
     }
    },
    "MIDDLE": {
-    "games": 44,
-    "wins": 30,
+    "games": 42,
+    "wins": 29,
     "items": [
      {
       "id": 3116,
-      "games": 44,
-      "wins": 30
+      "games": 42,
+      "wins": 29
      },
      {
       "id": 6653,
-      "games": 34,
-      "wins": 23
+      "games": 33,
+      "wins": 22
      },
      {
       "id": 2503,
@@ -1048,7 +1048,7 @@
      },
      {
       "id": 3157,
-      "games": 7,
+      "games": 6,
       "wins": 4
      },
      {
@@ -1059,8 +1059,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 38,
-     "wins": 27
+     "games": 36,
+     "wins": 26
     },
     "runes": {
      "primary": 8200,
@@ -1075,38 +1075,38 @@
       8009,
       8017
      ],
-     "games": 28,
-     "wins": 22
+     "games": 26,
+     "wins": 21
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 40,
-     "wins": 27
+     "games": 38,
+     "wins": 26
     }
    }
   },
   "Aurora": {
    "MIDDLE": {
-    "games": 141,
-    "wins": 66,
+    "games": 131,
+    "wins": 61,
     "items": [
      {
       "id": 4646,
-      "games": 107,
-      "wins": 53
+      "games": 99,
+      "wins": 49
      },
      {
       "id": 4645,
-      "games": 96,
-      "wins": 47
+      "games": 88,
+      "wins": 43
      },
      {
       "id": 3089,
-      "games": 44,
-      "wins": 26
+      "games": 40,
+      "wins": 24
      },
      {
       "id": 6655,
@@ -1119,15 +1119,15 @@
       "wins": 5
      },
      {
-      "id": 3152,
-      "games": 13,
+      "id": 3135,
+      "games": 12,
       "wins": 7
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 128,
-     "wins": 58
+     "games": 119,
+     "wins": 53
     },
     "runes": {
      "primary": 8100,
@@ -1142,20 +1142,20 @@
       8226,
       8237
      ],
-     "games": 90,
-     "wins": 45
+     "games": 81,
+     "wins": 40
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 98,
-     "wins": 47
+     "games": 90,
+     "wins": 43
     }
    },
    "TOP": {
-    "games": 71,
+    "games": 70,
     "wins": 33,
     "items": [
      {
@@ -1285,23 +1285,23 @@
   },
   "Bard": {
    "UTILITY": {
-    "games": 301,
-    "wins": 148,
+    "games": 291,
+    "wins": 145,
     "items": [
      {
       "id": 3742,
-      "games": 228,
-      "wins": 110
+      "games": 220,
+      "wins": 108
      },
      {
       "id": 3190,
-      "games": 101,
-      "wins": 59
+      "games": 98,
+      "wins": 58
      },
      {
       "id": 6653,
-      "games": 80,
-      "wins": 38
+      "games": 77,
+      "wins": 37
      },
      {
       "id": 3222,
@@ -1315,7 +1315,7 @@
      },
      {
       "id": 2524,
-      "games": 19,
+      "games": 18,
       "wins": 11
      }
     ],
@@ -1333,33 +1333,33 @@
       8304,
       8347
      ],
-     "games": 224,
-     "wins": 106
+     "games": 217,
+     "wins": 103
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 157,
-     "wins": 76
+     "games": 151,
+     "wins": 74
     }
    }
   },
   "Blitzcrank": {
    "UTILITY": {
-    "games": 118,
-    "wins": 65,
+    "games": 110,
+    "wins": 57,
     "items": [
      {
       "id": 3190,
-      "games": 67,
-      "wins": 37
+      "games": 63,
+      "wins": 33
      },
      {
       "id": 3109,
-      "games": 48,
-      "wins": 30
+      "games": 42,
+      "wins": 24
      },
      {
       "id": 3050,
@@ -1368,18 +1368,18 @@
      },
      {
       "id": 3222,
-      "games": 14,
-      "wins": 8
+      "games": 13,
+      "wins": 7
      },
      {
       "id": 8020,
-      "games": 13,
-      "wins": 10
+      "games": 12,
+      "wins": 9
      },
      {
       "id": 3742,
-      "games": 11,
-      "wins": 7
+      "games": 9,
+      "wins": 5
      }
     ],
     "boots": null,
@@ -1396,23 +1396,23 @@
       8234,
       8275
      ],
-     "games": 57,
-     "wins": 29
+     "games": 53,
+     "wins": 25
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 62,
-     "wins": 35
+     "games": 57,
+     "wins": 30
     }
    }
   },
   "Braum": {
    "UTILITY": {
-    "games": 90,
-    "wins": 39,
+    "games": 88,
+    "wins": 38,
     "items": [
      {
       "id": 3109,
@@ -1421,8 +1421,8 @@
      },
      {
       "id": 3190,
-      "games": 67,
-      "wins": 34
+      "games": 65,
+      "wins": 33
      },
      {
       "id": 2524,
@@ -1441,7 +1441,7 @@
      },
      {
       "id": 3222,
-      "games": 3,
+      "games": 2,
       "wins": 2
      }
     ],
@@ -1459,16 +1459,16 @@
       8304,
       8347
      ],
-     "games": 75,
-     "wins": 32
+     "games": 73,
+     "wins": 31
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 75,
-     "wins": 33
+     "games": 73,
+     "wins": 32
     }
    }
   },
@@ -1537,27 +1537,27 @@
   },
   "Caitlyn": {
    "BOTTOM": {
-    "games": 167,
-    "wins": 87,
+    "games": 157,
+    "wins": 82,
     "items": [
      {
       "id": 3031,
-      "games": 131,
-      "wins": 75
+      "games": 123,
+      "wins": 71
      },
      {
       "id": 2523,
-      "games": 117,
-      "wins": 59
+      "games": 110,
+      "wins": 55
      },
      {
       "id": 3036,
-      "games": 88,
-      "wins": 49
+      "games": 83,
+      "wins": 47
      },
      {
       "id": 3094,
-      "games": 45,
+      "games": 44,
       "wins": 24
      },
      {
@@ -1567,8 +1567,8 @@
      },
      {
       "id": 3072,
-      "games": 22,
-      "wins": 11
+      "games": 21,
+      "wins": 10
      }
     ],
     "boots": null,
@@ -1585,33 +1585,33 @@
       8321,
       8347
      ],
-     "games": 101,
-     "wins": 56
+     "games": 96,
+     "wins": 55
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 84,
+     "games": 82,
      "wins": 44
     }
    }
   },
   "Camille": {
    "TOP": {
-    "games": 216,
-    "wins": 118,
+    "games": 206,
+    "wins": 115,
     "items": [
      {
       "id": 3078,
-      "games": 214,
-      "wins": 117
+      "games": 204,
+      "wins": 114
      },
      {
       "id": 3074,
-      "games": 148,
-      "wins": 80
+      "games": 141,
+      "wins": 78
      },
      {
       "id": 6333,
@@ -1620,12 +1620,12 @@
      },
      {
       "id": 3053,
-      "games": 51,
-      "wins": 31
+      "games": 50,
+      "wins": 30
      },
      {
       "id": 3026,
-      "games": 21,
+      "games": 20,
       "wins": 13
      },
      {
@@ -1648,35 +1648,35 @@
       8345,
       8347
      ],
-     "games": 177,
-     "wins": 98
+     "games": 167,
+     "wins": 95
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 108,
-     "wins": 57
+     "games": 101,
+     "wins": 55
     }
    },
    "UTILITY": {
-    "games": 32,
-    "wins": 14,
+    "games": 28,
+    "wins": 12,
     "items": [
      {
       "id": 3073,
-      "games": 23,
-      "wins": 11
+      "games": 21,
+      "wins": 10
      },
      {
       "id": 3050,
-      "games": 14,
-      "wins": 8
+      "games": 13,
+      "wins": 7
      },
      {
       "id": 6610,
-      "games": 9,
+      "games": 7,
       "wins": 2
      },
      {
@@ -1686,8 +1686,8 @@
      },
      {
       "id": 3053,
-      "games": 4,
-      "wins": 1
+      "games": 3,
+      "wins": 0
      },
      {
       "id": 2504,
@@ -1709,43 +1709,43 @@
       8401,
       8473
      ],
-     "games": 31,
-     "wins": 14
+     "games": 27,
+     "wins": 12
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 31,
-     "wins": 13
+     "games": 27,
+     "wins": 11
     }
    }
   },
   "Cassiopeia": {
    "MIDDLE": {
-    "games": 104,
-    "wins": 50,
+    "games": 100,
+    "wins": 48,
     "items": [
      {
       "id": 6657,
-      "games": 79,
-      "wins": 39
+      "games": 75,
+      "wins": 37
      },
      {
       "id": 3116,
-      "games": 76,
-      "wins": 39
+      "games": 72,
+      "wins": 37
      },
      {
       "id": 3152,
-      "games": 29,
-      "wins": 14
+      "games": 28,
+      "wins": 13
      },
      {
       "id": 6653,
-      "games": 19,
-      "wins": 13
+      "games": 18,
+      "wins": 12
      },
      {
       "id": 8010,
@@ -1754,14 +1754,14 @@
      },
      {
       "id": 3157,
-      "games": 13,
-      "wins": 8
+      "games": 12,
+      "wins": 7
      }
     ],
     "boots": {
      "id": 3170,
-     "games": 45,
-     "wins": 20
+     "games": 44,
+     "wins": 19
     },
     "runes": {
      "primary": 8200,
@@ -1776,46 +1776,46 @@
       8017,
       9105
      ],
-     "games": 73,
-     "wins": 33
+     "games": 71,
+     "wins": 32
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 68,
-     "wins": 33
+     "games": 65,
+     "wins": 31
     }
    },
    "TOP": {
-    "games": 32,
-    "wins": 13,
+    "games": 30,
+    "wins": 12,
     "items": [
      {
       "id": 3116,
-      "games": 19,
+      "games": 18,
       "wins": 9
      },
      {
       "id": 6657,
-      "games": 17,
+      "games": 16,
       "wins": 5
      },
      {
       "id": 3157,
-      "games": 6,
-      "wins": 1
-     },
-     {
-      "id": 6653,
       "games": 5,
-      "wins": 3
+      "wins": 1
      },
      {
       "id": 8010,
       "games": 4,
       "wins": 3
+     },
+     {
+      "id": 6653,
+      "games": 3,
+      "wins": 2
      },
      {
       "id": 4629,
@@ -1837,7 +1837,7 @@
       8009,
       8014
      ],
-     "games": 20,
+     "games": 19,
      "wins": 8
     },
     "spells": {
@@ -1845,25 +1845,25 @@
       4,
       14
      ],
-     "games": 11,
+     "games": 10,
      "wins": 4
     }
    }
   },
   "Chogath": {
    "JUNGLE": {
-    "games": 80,
-    "wins": 38,
+    "games": 79,
+    "wins": 37,
     "items": [
      {
       "id": 3742,
-      "games": 56,
-      "wins": 30
+      "games": 55,
+      "wins": 29
      },
      {
       "id": 3152,
-      "games": 47,
-      "wins": 21
+      "games": 46,
+      "wins": 20
      },
      {
       "id": 4401,
@@ -1908,23 +1908,23 @@
       4,
       11
      ],
-     "games": 80,
-     "wins": 38
+     "games": 79,
+     "wins": 37
     }
    },
    "TOP": {
-    "games": 32,
-    "wins": 17,
+    "games": 28,
+    "wins": 15,
     "items": [
      {
       "id": 3152,
-      "games": 17,
-      "wins": 8
+      "games": 16,
+      "wins": 7
      },
      {
       "id": 4633,
-      "games": 13,
-      "wins": 8
+      "games": 9,
+      "wins": 6
      },
      {
       "id": 3742,
@@ -1933,7 +1933,7 @@
      },
      {
       "id": 3084,
-      "games": 8,
+      "games": 7,
       "wins": 4
      },
      {
@@ -1942,9 +1942,9 @@
       "wins": 2
      },
      {
-      "id": 3143,
-      "games": 6,
-      "wins": 3
+      "id": 2502,
+      "games": 5,
+      "wins": 1
      }
     ],
     "boots": null,
@@ -1961,52 +1961,52 @@
       8224,
       8234
      ],
-     "games": 21,
-     "wins": 16
+     "games": 18,
+     "wins": 14
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 26,
-     "wins": 13
+     "games": 24,
+     "wins": 12
     }
    }
   },
   "Corki": {
    "BOTTOM": {
-    "games": 221,
-    "wins": 106,
+    "games": 214,
+    "wins": 102,
     "items": [
      {
       "id": 3508,
-      "games": 128,
-      "wins": 62
+      "games": 124,
+      "wins": 60
      },
      {
       "id": 3031,
-      "games": 119,
-      "wins": 63
+      "games": 116,
+      "wins": 61
      },
      {
       "id": 3078,
-      "games": 88,
-      "wins": 41
+      "games": 85,
+      "wins": 39
      },
      {
       "id": 3036,
-      "games": 81,
-      "wins": 36
+      "games": 78,
+      "wins": 34
      },
      {
       "id": 6676,
-      "games": 72,
-      "wins": 36
+      "games": 69,
+      "wins": 34
      },
      {
       "id": 2523,
-      "games": 53,
+      "games": 52,
       "wins": 30
      }
     ],
@@ -2024,21 +2024,21 @@
       8313,
       8321
      ],
-     "games": 201,
-     "wins": 97
+     "games": 194,
+     "wins": 93
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 125,
-     "wins": 58
+     "games": 120,
+     "wins": 55
     }
    },
    "MIDDLE": {
-    "games": 34,
-    "wins": 12,
+    "games": 33,
+    "wins": 11,
     "items": [
      {
       "id": 3508,
@@ -2052,8 +2052,8 @@
      },
      {
       "id": 3078,
-      "games": 11,
-      "wins": 3
+      "games": 10,
+      "wins": 2
      },
      {
       "id": 6676,
@@ -2097,13 +2097,13 @@
       4,
       12
      ],
-     "games": 16,
-     "wins": 7
+     "games": 15,
+     "wins": 6
     }
    },
    "TOP": {
-    "games": 29,
-    "wins": 14,
+    "games": 28,
+    "wins": 13,
     "items": [
      {
       "id": 3078,
@@ -2122,8 +2122,8 @@
      },
      {
       "id": 3508,
-      "games": 10,
-      "wins": 6
+      "games": 9,
+      "wins": 5
      },
      {
       "id": 3036,
@@ -2150,32 +2150,32 @@
       8009,
       8017
      ],
-     "games": 12,
-     "wins": 8
+     "games": 11,
+     "wins": 7
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 17,
-     "wins": 8
+     "games": 16,
+     "wins": 7
     }
    }
   },
   "Darius": {
    "JUNGLE": {
-    "games": 42,
-    "wins": 24,
+    "games": 38,
+    "wins": 22,
     "items": [
      {
       "id": 3142,
-      "games": 40,
-      "wins": 22
+      "games": 36,
+      "wins": 20
      },
      {
       "id": 4401,
-      "games": 20,
+      "games": 19,
       "wins": 10
      },
      {
@@ -2185,12 +2185,12 @@
      },
      {
       "id": 6333,
-      "games": 17,
+      "games": 15,
       "wins": 6
      },
      {
       "id": 3161,
-      "games": 9,
+      "games": 8,
       "wins": 3
      },
      {
@@ -2213,98 +2213,98 @@
       9104,
       9111
      ],
-     "games": 36,
-     "wins": 18
+     "games": 32,
+     "wins": 16
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 42,
-     "wins": 24
+     "games": 38,
+     "wins": 22
     }
    },
    "TOP": {
-    "games": 98,
-    "wins": 51,
+    "games": 93,
+    "wins": 47,
     "items": [
      {
       "id": 3142,
-      "games": 47,
+      "games": 46,
       "wins": 23
      },
      {
       "id": 3742,
-      "games": 47,
-      "wins": 30
+      "games": 44,
+      "wins": 28
      },
      {
       "id": 6631,
-      "games": 33,
-      "wins": 22
+      "games": 30,
+      "wins": 19
      },
      {
       "id": 3053,
-      "games": 31,
-      "wins": 14
+      "games": 27,
+      "wins": 10
      },
      {
       "id": 6333,
-      "games": 25,
-      "wins": 14
+      "games": 24,
+      "wins": 13
      },
      {
       "id": 4401,
-      "games": 25,
+      "games": 24,
       "wins": 16
      }
     ],
     "boots": null,
     "runes": {
-     "primary": 8000,
-     "keystone": 8010,
+     "primary": 8200,
+     "keystone": 8230,
      "primaryRunes": [
-      9111,
-      9104,
-      8299
-     ],
-     "secondary": 8200,
-     "secondaryRunes": [
+      8275,
       8234,
-      8275
+      8236
      ],
-     "games": 37,
-     "wins": 17
+     "secondary": 8000,
+     "secondaryRunes": [
+      9104,
+      9111
+     ],
+     "games": 35,
+     "wins": 20
     },
     "spells": {
      "ids": [
       4,
       6
      ],
-     "games": 61,
-     "wins": 30
+     "games": 57,
+     "wins": 26
     }
    }
   },
   "Diana": {
    "JUNGLE": {
-    "games": 135,
+    "games": 134,
     "wins": 69,
     "items": [
      {
       "id": 2510,
-      "games": 80,
+      "games": 79,
       "wins": 42
      },
      {
       "id": 3157,
-      "games": 66,
+      "games": 65,
       "wins": 42
      },
      {
       "id": 4633,
-      "games": 64,
+      "games": 63,
       "wins": 35
      },
      {
@@ -2337,7 +2337,7 @@
       8304,
       8347
      ],
-     "games": 69,
+     "games": 68,
      "wins": 33
     },
     "spells": {
@@ -2345,30 +2345,30 @@
       4,
       11
      ],
-     "games": 135,
+     "games": 134,
      "wins": 69
     }
    }
   },
   "DrMundo": {
    "JUNGLE": {
-    "games": 33,
-    "wins": 15,
+    "games": 31,
+    "wins": 14,
     "items": [
      {
       "id": 3084,
-      "games": 33,
-      "wins": 15
-     },
-     {
-      "id": 3742,
-      "games": 22,
+      "games": 31,
       "wins": 14
      },
      {
-      "id": 3065,
+      "id": 3742,
       "games": 20,
-      "wins": 11
+      "wins": 13
+     },
+     {
+      "id": 3065,
+      "games": 18,
+      "wins": 10
      },
      {
       "id": 3143,
@@ -2377,7 +2377,7 @@
      },
      {
       "id": 3748,
-      "games": 4,
+      "games": 3,
       "wins": 1
      },
      {
@@ -2400,41 +2400,36 @@
       8304,
       8410
      ],
-     "games": 31,
-     "wins": 14
+     "games": 29,
+     "wins": 13
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 32,
-     "wins": 15
+     "games": 30,
+     "wins": 14
     }
    },
    "TOP": {
-    "games": 55,
+    "games": 52,
     "wins": 27,
     "items": [
      {
-      "id": 3084,
-      "games": 47,
-      "wins": 25
-     },
-     {
       "id": 3083,
-      "games": 46,
+      "games": 44,
       "wins": 23
      },
      {
-      "id": 3065,
-      "games": 17,
-      "wins": 11
+      "id": 3084,
+      "games": 44,
+      "wins": 25
      },
      {
-      "id": 3143,
-      "games": 7,
-      "wins": 3
+      "id": 3065,
+      "games": 16,
+      "wins": 11
      },
      {
       "id": 3748,
@@ -2442,8 +2437,13 @@
       "wins": 5
      },
      {
-      "id": 3742,
-      "games": 4,
+      "id": 3143,
+      "games": 5,
+      "wins": 3
+     },
+     {
+      "id": 2501,
+      "games": 3,
       "wins": 2
      }
     ],
@@ -2461,7 +2461,7 @@
       8304,
       8410
      ],
-     "games": 52,
+     "games": 50,
      "wins": 26
     },
     "spells": {
@@ -2469,39 +2469,39 @@
       4,
       12
      ],
-     "games": 48,
+     "games": 45,
      "wins": 21
     }
    }
   },
   "Draven": {
    "BOTTOM": {
-    "games": 135,
+    "games": 133,
     "wins": 69,
     "items": [
      {
       "id": 3031,
-      "games": 101,
+      "games": 99,
       "wins": 56
      },
      {
       "id": 2523,
-      "games": 96,
+      "games": 95,
       "wins": 49
      },
      {
       "id": 3036,
-      "games": 78,
+      "games": 77,
       "wins": 45
      },
      {
       "id": 3072,
-      "games": 62,
+      "games": 61,
       "wins": 35
      },
      {
       "id": 3032,
-      "games": 39,
+      "games": 38,
       "wins": 21
      },
      {
@@ -2524,7 +2524,7 @@
       8321,
       8347
      ],
-     "games": 130,
+     "games": 128,
      "wins": 66
     },
     "spells": {
@@ -2532,35 +2532,35 @@
       4,
       21
      ],
-     "games": 57,
+     "games": 55,
      "wins": 29
     }
    }
   },
   "Ekko": {
    "JUNGLE": {
-    "games": 73,
-    "wins": 33,
+    "games": 68,
+    "wins": 31,
     "items": [
      {
       "id": 2510,
-      "games": 67,
-      "wins": 30
+      "games": 62,
+      "wins": 28
      },
      {
       "id": 3115,
-      "games": 59,
-      "wins": 27
+      "games": 54,
+      "wins": 25
      },
      {
       "id": 3089,
-      "games": 41,
-      "wins": 19
+      "games": 38,
+      "wins": 17
      },
      {
       "id": 3135,
-      "games": 13,
-      "wins": 7
+      "games": 11,
+      "wins": 5
      },
      {
       "id": 4645,
@@ -2569,8 +2569,8 @@
      },
      {
       "id": 3157,
-      "games": 5,
-      "wins": 2
+      "games": 4,
+      "wins": 1
      }
     ],
     "boots": null,
@@ -2587,40 +2587,40 @@
       8304,
       8347
      ],
-     "games": 61,
-     "wins": 29
+     "games": 58,
+     "wins": 28
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 73,
-     "wins": 33
+     "games": 68,
+     "wins": 31
     }
    },
    "MIDDLE": {
-    "games": 174,
-    "wins": 89,
+    "games": 167,
+    "wins": 84,
     "items": [
      {
       "id": 2510,
-      "games": 158,
-      "wins": 82
+      "games": 151,
+      "wins": 77
      },
      {
       "id": 4646,
-      "games": 113,
-      "wins": 64
+      "games": 107,
+      "wins": 59
      },
      {
       "id": 3089,
-      "games": 84,
-      "wins": 46
+      "games": 79,
+      "wins": 42
      },
      {
       "id": 4645,
-      "games": 60,
+      "games": 59,
       "wins": 26
      },
      {
@@ -2630,14 +2630,14 @@
      },
      {
       "id": 3146,
-      "games": 14,
-      "wins": 7
+      "games": 12,
+      "wins": 5
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 159,
-     "wins": 81
+     "games": 152,
+     "wins": 76
     },
     "runes": {
      "primary": 8100,
@@ -2652,45 +2652,45 @@
       8017,
       9105
      ],
-     "games": 135,
-     "wins": 71
+     "games": 129,
+     "wins": 66
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 95,
-     "wins": 52
+     "games": 92,
+     "wins": 50
     }
    },
    "BOTTOM": {
-    "games": 33,
+    "games": 32,
     "wins": 18,
     "items": [
      {
       "id": 2510,
-      "games": 30,
+      "games": 29,
       "wins": 16
      },
      {
       "id": 4646,
-      "games": 18,
+      "games": 17,
       "wins": 9
      },
      {
       "id": 3089,
-      "games": 17,
+      "games": 16,
       "wins": 7
      },
      {
       "id": 4645,
-      "games": 12,
+      "games": 11,
       "wins": 5
      },
      {
       "id": 3135,
-      "games": 6,
+      "games": 5,
       "wins": 2
      },
      {
@@ -2713,7 +2713,7 @@
       8017,
       9105
      ],
-     "games": 29,
+     "games": 28,
      "wins": 17
     },
     "spells": {
@@ -2721,7 +2721,7 @@
       4,
       12
      ],
-     "games": 30,
+     "games": 29,
      "wins": 16
     }
    },
@@ -2789,28 +2789,28 @@
   },
   "Elise": {
    "JUNGLE": {
-    "games": 126,
-    "wins": 68,
+    "games": 122,
+    "wins": 66,
     "items": [
      {
       "id": 3100,
-      "games": 109,
-      "wins": 59
+      "games": 106,
+      "wins": 57
      },
      {
       "id": 4645,
-      "games": 86,
-      "wins": 48
+      "games": 85,
+      "wins": 47
      },
      {
       "id": 4646,
-      "games": 52,
-      "wins": 30
+      "games": 50,
+      "wins": 28
      },
      {
       "id": 3089,
-      "games": 25,
-      "wins": 15
+      "games": 24,
+      "wins": 14
      },
      {
       "id": 3135,
@@ -2837,30 +2837,30 @@
       8017,
       9104
      ],
-     "games": 68,
-     "wins": 38
+     "games": 65,
+     "wins": 36
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 126,
-     "wins": 68
+     "games": 122,
+     "wins": 66
     }
    },
    "UTILITY": {
-    "games": 60,
+    "games": 58,
     "wins": 26,
     "items": [
      {
       "id": 4646,
-      "games": 40,
+      "games": 39,
       "wins": 19
      },
      {
       "id": 4645,
-      "games": 23,
+      "games": 22,
       "wins": 13
      },
      {
@@ -2870,7 +2870,7 @@
      },
      {
       "id": 4005,
-      "games": 7,
+      "games": 6,
       "wins": 3
      },
      {
@@ -2898,7 +2898,7 @@
       8014,
       9111
      ],
-     "games": 27,
+     "games": 26,
      "wins": 11
     },
     "spells": {
@@ -2906,7 +2906,7 @@
       4,
       14
      ],
-     "games": 59,
+     "games": 57,
      "wins": 26
     }
    },
@@ -3037,23 +3037,23 @@
   },
   "Ezreal": {
    "BOTTOM": {
-    "games": 472,
-    "wins": 211,
+    "games": 458,
+    "wins": 202,
     "items": [
      {
       "id": 3078,
-      "games": 385,
-      "wins": 168
+      "games": 375,
+      "wins": 162
      },
      {
       "id": 2517,
-      "games": 156,
-      "wins": 79
+      "games": 154,
+      "wins": 78
      },
      {
       "id": 3161,
-      "games": 148,
-      "wins": 75
+      "games": 145,
+      "wins": 72
      },
      {
       "id": 6694,
@@ -3062,13 +3062,13 @@
      },
      {
       "id": 3146,
-      "games": 54,
-      "wins": 28
+      "games": 52,
+      "wins": 27
      },
      {
       "id": 3508,
-      "games": 47,
-      "wins": 24
+      "games": 45,
+      "wins": 22
      }
     ],
     "boots": null,
@@ -3085,16 +3085,16 @@
       8316,
       8321
      ],
-     "games": 400,
-     "wins": 175
+     "games": 391,
+     "wins": 169
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 261,
-     "wins": 119
+     "games": 255,
+     "wins": 115
     }
    },
    "MIDDLE": {
@@ -3165,12 +3165,12 @@
   },
   "Fiora": {
    "TOP": {
-    "games": 140,
+    "games": 138,
     "wins": 66,
     "items": [
      {
       "id": 3074,
-      "games": 136,
+      "games": 134,
       "wins": 65
      },
      {
@@ -3213,7 +3213,7 @@
       8237,
       8275
      ],
-     "games": 42,
+     "games": 41,
      "wins": 21
     },
     "spells": {
@@ -3221,30 +3221,30 @@
       4,
       14
      ],
-     "games": 117,
+     "games": 115,
      "wins": 57
     }
    }
   },
   "Fizz": {
    "JUNGLE": {
-    "games": 79,
-    "wins": 39,
+    "games": 76,
+    "wins": 36,
     "items": [
      {
       "id": 2510,
-      "games": 77,
-      "wins": 37
+      "games": 74,
+      "wins": 34
      },
      {
       "id": 3115,
-      "games": 63,
-      "wins": 33
+      "games": 62,
+      "wins": 32
      },
      {
       "id": 3157,
-      "games": 45,
-      "wins": 21
+      "games": 43,
+      "wins": 19
      },
      {
       "id": 8010,
@@ -3276,20 +3276,20 @@
       8135,
       8143
      ],
-     "games": 72,
-     "wins": 37
+     "games": 69,
+     "wins": 34
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 59,
-     "wins": 29
+     "games": 57,
+     "wins": 27
     }
    },
    "MIDDLE": {
-    "games": 41,
+    "games": 40,
     "wins": 18,
     "items": [
      {
@@ -3309,7 +3309,7 @@
      },
      {
       "id": 4645,
-      "games": 12,
+      "games": 11,
       "wins": 6
      },
      {
@@ -3349,20 +3349,20 @@
       4,
       14
      ],
-     "games": 40,
+     "games": 39,
      "wins": 18
     }
    }
   },
   "Galio": {
    "UTILITY": {
-    "games": 39,
-    "wins": 19,
+    "games": 35,
+    "wins": 17,
     "items": [
      {
       "id": 3190,
-      "games": 26,
-      "wins": 13
+      "games": 23,
+      "wins": 12
      },
      {
       "id": 3109,
@@ -3371,18 +3371,18 @@
      },
      {
       "id": 4005,
-      "games": 7,
-      "wins": 5
-     },
-     {
-      "id": 3050,
       "games": 6,
-      "wins": 2
+      "wins": 4
      },
      {
       "id": 3742,
       "games": 6,
       "wins": 3
+     },
+     {
+      "id": 3050,
+      "games": 5,
+      "wins": 1
      },
      {
       "id": 8020,
@@ -3404,31 +3404,26 @@
       8234,
       8275
      ],
-     "games": 25,
-     "wins": 14
+     "games": 24,
+     "wins": 13
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 32,
-     "wins": 16
+     "games": 29,
+     "wins": 15
     }
    },
    "MIDDLE": {
-    "games": 146,
-    "wins": 80,
+    "games": 141,
+    "wins": 76,
     "items": [
      {
       "id": 4005,
-      "games": 78,
-      "wins": 47
-     },
-     {
-      "id": 2504,
-      "games": 45,
-      "wins": 24
+      "games": 75,
+      "wins": 44
      },
      {
       "id": 3152,
@@ -3436,25 +3431,30 @@
       "wins": 25
      },
      {
+      "id": 2504,
+      "games": 43,
+      "wins": 22
+     },
+     {
       "id": 3157,
       "games": 33,
       "wins": 19
      },
      {
-      "id": 4646,
-      "games": 25,
-      "wins": 14
-     },
-     {
       "id": 6664,
       "games": 24,
       "wins": 9
+     },
+     {
+      "id": 4646,
+      "games": 24,
+      "wins": 13
      }
     ],
     "boots": {
      "id": 3173,
-     "games": 44,
-     "wins": 26
+     "games": 43,
+     "wins": 25
     },
     "runes": {
      "primary": 8200,
@@ -3469,36 +3469,36 @@
       8242,
       8444
      ],
-     "games": 105,
-     "wins": 54
+     "games": 103,
+     "wins": 52
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 94,
-     "wins": 50
+     "games": 91,
+     "wins": 47
     }
    },
    "TOP": {
-    "games": 27,
+    "games": 26,
     "wins": 13,
     "items": [
      {
       "id": 4005,
-      "games": 15,
+      "games": 14,
       "wins": 8
-     },
-     {
-      "id": 3152,
-      "games": 11,
-      "wins": 4
      },
      {
       "id": 2504,
       "games": 10,
       "wins": 6
+     },
+     {
+      "id": 3152,
+      "games": 10,
+      "wins": 4
      },
      {
       "id": 4646,
@@ -3530,7 +3530,7 @@
       8242,
       8444
      ],
-     "games": 22,
+     "games": 21,
      "wins": 10
     },
     "spells": {
@@ -3538,39 +3538,39 @@
       4,
       12
      ],
-     "games": 19,
+     "games": 18,
      "wins": 11
     }
    }
   },
   "Gangplank": {
    "TOP": {
-    "games": 72,
+    "games": 68,
     "wins": 35,
     "items": [
      {
       "id": 3508,
-      "games": 71,
+      "games": 67,
       "wins": 35
      },
      {
       "id": 3036,
-      "games": 29,
+      "games": 27,
       "wins": 13
      },
      {
       "id": 3031,
-      "games": 29,
+      "games": 26,
       "wins": 14
      },
      {
       "id": 6676,
-      "games": 22,
+      "games": 20,
       "wins": 10
      },
      {
       "id": 6673,
-      "games": 20,
+      "games": 19,
       "wins": 12
      },
      {
@@ -3593,7 +3593,7 @@
       8017,
       9105
      ],
-     "games": 20,
+     "games": 19,
      "wins": 13
     },
     "spells": {
@@ -3601,30 +3601,30 @@
       4,
       14
      ],
-     "games": 38,
+     "games": 34,
      "wins": 21
     }
    }
   },
   "Garen": {
    "TOP": {
-    "games": 72,
-    "wins": 33,
+    "games": 69,
+    "wins": 30,
     "items": [
      {
       "id": 6631,
-      "games": 69,
-      "wins": 32
+      "games": 66,
+      "wins": 29
      },
      {
       "id": 3142,
-      "games": 27,
-      "wins": 12
+      "games": 25,
+      "wins": 10
      },
      {
       "id": 3046,
-      "games": 19,
-      "wins": 11
+      "games": 17,
+      "wins": 9
      },
      {
       "id": 3071,
@@ -3656,26 +3656,26 @@
       8444,
       8451
      ],
-     "games": 33,
-     "wins": 17
+     "games": 30,
+     "wins": 14
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 64,
-     "wins": 28
+     "games": 61,
+     "wins": 25
     }
    },
    "MIDDLE": {
-    "games": 26,
-    "wins": 12,
+    "games": 24,
+    "wins": 10,
     "items": [
      {
       "id": 6631,
-      "games": 23,
-      "wins": 11
+      "games": 21,
+      "wins": 9
      },
      {
       "id": 3046,
@@ -3684,8 +3684,8 @@
      },
      {
       "id": 3142,
-      "games": 7,
-      "wins": 3
+      "games": 6,
+      "wins": 2
      },
      {
       "id": 3036,
@@ -3693,20 +3693,20 @@
       "wins": 2
      },
      {
-      "id": 3071,
-      "games": 5,
-      "wins": 3
-     },
-     {
       "id": 3031,
       "games": 4,
       "wins": 1
+     },
+     {
+      "id": 3071,
+      "games": 4,
+      "wins": 2
      }
     ],
     "boots": {
      "id": 3170,
-     "games": 15,
-     "wins": 7
+     "games": 13,
+     "wins": 5
     },
     "runes": {
      "primary": 8200,
@@ -3729,25 +3729,25 @@
       4,
       14
      ],
-     "games": 25,
-     "wins": 11
+     "games": 23,
+     "wins": 9
     }
    }
   },
   "Gnar": {
    "TOP": {
-    "games": 181,
-    "wins": 99,
+    "games": 177,
+    "wins": 98,
     "items": [
      {
       "id": 3078,
-      "games": 173,
-      "wins": 96
+      "games": 169,
+      "wins": 95
      },
      {
       "id": 3053,
-      "games": 83,
-      "wins": 50
+      "games": 80,
+      "wins": 49
      },
      {
       "id": 3071,
@@ -3784,38 +3784,38 @@
       8451,
       8473
      ],
-     "games": 122,
-     "wins": 61
+     "games": 118,
+     "wins": 60
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 171,
-     "wins": 94
+     "games": 167,
+     "wins": 93
     }
    }
   },
   "Gragas": {
    "TOP": {
-    "games": 67,
-    "wins": 37,
+    "games": 64,
+    "wins": 34,
     "items": [
      {
       "id": 3100,
-      "games": 37,
-      "wins": 20
+      "games": 36,
+      "wins": 19
      },
      {
       "id": 3152,
-      "games": 15,
-      "wins": 9
+      "games": 14,
+      "wins": 8
      },
      {
       "id": 6657,
-      "games": 12,
-      "wins": 8
+      "games": 11,
+      "wins": 7
      },
      {
       "id": 4645,
@@ -3823,14 +3823,14 @@
       "wins": 4
      },
      {
-      "id": 3157,
-      "games": 9,
-      "wins": 6
+      "id": 4629,
+      "games": 8,
+      "wins": 7
      },
      {
-      "id": 4005,
-      "games": 9,
-      "wins": 6
+      "id": 3157,
+      "games": 7,
+      "wins": 4
      }
     ],
     "boots": null,
@@ -3847,27 +3847,27 @@
       8345,
       8347
      ],
-     "games": 37,
-     "wins": 21
+     "games": 36,
+     "wins": 20
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 62,
-     "wins": 34
+     "games": 60,
+     "wins": 32
     }
    }
   },
   "Graves": {
    "JUNGLE": {
-    "games": 186,
-    "wins": 85,
+    "games": 183,
+    "wins": 84,
     "items": [
      {
       "id": 6676,
-      "games": 147,
+      "games": 146,
       "wins": 70
      },
      {
@@ -3877,12 +3877,12 @@
      },
      {
       "id": 3179,
-      "games": 81,
-      "wins": 39
+      "games": 78,
+      "wins": 38
      },
      {
       "id": 3036,
-      "games": 71,
+      "games": 70,
       "wins": 41
      },
      {
@@ -3892,7 +3892,7 @@
      },
      {
       "id": 3033,
-      "games": 27,
+      "games": 26,
       "wins": 14
      }
     ],
@@ -3910,27 +3910,27 @@
       8304,
       8347
      ],
-     "games": 105,
-     "wins": 48
+     "games": 102,
+     "wins": 47
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 186,
-     "wins": 85
+     "games": 183,
+     "wins": 84
     }
    }
   },
   "Gwen": {
    "TOP": {
-    "games": 50,
+    "games": 48,
     "wins": 24,
     "items": [
      {
       "id": 2510,
-      "games": 36,
+      "games": 35,
       "wins": 17
      },
      {
@@ -3986,23 +3986,23 @@
     }
    },
    "MIDDLE": {
-    "games": 27,
-    "wins": 14,
+    "games": 26,
+    "wins": 13,
     "items": [
      {
       "id": 4645,
-      "games": 24,
-      "wins": 12
+      "games": 23,
+      "wins": 11
      },
      {
       "id": 2510,
-      "games": 24,
-      "wins": 13
+      "games": 23,
+      "wins": 12
      },
      {
       "id": 3089,
-      "games": 16,
-      "wins": 8
+      "games": 15,
+      "wins": 7
      },
      {
       "id": 3135,
@@ -4022,8 +4022,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 26,
-     "wins": 14
+     "games": 25,
+     "wins": 13
     },
     "runes": {
      "primary": 8200,
@@ -4053,27 +4053,27 @@
   },
   "Hecarim": {
    "JUNGLE": {
-    "games": 100,
-    "wins": 45,
+    "games": 96,
+    "wins": 44,
     "items": [
      {
       "id": 6333,
-      "games": 74,
-      "wins": 39
+      "games": 71,
+      "wins": 38
      },
      {
       "id": 3161,
-      "games": 71,
-      "wins": 35
+      "games": 68,
+      "wins": 34
      },
      {
       "id": 2517,
-      "games": 43,
-      "wins": 26
+      "games": 42,
+      "wins": 25
      },
      {
       "id": 3071,
-      "games": 42,
+      "games": 40,
       "wins": 18
      },
      {
@@ -4101,38 +4101,33 @@
       9105,
       9111
      ],
-     "games": 97,
-     "wins": 42
+     "games": 93,
+     "wins": 41
     },
     "spells": {
      "ids": [
       6,
       11
      ],
-     "games": 100,
-     "wins": 45
+     "games": 96,
+     "wins": 44
     }
    }
   },
   "Heimerdinger": {
    "TOP": {
-    "games": 27,
-    "wins": 13,
+    "games": 24,
+    "wins": 10,
     "items": [
      {
       "id": 2503,
-      "games": 22,
-      "wins": 10
+      "games": 19,
+      "wins": 7
      },
      {
       "id": 3089,
-      "games": 14,
-      "wins": 9
-     },
-     {
-      "id": 4645,
-      "games": 5,
-      "wins": 4
+      "games": 11,
+      "wins": 6
      },
      {
       "id": 6653,
@@ -4148,6 +4143,11 @@
       "id": 3118,
       "games": 4,
       "wins": 1
+     },
+     {
+      "id": 4645,
+      "games": 3,
+      "wins": 2
      }
     ],
     "boots": null,
@@ -4164,27 +4164,27 @@
       8233,
       8237
      ],
-     "games": 18,
-     "wins": 11
+     "games": 16,
+     "wins": 9
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 22,
-     "wins": 10
+     "games": 20,
+     "wins": 8
     }
    }
   },
   "Hwei": {
    "MIDDLE": {
-    "games": 64,
+    "games": 62,
     "wins": 34,
     "items": [
      {
       "id": 2503,
-      "games": 60,
+      "games": 58,
       "wins": 31
      },
      {
@@ -4194,7 +4194,7 @@
      },
      {
       "id": 6653,
-      "games": 12,
+      "games": 11,
       "wins": 2
      },
      {
@@ -4215,7 +4215,7 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 41,
+     "games": 40,
      "wins": 22
     },
     "runes": {
@@ -4239,7 +4239,7 @@
       4,
       12
      ],
-     "games": 56,
+     "games": 54,
      "wins": 29
     }
    },
@@ -4372,27 +4372,27 @@
     }
    },
    "TOP": {
-    "games": 120,
+    "games": 118,
     "wins": 54,
     "items": [
      {
       "id": 3153,
-      "games": 116,
+      "games": 114,
       "wins": 54
      },
      {
       "id": 3181,
-      "games": 66,
+      "games": 65,
       "wins": 41
      },
      {
       "id": 6333,
-      "games": 36,
+      "games": 35,
       "wins": 16
      },
      {
       "id": 6672,
-      "games": 34,
+      "games": 33,
       "wins": 20
      },
      {
@@ -4420,7 +4420,7 @@
       8313,
       8316
      ],
-     "games": 75,
+     "games": 74,
      "wins": 35
     },
     "spells": {
@@ -4428,25 +4428,25 @@
       4,
       14
      ],
-     "games": 65,
+     "games": 64,
      "wins": 29
     }
    }
   },
   "Ivern": {
    "JUNGLE": {
-    "games": 45,
-    "wins": 32,
+    "games": 44,
+    "wins": 31,
     "items": [
      {
       "id": 3107,
-      "games": 32,
-      "wins": 23
+      "games": 31,
+      "wins": 22
      },
      {
       "id": 6617,
-      "games": 29,
-      "wins": 20
+      "games": 28,
+      "wins": 19
      },
      {
       "id": 6616,
@@ -4455,8 +4455,8 @@
      },
      {
       "id": 3504,
-      "games": 16,
-      "wins": 10
+      "games": 15,
+      "wins": 9
      },
      {
       "id": 3222,
@@ -4491,25 +4491,25 @@
       4,
       11
      ],
-     "games": 43,
-     "wins": 30
+     "games": 42,
+     "wins": 29
     }
    }
   },
   "Janna": {
    "UTILITY": {
-    "games": 193,
-    "wins": 97,
+    "games": 189,
+    "wins": 94,
     "items": [
      {
       "id": 6617,
-      "games": 145,
-      "wins": 80
+      "games": 142,
+      "wins": 78
      },
      {
       "id": 3107,
-      "games": 79,
-      "wins": 44
+      "games": 77,
+      "wins": 42
      },
      {
       "id": 2065,
@@ -4517,19 +4517,19 @@
       "wins": 35
      },
      {
-      "id": 6616,
-      "games": 27,
-      "wins": 11
-     },
-     {
       "id": 6621,
       "games": 27,
       "wins": 15
      },
      {
+      "id": 6616,
+      "games": 25,
+      "wins": 9
+     },
+     {
       "id": 3222,
-      "games": 17,
-      "wins": 7
+      "games": 15,
+      "wins": 5
      }
     ],
     "boots": null,
@@ -4546,36 +4546,36 @@
       8105,
       8126
      ],
-     "games": 140,
-     "wins": 75
+     "games": 136,
+     "wins": 72
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 192,
-     "wins": 97
+     "games": 188,
+     "wins": 94
     }
    },
    "TOP": {
-    "games": 59,
-    "wins": 28,
+    "games": 56,
+    "wins": 27,
     "items": [
      {
       "id": 2065,
-      "games": 39,
+      "games": 38,
       "wins": 19
      },
      {
       "id": 6617,
-      "games": 37,
-      "wins": 21
+      "games": 34,
+      "wins": 20
      },
      {
       "id": 3107,
-      "games": 7,
-      "wins": 5
+      "games": 6,
+      "wins": 4
      },
      {
       "id": 3222,
@@ -4607,52 +4607,52 @@
       8105,
       8126
      ],
-     "games": 37,
-     "wins": 18
+     "games": 35,
+     "wins": 17
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 42,
-     "wins": 19
+     "games": 40,
+     "wins": 18
     }
    }
   },
   "JarvanIV": {
    "JUNGLE": {
-    "games": 299,
-    "wins": 147,
+    "games": 290,
+    "wins": 143,
     "items": [
      {
       "id": 6333,
-      "games": 171,
-      "wins": 87
+      "games": 167,
+      "wins": 85
      },
      {
       "id": 3071,
-      "games": 125,
-      "wins": 59
+      "games": 121,
+      "wins": 57
      },
      {
       "id": 6698,
-      "games": 119,
-      "wins": 69
+      "games": 116,
+      "wins": 68
      },
      {
       "id": 6692,
-      "games": 95,
-      "wins": 40
+      "games": 91,
+      "wins": 38
      },
      {
       "id": 3026,
-      "games": 55,
-      "wins": 36
+      "games": 53,
+      "wins": 34
      },
      {
       "id": 6699,
-      "games": 51,
+      "games": 50,
       "wins": 30
      }
     ],
@@ -4670,53 +4670,53 @@
       8304,
       8347
      ],
-     "games": 279,
-     "wins": 137
+     "games": 270,
+     "wins": 133
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 299,
-     "wins": 147
+     "games": 290,
+     "wins": 143
     }
    }
   },
   "Jax": {
    "TOP": {
-    "games": 171,
-    "wins": 95,
+    "games": 162,
+    "wins": 89,
     "items": [
      {
       "id": 3078,
-      "games": 154,
-      "wins": 89
+      "games": 146,
+      "wins": 83
      },
      {
       "id": 3157,
-      "games": 37,
-      "wins": 28
+      "games": 35,
+      "wins": 27
      },
      {
       "id": 6631,
-      "games": 36,
-      "wins": 24
+      "games": 34,
+      "wins": 22
      },
      {
       "id": 3053,
-      "games": 29,
-      "wins": 20
+      "games": 27,
+      "wins": 18
      },
      {
       "id": 6610,
-      "games": 28,
-      "wins": 21
+      "games": 27,
+      "wins": 20
      },
      {
       "id": 3073,
-      "games": 27,
-      "wins": 14
+      "games": 24,
+      "wins": 13
      }
     ],
     "boots": null,
@@ -4733,52 +4733,52 @@
       8345,
       8347
      ],
-     "games": 73,
-     "wins": 39
+     "games": 69,
+     "wins": 38
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 87,
-     "wins": 47
+     "games": 84,
+     "wins": 46
     }
    }
   },
   "Jayce": {
    "TOP": {
-    "games": 260,
-    "wins": 119,
+    "games": 253,
+    "wins": 117,
     "items": [
      {
       "id": 3142,
-      "games": 183,
-      "wins": 83
+      "games": 177,
+      "wins": 81
      },
      {
       "id": 6699,
-      "games": 67,
+      "games": 65,
       "wins": 40
      },
      {
       "id": 6695,
-      "games": 64,
-      "wins": 32
-     },
-     {
-      "id": 6694,
-      "games": 45,
-      "wins": 24
+      "games": 63,
+      "wins": 31
      },
      {
       "id": 3036,
-      "games": 45,
-      "wins": 20
+      "games": 44,
+      "wins": 19
+     },
+     {
+      "id": 6694,
+      "games": 43,
+      "wins": 24
      },
      {
       "id": 3071,
-      "games": 26,
+      "games": 25,
       "wins": 14
      }
     ],
@@ -4796,30 +4796,30 @@
       8313,
       8347
      ],
-     "games": 92,
-     "wins": 43
+     "games": 88,
+     "wins": 42
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 183,
-     "wins": 83
+     "games": 178,
+     "wins": 81
     }
    },
    "JUNGLE": {
-    "games": 92,
+    "games": 91,
     "wins": 38,
     "items": [
      {
       "id": 6699,
-      "games": 82,
+      "games": 81,
       "wins": 35
      },
      {
       "id": 2520,
-      "games": 70,
+      "games": 69,
       "wins": 26
      },
      {
@@ -4829,7 +4829,7 @@
      },
      {
       "id": 6695,
-      "games": 32,
+      "games": 31,
       "wins": 16
      },
      {
@@ -4857,7 +4857,7 @@
       8017,
       9105
      ],
-     "games": 73,
+     "games": 72,
      "wins": 32
     },
     "spells": {
@@ -4865,7 +4865,7 @@
       4,
       11
      ],
-     "games": 92,
+     "games": 91,
      "wins": 38
     }
    },
@@ -4937,38 +4937,38 @@
   },
   "Jhin": {
    "BOTTOM": {
-    "games": 417,
-    "wins": 210,
+    "games": 400,
+    "wins": 205,
     "items": [
      {
       "id": 3031,
-      "games": 226,
-      "wins": 127
+      "games": 218,
+      "wins": 125
      },
      {
       "id": 3142,
-      "games": 196,
-      "wins": 106
+      "games": 190,
+      "wins": 104
      },
      {
       "id": 3095,
-      "games": 196,
-      "wins": 96
+      "games": 188,
+      "wins": 95
      },
      {
       "id": 3036,
-      "games": 162,
-      "wins": 81
+      "games": 154,
+      "wins": 80
      },
      {
       "id": 3094,
-      "games": 150,
-      "wins": 83
+      "games": 145,
+      "wins": 80
      },
      {
       "id": 6676,
-      "games": 100,
-      "wins": 49
+      "games": 97,
+      "wins": 48
      }
     ],
     "boots": null,
@@ -4985,38 +4985,33 @@
       8321,
       8347
      ],
-     "games": 289,
-     "wins": 145
+     "games": 279,
+     "wins": 142
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 244,
-     "wins": 121
+     "games": 233,
+     "wins": 117
     }
    }
   },
   "Jinx": {
    "BOTTOM": {
-    "games": 94,
-    "wins": 50,
+    "games": 92,
+    "wins": 49,
     "items": [
      {
       "id": 3031,
-      "games": 66,
-      "wins": 41
+      "games": 64,
+      "wins": 40
      },
      {
       "id": 3032,
-      "games": 54,
-      "wins": 30
-     },
-     {
-      "id": 3085,
-      "games": 46,
-      "wins": 26
+      "games": 52,
+      "wins": 29
      },
      {
       "id": 2523,
@@ -5024,9 +5019,14 @@
       "wins": 24
      },
      {
+      "id": 3085,
+      "games": 45,
+      "wins": 25
+     },
+     {
       "id": 3036,
-      "games": 27,
-      "wins": 14
+      "games": 26,
+      "wins": 13
      },
      {
       "id": 3046,
@@ -5048,8 +5048,8 @@
       8321,
       8347
      ],
-     "games": 87,
-     "wins": 46
+     "games": 85,
+     "wins": 45
     },
     "spells": {
      "ids": [
@@ -5063,28 +5063,28 @@
   },
   "KSante": {
    "TOP": {
-    "games": 245,
-    "wins": 125,
+    "games": 240,
+    "wins": 121,
     "items": [
      {
       "id": 6662,
-      "games": 174,
-      "wins": 94
+      "games": 169,
+      "wins": 90
      },
      {
       "id": 6665,
-      "games": 85,
+      "games": 84,
       "wins": 42
      },
      {
       "id": 2504,
-      "games": 79,
-      "wins": 47
+      "games": 78,
+      "wins": 46
      },
      {
       "id": 3143,
-      "games": 47,
-      "wins": 26
+      "games": 46,
+      "wins": 25
      },
      {
       "id": 3065,
@@ -5093,7 +5093,7 @@
      },
      {
       "id": 3050,
-      "games": 35,
+      "games": 34,
       "wins": 18
      }
     ],
@@ -5111,53 +5111,53 @@
       8345,
       8347
      ],
-     "games": 113,
-     "wins": 55
+     "games": 110,
+     "wins": 53
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 231,
-     "wins": 117
+     "games": 227,
+     "wins": 114
     }
    }
   },
   "Kaisa": {
    "BOTTOM": {
-    "games": 349,
-    "wins": 191,
+    "games": 335,
+    "wins": 184,
     "items": [
      {
       "id": 3124,
-      "games": 296,
-      "wins": 164
+      "games": 283,
+      "wins": 158
      },
      {
       "id": 6672,
-      "games": 292,
-      "wins": 160
+      "games": 280,
+      "wins": 154
      },
      {
       "id": 3302,
-      "games": 121,
-      "wins": 68
+      "games": 117,
+      "wins": 65
      },
      {
       "id": 3115,
-      "games": 102,
-      "wins": 60
+      "games": 97,
+      "wins": 59
      },
      {
       "id": 3157,
-      "games": 72,
-      "wins": 48
+      "games": 69,
+      "wins": 47
      },
      {
       "id": 3046,
-      "games": 48,
-      "wins": 28
+      "games": 45,
+      "wins": 25
      }
     ],
     "boots": null,
@@ -5174,48 +5174,48 @@
       8313,
       8321
      ],
-     "games": 348,
-     "wins": 190
+     "games": 334,
+     "wins": 183
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 131,
-     "wins": 66
+     "games": 127,
+     "wins": 64
     }
    }
   },
   "Kalista": {
    "BOTTOM": {
-    "games": 242,
-    "wins": 142,
+    "games": 239,
+    "wins": 139,
     "items": [
      {
       "id": 3087,
-      "games": 239,
-      "wins": 140
+      "games": 236,
+      "wins": 137
      },
      {
       "id": 3124,
-      "games": 218,
-      "wins": 131
+      "games": 215,
+      "wins": 128
      },
      {
       "id": 3302,
-      "games": 174,
-      "wins": 110
+      "games": 172,
+      "wins": 108
      },
      {
       "id": 6665,
-      "games": 82,
-      "wins": 51
+      "games": 81,
+      "wins": 50
      },
      {
       "id": 3143,
-      "games": 21,
-      "wins": 12
+      "games": 20,
+      "wins": 11
      },
      {
       "id": 3091,
@@ -5237,25 +5237,25 @@
       8135,
       8143
      ],
-     "games": 135,
-     "wins": 81
+     "games": 134,
+     "wins": 80
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 101,
-     "wins": 59
+     "games": 100,
+     "wins": 58
     }
    },
    "TOP": {
-    "games": 22,
+    "games": 21,
     "wins": 8,
     "items": [
      {
       "id": 3124,
-      "games": 20,
+      "games": 19,
       "wins": 8
      },
      {
@@ -5265,7 +5265,7 @@
      },
      {
       "id": 3302,
-      "games": 13,
+      "games": 12,
       "wins": 4
      },
      {
@@ -5279,8 +5279,8 @@
       "wins": 2
      },
      {
-      "id": 3091,
-      "games": 3,
+      "id": 3072,
+      "games": 2,
       "wins": 1
      }
     ],
@@ -5313,33 +5313,33 @@
   },
   "Karma": {
    "UTILITY": {
-    "games": 223,
-    "wins": 106,
+    "games": 214,
+    "wins": 103,
     "items": [
      {
       "id": 6617,
-      "games": 133,
-      "wins": 63
+      "games": 131,
+      "wins": 62
      },
      {
       "id": 6620,
-      "games": 113,
+      "games": 108,
       "wins": 54
      },
      {
       "id": 3107,
-      "games": 63,
-      "wins": 29
+      "games": 61,
+      "wins": 28
      },
      {
       "id": 3222,
-      "games": 63,
+      "games": 61,
       "wins": 29
      },
      {
       "id": 2065,
-      "games": 34,
-      "wins": 19
+      "games": 31,
+      "wins": 18
      },
      {
       "id": 6616,
@@ -5361,7 +5361,7 @@
       8304,
       8347
      ],
-     "games": 88,
+     "games": 85,
      "wins": 45
     },
     "spells": {
@@ -5369,30 +5369,30 @@
       4,
       7
      ],
-     "games": 218,
-     "wins": 106
+     "games": 209,
+     "wins": 103
     }
    }
   },
   "Karthus": {
    "BOTTOM": {
-    "games": 71,
-    "wins": 37,
+    "games": 67,
+    "wins": 35,
     "items": [
      {
       "id": 2503,
-      "games": 70,
-      "wins": 37
+      "games": 66,
+      "wins": 35
      },
      {
       "id": 4645,
-      "games": 51,
-      "wins": 29
+      "games": 48,
+      "wins": 27
      },
      {
       "id": 6653,
-      "games": 30,
-      "wins": 22
+      "games": 28,
+      "wins": 21
      },
      {
       "id": 3089,
@@ -5401,12 +5401,12 @@
      },
      {
       "id": 3135,
-      "games": 20,
+      "games": 19,
       "wins": 14
      },
      {
       "id": 3157,
-      "games": 14,
+      "games": 13,
       "wins": 9
      }
     ],
@@ -5424,40 +5424,40 @@
       8009,
       8299
      ],
-     "games": 57,
-     "wins": 28
+     "games": 53,
+     "wins": 26
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 69,
-     "wins": 36
+     "games": 65,
+     "wins": 34
     }
    },
    "JUNGLE": {
-    "games": 48,
+    "games": 46,
     "wins": 18,
     "items": [
      {
       "id": 2503,
-      "games": 48,
+      "games": 46,
       "wins": 18
      },
      {
       "id": 4645,
-      "games": 36,
+      "games": 34,
       "wins": 12
      },
      {
       "id": 3089,
-      "games": 30,
+      "games": 28,
       "wins": 11
      },
      {
       "id": 3135,
-      "games": 13,
+      "games": 11,
       "wins": 7
      },
      {
@@ -5485,7 +5485,7 @@
       8106,
       8126
      ],
-     "games": 19,
+     "games": 17,
      "wins": 4
     },
     "spells": {
@@ -5493,51 +5493,51 @@
       4,
       11
      ],
-     "games": 41,
+     "games": 39,
      "wins": 15
     }
    }
   },
   "Kassadin": {
    "MIDDLE": {
-    "games": 74,
-    "wins": 37,
+    "games": 69,
+    "wins": 35,
     "items": [
      {
       "id": 3118,
-      "games": 64,
-      "wins": 36
+      "games": 60,
+      "wins": 34
      },
      {
       "id": 3157,
-      "games": 33,
+      "games": 31,
       "wins": 20
      },
      {
       "id": 6657,
-      "games": 27,
+      "games": 25,
       "wins": 13
      },
      {
       "id": 3089,
-      "games": 11,
+      "games": 10,
       "wins": 9
-     },
-     {
-      "id": 3135,
-      "games": 5,
-      "wins": 3
      },
      {
       "id": 3003,
       "games": 5,
       "wins": 4
+     },
+     {
+      "id": 3135,
+      "games": 4,
+      "wins": 2
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 45,
-     "wins": 25
+     "games": 44,
+     "wins": 24
     },
     "runes": {
      "primary": 8100,
@@ -5552,59 +5552,59 @@
       8009,
       8017
      ],
-     "games": 30,
-     "wins": 14
+     "games": 28,
+     "wins": 13
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 57,
-     "wins": 29
+     "games": 53,
+     "wins": 28
     }
    }
   },
   "Katarina": {
    "MIDDLE": {
-    "games": 110,
-    "wins": 52,
+    "games": 102,
+    "wins": 48,
     "items": [
      {
       "id": 6672,
-      "games": 63,
-      "wins": 29
+      "games": 57,
+      "wins": 26
      },
      {
       "id": 3302,
-      "games": 48,
-      "wins": 23
-     },
-     {
-      "id": 3153,
-      "games": 46,
-      "wins": 23
-     },
-     {
-      "id": 3100,
-      "games": 41,
+      "games": 43,
       "wins": 20
      },
      {
+      "id": 3153,
+      "games": 42,
+      "wins": 21
+     },
+     {
+      "id": 3100,
+      "games": 39,
+      "wins": 19
+     },
+     {
       "id": 4645,
-      "games": 37,
-      "wins": 18
+      "games": 35,
+      "wins": 17
      },
      {
       "id": 3089,
-      "games": 16,
-      "wins": 10
+      "games": 15,
+      "wins": 9
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 41,
-     "wins": 19
+     "games": 39,
+     "wins": 18
     },
     "runes": {
      "primary": 8000,
@@ -5619,16 +5619,16 @@
       8451,
       8473
      ],
-     "games": 75,
-     "wins": 36
+     "games": 68,
+     "wins": 32
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 99,
-     "wins": 46
+     "games": 93,
+     "wins": 43
     }
    }
   },
@@ -5825,8 +5825,8 @@
   },
   "Kennen": {
    "TOP": {
-    "games": 81,
-    "wins": 44,
+    "games": 79,
+    "wins": 43,
     "items": [
      {
       "id": 4645,
@@ -5835,28 +5835,28 @@
      },
      {
       "id": 3152,
-      "games": 33,
+      "games": 32,
       "wins": 21
      },
      {
       "id": 3146,
-      "games": 24,
-      "wins": 14
+      "games": 23,
+      "wins": 13
      },
      {
       "id": 3157,
-      "games": 21,
-      "wins": 11
-     },
-     {
-      "id": 3135,
-      "games": 17,
-      "wins": 11
+      "games": 19,
+      "wins": 10
      },
      {
       "id": 4646,
       "games": 15,
       "wins": 8
+     },
+     {
+      "id": 3135,
+      "games": 15,
+      "wins": 10
      }
     ],
     "boots": null,
@@ -5881,40 +5881,40 @@
       4,
       14
      ],
-     "games": 57,
-     "wins": 34
+     "games": 55,
+     "wins": 33
     }
    }
   },
   "Khazix": {
    "JUNGLE": {
-    "games": 216,
-    "wins": 103,
+    "games": 207,
+    "wins": 98,
     "items": [
      {
       "id": 3179,
-      "games": 205,
-      "wins": 98
+      "games": 196,
+      "wins": 93
      },
      {
       "id": 6699,
-      "games": 163,
-      "wins": 77
+      "games": 154,
+      "wins": 72
      },
      {
       "id": 3814,
-      "games": 65,
-      "wins": 39
+      "games": 61,
+      "wins": 37
      },
      {
       "id": 6694,
-      "games": 50,
-      "wins": 25
+      "games": 47,
+      "wins": 23
      },
      {
       "id": 6695,
-      "games": 47,
-      "wins": 27
+      "games": 46,
+      "wins": 26
      },
      {
       "id": 2520,
@@ -5936,32 +5936,32 @@
       8313,
       8321
      ],
-     "games": 151,
-     "wins": 76
+     "games": 143,
+     "wins": 72
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 196,
-     "wins": 93
+     "games": 188,
+     "wins": 89
     }
    }
   },
   "Kindred": {
    "JUNGLE": {
-    "games": 57,
-    "wins": 24,
+    "games": 54,
+    "wins": 23,
     "items": [
      {
       "id": 3078,
-      "games": 38,
-      "wins": 16
+      "games": 35,
+      "wins": 15
      },
      {
       "id": 6676,
-      "games": 35,
+      "games": 33,
       "wins": 20
      },
      {
@@ -5971,7 +5971,7 @@
      },
      {
       "id": 2523,
-      "games": 18,
+      "games": 17,
       "wins": 7
      },
      {
@@ -5999,37 +5999,37 @@
       8304,
       8347
      ],
-     "games": 31,
-     "wins": 18
+     "games": 29,
+     "wins": 17
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 57,
-     "wins": 24
+     "games": 54,
+     "wins": 23
     }
    }
   },
   "Kled": {
    "TOP": {
-    "games": 66,
-    "wins": 36,
+    "games": 62,
+    "wins": 35,
     "items": [
      {
       "id": 3748,
-      "games": 61,
-      "wins": 33
+      "games": 57,
+      "wins": 32
      },
      {
       "id": 3071,
-      "games": 46,
-      "wins": 26
+      "games": 42,
+      "wins": 25
      },
      {
       "id": 2501,
-      "games": 14,
+      "games": 13,
       "wins": 7
      },
      {
@@ -6050,60 +6050,60 @@
     ],
     "boots": null,
     "runes": {
-     "primary": 8000,
-     "keystone": 8010,
+     "primary": 8400,
+     "keystone": 8437,
      "primaryRunes": [
-      9111,
-      9104,
-      8299
-     ],
-     "secondary": 8400,
-     "secondaryRunes": [
+      8446,
       8444,
-      8446
+      8451
      ],
-     "games": 28,
-     "wins": 16
+     "secondary": 8000,
+     "secondaryRunes": [
+      8299,
+      9104
+     ],
+     "games": 25,
+     "wins": 15
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 29,
-     "wins": 17
+     "games": 27,
+     "wins": 16
     }
    }
   },
   "KogMaw": {
    "MIDDLE": {
-    "games": 55,
-    "wins": 31,
+    "games": 53,
+    "wins": 30,
     "items": [
      {
       "id": 2510,
-      "games": 39,
+      "games": 38,
       "wins": 21
      },
      {
       "id": 4645,
-      "games": 35,
-      "wins": 21
+      "games": 34,
+      "wins": 20
      },
      {
       "id": 3089,
-      "games": 28,
+      "games": 27,
       "wins": 14
      },
      {
       "id": 4646,
-      "games": 18,
+      "games": 17,
       "wins": 10
      },
      {
       "id": 6655,
-      "games": 11,
-      "wins": 8
+      "games": 10,
+      "wins": 7
      },
      {
       "id": 3135,
@@ -6113,8 +6113,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 54,
-     "wins": 31
+     "games": 52,
+     "wins": 30
     },
     "runes": {
      "primary": 8200,
@@ -6129,7 +6129,7 @@
       8313,
       8321
      ],
-     "games": 27,
+     "games": 26,
      "wins": 16
     },
     "spells": {
@@ -6137,8 +6137,8 @@
       4,
       6
      ],
-     "games": 34,
-     "wins": 19
+     "games": 32,
+     "wins": 18
     }
    },
    "BOTTOM": {
@@ -6205,44 +6205,44 @@
   },
   "Leblanc": {
    "MIDDLE": {
-    "games": 126,
-    "wins": 60,
+    "games": 119,
+    "wins": 56,
     "items": [
      {
       "id": 6655,
-      "games": 91,
-      "wins": 41
+      "games": 85,
+      "wins": 37
      },
      {
       "id": 4645,
-      "games": 72,
-      "wins": 35
+      "games": 69,
+      "wins": 34
      },
      {
       "id": 4646,
-      "games": 50,
-      "wins": 23
+      "games": 49,
+      "wins": 22
      },
      {
       "id": 3089,
-      "games": 42,
-      "wins": 20
+      "games": 37,
+      "wins": 17
      },
      {
       "id": 3135,
-      "games": 22,
-      "wins": 15
+      "games": 20,
+      "wins": 14
      },
      {
       "id": 3157,
-      "games": 16,
-      "wins": 8
+      "games": 15,
+      "wins": 7
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 112,
-     "wins": 54
+     "games": 105,
+     "wins": 50
     },
     "runes": {
      "primary": 8100,
@@ -6257,31 +6257,31 @@
       8226,
       8237
      ],
-     "games": 105,
-     "wins": 50
+     "games": 100,
+     "wins": 47
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 98,
-     "wins": 46
+     "games": 95,
+     "wins": 45
     }
    },
    "UTILITY": {
-    "games": 21,
-    "wins": 15,
+    "games": 20,
+    "wins": 14,
     "items": [
      {
       "id": 4646,
-      "games": 17,
-      "wins": 14
+      "games": 16,
+      "wins": 13
      },
      {
       "id": 4645,
-      "games": 9,
-      "wins": 7
+      "games": 8,
+      "wins": 6
      },
      {
       "id": 6655,
@@ -6297,11 +6297,6 @@
       "id": 3152,
       "games": 1,
       "wins": 0
-     },
-     {
-      "id": 3089,
-      "games": 1,
-      "wins": 1
      }
     ],
     "boots": null,
@@ -6318,53 +6313,53 @@
       8226,
       8237
      ],
-     "games": 18,
-     "wins": 13
+     "games": 17,
+     "wins": 12
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 20,
-     "wins": 14
+     "games": 19,
+     "wins": 13
     }
    }
   },
   "LeeSin": {
    "JUNGLE": {
-    "games": 374,
-    "wins": 202,
+    "games": 361,
+    "wins": 194,
     "items": [
      {
       "id": 3071,
-      "games": 267,
-      "wins": 144
+      "games": 254,
+      "wins": 136
      },
      {
       "id": 6333,
-      "games": 238,
-      "wins": 143
+      "games": 227,
+      "wins": 136
      },
      {
       "id": 6692,
-      "games": 230,
-      "wins": 122
+      "games": 224,
+      "wins": 118
      },
      {
       "id": 3026,
-      "games": 93,
-      "wins": 60
+      "games": 89,
+      "wins": 58
      },
      {
       "id": 3156,
-      "games": 62,
-      "wins": 38
+      "games": 60,
+      "wins": 37
      },
      {
       "id": 6698,
-      "games": 43,
-      "wins": 27
+      "games": 40,
+      "wins": 24
      }
     ],
     "boots": null,
@@ -6381,48 +6376,48 @@
       8304,
       8347
      ],
-     "games": 366,
-     "wins": 195
+     "games": 353,
+     "wins": 187
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 374,
-     "wins": 202
+     "games": 361,
+     "wins": 194
     }
    }
   },
   "Leona": {
    "UTILITY": {
-    "games": 194,
-    "wins": 98,
+    "games": 188,
+    "wins": 94,
     "items": [
      {
       "id": 3190,
-      "games": 121,
-      "wins": 62
+      "games": 118,
+      "wins": 59
      },
      {
       "id": 3109,
-      "games": 113,
-      "wins": 63
+      "games": 109,
+      "wins": 60
      },
      {
       "id": 2525,
-      "games": 60,
-      "wins": 33
+      "games": 59,
+      "wins": 32
      },
      {
       "id": 3050,
-      "games": 33,
-      "wins": 19
+      "games": 32,
+      "wins": 18
      },
      {
       "id": 8020,
-      "games": 15,
-      "wins": 8
+      "games": 14,
+      "wins": 7
      },
      {
       "id": 2524,
@@ -6444,33 +6439,33 @@
       8306,
       8347
      ],
-     "games": 135,
-     "wins": 66
+     "games": 131,
+     "wins": 63
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 135,
-     "wins": 65
+     "games": 129,
+     "wins": 61
     }
    }
   },
   "Lillia": {
    "JUNGLE": {
-    "games": 82,
-    "wins": 45,
+    "games": 80,
+    "wins": 44,
     "items": [
      {
       "id": 6653,
-      "games": 77,
-      "wins": 44
+      "games": 75,
+      "wins": 43
      },
      {
       "id": 3157,
-      "games": 50,
-      "wins": 26
+      "games": 48,
+      "wins": 25
      },
      {
       "id": 4633,
@@ -6479,12 +6474,12 @@
      },
      {
       "id": 4646,
-      "games": 24,
-      "wins": 11
+      "games": 22,
+      "wins": 10
      },
      {
       "id": 3089,
-      "games": 14,
+      "games": 13,
       "wins": 10
      },
      {
@@ -6507,28 +6502,28 @@
       8304,
       8347
      ],
-     "games": 80,
-     "wins": 44
+     "games": 78,
+     "wins": 43
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 82,
-     "wins": 45
+     "games": 80,
+     "wins": 44
     }
    }
   },
   "Lissandra": {
    "MIDDLE": {
-    "games": 34,
-    "wins": 16,
+    "games": 32,
+    "wins": 14,
     "items": [
      {
       "id": 3118,
-      "games": 18,
-      "wins": 9
+      "games": 17,
+      "wins": 8
      },
      {
       "id": 3152,
@@ -6537,8 +6532,8 @@
      },
      {
       "id": 2503,
-      "games": 13,
-      "wins": 6
+      "games": 12,
+      "wins": 5
      },
      {
       "id": 4645,
@@ -6547,19 +6542,19 @@
      },
      {
       "id": 3157,
-      "games": 9,
-      "wins": 5
+      "games": 7,
+      "wins": 3
      },
      {
-      "id": 4005,
+      "id": 3089,
       "games": 6,
-      "wins": 5
+      "wins": 3
      }
     ],
     "boots": {
      "id": 3171,
-     "games": 19,
-     "wins": 8
+     "games": 17,
+     "wins": 6
     },
     "runes": {
      "primary": 8100,
@@ -6582,34 +6577,34 @@
       4,
       12
      ],
-     "games": 23,
-     "wins": 14
+     "games": 21,
+     "wins": 12
     }
    }
   },
   "Locke": {
    "MIDDLE": {
-    "games": 173,
-    "wins": 83,
+    "games": 166,
+    "wins": 81,
     "items": [
      {
       "id": 3100,
-      "games": 156,
-      "wins": 79
+      "games": 152,
+      "wins": 78
      },
      {
       "id": 4646,
-      "games": 96,
-      "wins": 51
+      "games": 90,
+      "wins": 49
      },
      {
       "id": 4645,
-      "games": 70,
-      "wins": 28
+      "games": 65,
+      "wins": 26
      },
      {
       "id": 3157,
-      "games": 55,
+      "games": 53,
       "wins": 29
      },
      {
@@ -6619,14 +6614,14 @@
      },
      {
       "id": 3135,
-      "games": 22,
+      "games": 19,
       "wins": 7
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 137,
-     "wins": 68
+     "games": 133,
+     "wins": 67
     },
     "runes": {
      "primary": 8100,
@@ -6641,16 +6636,16 @@
       8453,
       8473
      ],
-     "games": 82,
-     "wins": 39
+     "games": 79,
+     "wins": 38
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 112,
-     "wins": 54
+     "games": 106,
+     "wins": 53
     }
    },
    "JUNGLE": {
@@ -6717,38 +6712,38 @@
   },
   "Lucian": {
    "BOTTOM": {
-    "games": 55,
-    "wins": 20,
+    "games": 53,
+    "wins": 19,
     "items": [
      {
       "id": 3508,
-      "games": 54,
-      "wins": 20
+      "games": 52,
+      "wins": 19
      },
      {
       "id": 6675,
-      "games": 36,
-      "wins": 15
+      "games": 35,
+      "wins": 14
      },
      {
       "id": 3031,
-      "games": 35,
-      "wins": 13
+      "games": 33,
+      "wins": 12
      },
      {
       "id": 3036,
-      "games": 19,
-      "wins": 8
+      "games": 17,
+      "wins": 7
      },
      {
-      "id": 3072,
-      "games": 6,
-      "wins": 2
-     },
-     {
-      "id": 6676,
+      "id": 3094,
       "games": 5,
       "wins": 1
+     },
+     {
+      "id": 3033,
+      "games": 4,
+      "wins": 3
      }
     ],
     "boots": null,
@@ -6765,53 +6760,53 @@
       8313,
       8321
      ],
-     "games": 48,
-     "wins": 17
+     "games": 46,
+     "wins": 16
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 29,
-     "wins": 11
+     "games": 27,
+     "wins": 10
     }
    }
   },
   "Lulu": {
    "UTILITY": {
-    "games": 390,
-    "wins": 204,
+    "games": 377,
+    "wins": 198,
     "items": [
      {
       "id": 3504,
-      "games": 309,
-      "wins": 159
+      "games": 300,
+      "wins": 156
      },
      {
       "id": 3109,
-      "games": 179,
-      "wins": 101
+      "games": 172,
+      "wins": 97
      },
      {
       "id": 3222,
-      "games": 143,
+      "games": 141,
       "wins": 86
      },
      {
       "id": 2065,
-      "games": 57,
-      "wins": 34
+      "games": 54,
+      "wins": 31
      },
      {
       "id": 3107,
-      "games": 45,
-      "wins": 25
+      "games": 44,
+      "wins": 24
      },
      {
       "id": 6617,
-      "games": 44,
-      "wins": 23
+      "games": 40,
+      "wins": 22
      }
     ],
     "boots": null,
@@ -6828,16 +6823,16 @@
       8304,
       8347
      ],
-     "games": 251,
-     "wins": 133
+     "games": 245,
+     "wins": 130
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 360,
-     "wins": 184
+     "games": 349,
+     "wins": 180
     }
    }
   },
@@ -6904,18 +6899,18 @@
     }
    },
    "BOTTOM": {
-    "games": 30,
-    "wins": 15,
+    "games": 29,
+    "wins": 14,
     "items": [
      {
       "id": 4646,
-      "games": 23,
-      "wins": 12
+      "games": 22,
+      "wins": 11
      },
      {
       "id": 3118,
-      "games": 19,
-      "wins": 11
+      "games": 18,
+      "wins": 10
      },
      {
       "id": 6655,
@@ -6924,8 +6919,8 @@
      },
      {
       "id": 3089,
-      "games": 9,
-      "wins": 7
+      "games": 8,
+      "wins": 6
      },
      {
       "id": 4645,
@@ -6934,8 +6929,8 @@
      },
      {
       "id": 4628,
-      "games": 4,
-      "wins": 2
+      "games": 3,
+      "wins": 1
      }
     ],
     "boots": null,
@@ -6960,20 +6955,20 @@
       4,
       12
      ],
-     "games": 18,
-     "wins": 7
+     "games": 17,
+     "wins": 6
     }
    }
   },
   "Malphite": {
    "TOP": {
-    "games": 149,
-    "wins": 72,
+    "games": 143,
+    "wins": 67,
     "items": [
      {
       "id": 3110,
-      "games": 71,
-      "wins": 35
+      "games": 67,
+      "wins": 31
      },
      {
       "id": 3068,
@@ -6987,18 +6982,18 @@
      },
      {
       "id": 3118,
-      "games": 33,
-      "wins": 18
+      "games": 31,
+      "wins": 17
      },
      {
       "id": 3050,
-      "games": 29,
-      "wins": 16
+      "games": 28,
+      "wins": 15
      },
      {
       "id": 3075,
-      "games": 25,
-      "wins": 11
+      "games": 23,
+      "wins": 9
      }
     ],
     "boots": null,
@@ -7015,16 +7010,16 @@
       8444,
       8451
      ],
-     "games": 69,
-     "wins": 32
+     "games": 66,
+     "wins": 30
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 140,
-     "wins": 70
+     "games": 134,
+     "wins": 65
     }
    }
   },
@@ -7097,13 +7092,13 @@
   },
   "Mel": {
    "MIDDLE": {
-    "games": 31,
-    "wins": 20,
+    "games": 30,
+    "wins": 19,
     "items": [
      {
       "id": 2503,
-      "games": 20,
-      "wins": 12
+      "games": 19,
+      "wins": 11
      },
      {
       "id": 3089,
@@ -7121,20 +7116,20 @@
       "wins": 6
      },
      {
-      "id": 3152,
-      "games": 8,
-      "wins": 4
-     },
-     {
       "id": 3157,
       "games": 8,
       "wins": 6
+     },
+     {
+      "id": 3152,
+      "games": 7,
+      "wins": 3
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 18,
-     "wins": 13
+     "games": 17,
+     "wins": 12
     },
     "runes": {
      "primary": 8200,
@@ -7149,41 +7144,36 @@
       8017,
       9105
      ],
-     "games": 28,
-     "wins": 18
+     "games": 27,
+     "wins": 17
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 21,
-     "wins": 14
+     "games": 20,
+     "wins": 13
     }
    },
    "BOTTOM": {
-    "games": 40,
-    "wins": 16,
+    "games": 36,
+    "wins": 15,
     "items": [
      {
       "id": 2503,
-      "games": 24,
+      "games": 21,
       "wins": 10
      },
      {
       "id": 4645,
-      "games": 20,
+      "games": 19,
       "wins": 7
      },
      {
       "id": 3089,
-      "games": 20,
-      "wins": 9
-     },
-     {
-      "id": 4629,
-      "games": 12,
-      "wins": 5
+      "games": 18,
+      "wins": 8
      },
      {
       "id": 6655,
@@ -7194,6 +7184,11 @@
       "id": 3157,
       "games": 9,
       "wins": 5
+     },
+     {
+      "id": 4629,
+      "games": 9,
+      "wins": 4
      }
     ],
     "boots": null,
@@ -7210,37 +7205,37 @@
       8017,
       9105
      ],
-     "games": 34,
-     "wins": 15
+     "games": 30,
+     "wins": 14
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 35,
-     "wins": 15
+     "games": 31,
+     "wins": 14
     }
    }
   },
   "Milio": {
    "UTILITY": {
-    "games": 27,
+    "games": 26,
     "wins": 11,
     "items": [
      {
       "id": 3504,
-      "games": 18,
+      "games": 17,
       "wins": 8
      },
      {
       "id": 6620,
-      "games": 14,
+      "games": 13,
       "wins": 4
      },
      {
       "id": 6617,
-      "games": 11,
+      "games": 10,
       "wins": 4
      },
      {
@@ -7273,7 +7268,7 @@
       8453,
       8473
      ],
-     "games": 16,
+     "games": 15,
      "wins": 8
     },
     "spells": {
@@ -7281,40 +7276,40 @@
       4,
       7
      ],
-     "games": 27,
+     "games": 26,
      "wins": 11
     }
    }
   },
   "MissFortune": {
    "BOTTOM": {
-    "games": 42,
-    "wins": 20,
+    "games": 40,
+    "wins": 19,
     "items": [
      {
       "id": 3072,
-      "games": 26,
-      "wins": 15
+      "games": 24,
+      "wins": 14
      },
      {
       "id": 6676,
-      "games": 24,
+      "games": 23,
       "wins": 12
      },
      {
       "id": 3031,
-      "games": 20,
-      "wins": 11
+      "games": 19,
+      "wins": 10
      },
      {
       "id": 3036,
-      "games": 16,
-      "wins": 8
+      "games": 14,
+      "wins": 7
      },
      {
       "id": 2523,
-      "games": 10,
-      "wins": 5
+      "games": 9,
+      "wins": 4
      },
      {
       "id": 3033,
@@ -7336,7 +7331,7 @@
       8321,
       8347
      ],
-     "games": 31,
+     "games": 30,
      "wins": 13
     },
     "spells": {
@@ -7344,30 +7339,30 @@
       4,
       21
      ],
-     "games": 27,
-     "wins": 15
+     "games": 26,
+     "wins": 14
     }
    }
   },
   "MonkeyKing": {
    "JUNGLE": {
-    "games": 143,
-    "wins": 63,
+    "games": 139,
+    "wins": 62,
     "items": [
      {
       "id": 3078,
-      "games": 142,
-      "wins": 63
+      "games": 138,
+      "wins": 62
      },
      {
       "id": 3071,
-      "games": 112,
-      "wins": 54
+      "games": 109,
+      "wins": 53
      },
      {
       "id": 6333,
-      "games": 57,
-      "wins": 30
+      "games": 55,
+      "wins": 29
      },
      {
       "id": 3026,
@@ -7399,38 +7394,38 @@
       8304,
       8347
      ],
-     "games": 135,
-     "wins": 60
+     "games": 131,
+     "wins": 59
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 143,
-     "wins": 63
+     "games": 139,
+     "wins": 62
     }
    }
   },
   "Mordekaiser": {
    "TOP": {
-    "games": 29,
-    "wins": 15,
+    "games": 26,
+    "wins": 14,
     "items": [
      {
       "id": 2510,
-      "games": 20,
+      "games": 18,
       "wins": 9
      },
      {
       "id": 4633,
-      "games": 19,
-      "wins": 11
+      "games": 17,
+      "wins": 10
      },
      {
       "id": 3116,
-      "games": 8,
-      "wins": 6
+      "games": 7,
+      "wins": 5
      },
      {
       "id": 3065,
@@ -7443,7 +7438,7 @@
       "wins": 2
      },
      {
-      "id": 3157,
+      "id": 3152,
       "games": 2,
       "wins": 1
      }
@@ -7462,7 +7457,7 @@
       8401,
       8444
      ],
-     "games": 24,
+     "games": 22,
      "wins": 12
     },
     "spells": {
@@ -7470,45 +7465,45 @@
       4,
       14
      ],
-     "games": 21,
-     "wins": 11
+     "games": 18,
+     "wins": 10
     }
    }
   },
   "Naafiri": {
    "JUNGLE": {
-    "games": 209,
-    "wins": 96,
+    "games": 204,
+    "wins": 94,
     "items": [
      {
       "id": 6699,
-      "games": 192,
-      "wins": 87
+      "games": 187,
+      "wins": 85
      },
      {
       "id": 3071,
-      "games": 132,
-      "wins": 62
+      "games": 130,
+      "wins": 61
      },
      {
       "id": 6333,
-      "games": 102,
+      "games": 100,
       "wins": 52
      },
      {
       "id": 3161,
-      "games": 47,
+      "games": 46,
       "wins": 21
      },
      {
       "id": 6695,
-      "games": 46,
+      "games": 45,
       "wins": 19
      },
      {
       "id": 6696,
-      "games": 43,
-      "wins": 19
+      "games": 41,
+      "wins": 18
      }
     ],
     "boots": null,
@@ -7525,37 +7520,37 @@
       8304,
       8347
      ],
-     "games": 205,
-     "wins": 95
+     "games": 200,
+     "wins": 93
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 208,
-     "wins": 95
+     "games": 203,
+     "wins": 93
     }
    }
   },
   "Nami": {
    "UTILITY": {
-    "games": 176,
-    "wins": 77,
+    "games": 170,
+    "wins": 76,
     "items": [
      {
       "id": 6620,
-      "games": 128,
+      "games": 124,
       "wins": 54
      },
      {
       "id": 6616,
-      "games": 71,
-      "wins": 40
+      "games": 69,
+      "wins": 39
      },
      {
       "id": 3222,
-      "games": 42,
+      "games": 40,
       "wins": 16
      },
      {
@@ -7570,7 +7565,7 @@
      },
      {
       "id": 2065,
-      "games": 26,
+      "games": 24,
       "wins": 10
      }
     ],
@@ -7588,38 +7583,38 @@
       8304,
       8347
      ],
-     "games": 104,
-     "wins": 43
+     "games": 99,
+     "wins": 42
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 171,
-     "wins": 75
+     "games": 165,
+     "wins": 74
     }
    }
   },
   "Nautilus": {
    "UTILITY": {
-    "games": 519,
-    "wins": 271,
+    "games": 496,
+    "wins": 259,
     "items": [
      {
       "id": 3190,
-      "games": 405,
-      "wins": 217
+      "games": 387,
+      "wins": 207
      },
      {
       "id": 3109,
-      "games": 311,
-      "wins": 173
+      "games": 295,
+      "wins": 162
      },
      {
       "id": 2525,
-      "games": 92,
-      "wins": 50
+      "games": 87,
+      "wins": 48
      },
      {
       "id": 3050,
@@ -7628,13 +7623,13 @@
      },
      {
       "id": 8020,
-      "games": 38,
-      "wins": 20
+      "games": 35,
+      "wins": 19
      },
      {
       "id": 3222,
-      "games": 30,
-      "wins": 16
+      "games": 29,
+      "wins": 15
      }
     ],
     "boots": null,
@@ -7651,28 +7646,28 @@
       8306,
       8347
      ],
-     "games": 474,
-     "wins": 245
+     "games": 455,
+     "wins": 235
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 346,
-     "wins": 185
+     "games": 336,
+     "wins": 179
     }
    }
   },
   "Neeko": {
    "UTILITY": {
-    "games": 62,
-    "wins": 35,
+    "games": 61,
+    "wins": 34,
     "items": [
      {
       "id": 3152,
-      "games": 60,
-      "wins": 35
+      "games": 59,
+      "wins": 34
      },
      {
       "id": 3157,
@@ -7714,48 +7709,48 @@
       8304,
       8347
      ],
-     "games": 57,
-     "wins": 32
+     "games": 56,
+     "wins": 31
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 62,
-     "wins": 35
+     "games": 61,
+     "wins": 34
     }
    }
   },
   "Nidalee": {
    "JUNGLE": {
-    "games": 212,
-    "wins": 112,
+    "games": 205,
+    "wins": 107,
     "items": [
      {
       "id": 3100,
-      "games": 205,
-      "wins": 110
+      "games": 198,
+      "wins": 105
      },
      {
       "id": 3157,
-      "games": 107,
-      "wins": 61
+      "games": 102,
+      "wins": 57
      },
      {
       "id": 3152,
-      "games": 88,
-      "wins": 47
+      "games": 86,
+      "wins": 46
      },
      {
       "id": 3089,
-      "games": 75,
-      "wins": 50
+      "games": 73,
+      "wins": 48
      },
      {
       "id": 4645,
-      "games": 23,
-      "wins": 12
+      "games": 20,
+      "wins": 9
      },
      {
       "id": 3135,
@@ -7777,48 +7772,48 @@
       8304,
       8347
      ],
-     "games": 93,
-     "wins": 51
+     "games": 88,
+     "wins": 48
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 212,
-     "wins": 112
+     "games": 205,
+     "wins": 107
     }
    }
   },
   "Nilah": {
    "BOTTOM": {
-    "games": 40,
-    "wins": 17,
+    "games": 38,
+    "wins": 15,
     "items": [
      {
       "id": 3031,
-      "games": 28,
-      "wins": 15
+      "games": 27,
+      "wins": 14
      },
      {
       "id": 6676,
-      "games": 19,
-      "wins": 9
+      "games": 18,
+      "wins": 8
      },
      {
       "id": 3032,
-      "games": 18,
-      "wins": 7
-     },
-     {
-      "id": 6673,
-      "games": 14,
+      "games": 17,
       "wins": 6
      },
      {
-      "id": 3036,
-      "games": 14,
+      "id": 6673,
+      "games": 13,
       "wins": 5
+     },
+     {
+      "id": 3036,
+      "games": 13,
+      "wins": 4
      },
      {
       "id": 6333,
@@ -7840,8 +7835,8 @@
       8304,
       8347
      ],
-     "games": 35,
-     "wins": 14
+     "games": 33,
+     "wins": 12
     },
     "spells": {
      "ids": [
@@ -7855,17 +7850,17 @@
   },
   "Nocturne": {
    "JUNGLE": {
-    "games": 62,
+    "games": 60,
     "wins": 29,
     "items": [
      {
       "id": 3073,
-      "games": 55,
+      "games": 54,
       "wins": 25
      },
      {
       "id": 6631,
-      "games": 45,
+      "games": 44,
       "wins": 19
      },
      {
@@ -7903,7 +7898,7 @@
       8106,
       8140
      ],
-     "games": 40,
+     "games": 39,
      "wins": 17
     },
     "spells": {
@@ -7911,20 +7906,20 @@
       4,
       11
      ],
-     "games": 62,
+     "games": 60,
      "wins": 29
     }
    }
   },
   "Nunu": {
    "JUNGLE": {
-    "games": 77,
-    "wins": 40,
+    "games": 72,
+    "wins": 39,
     "items": [
      {
       "id": 6653,
-      "games": 70,
-      "wins": 37
+      "games": 65,
+      "wins": 36
      },
      {
       "id": 3152,
@@ -7933,22 +7928,22 @@
      },
      {
       "id": 3742,
-      "games": 26,
+      "games": 25,
       "wins": 13
      },
      {
       "id": 8020,
-      "games": 17,
+      "games": 16,
       "wins": 10
      },
      {
       "id": 3143,
-      "games": 10,
+      "games": 9,
       "wins": 6
      },
      {
       "id": 3065,
-      "games": 9,
+      "games": 8,
       "wins": 4
      }
     ],
@@ -7966,48 +7961,48 @@
       9105,
       9111
      ],
-     "games": 65,
-     "wins": 34
+     "games": 60,
+     "wins": 33
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 77,
-     "wins": 40
+     "games": 72,
+     "wins": 39
     }
    }
   },
   "Olaf": {
    "TOP": {
-    "games": 149,
-    "wins": 79,
+    "games": 139,
+    "wins": 72,
     "items": [
      {
       "id": 3073,
-      "games": 111,
-      "wins": 55
+      "games": 104,
+      "wins": 50
      },
      {
       "id": 6631,
-      "games": 96,
-      "wins": 53
+      "games": 90,
+      "wins": 48
      },
      {
       "id": 6333,
-      "games": 65,
-      "wins": 35
+      "games": 61,
+      "wins": 33
      },
      {
       "id": 3074,
-      "games": 29,
-      "wins": 15
+      "games": 27,
+      "wins": 14
      },
      {
       "id": 3156,
-      "games": 14,
-      "wins": 7
+      "games": 12,
+      "wins": 6
      },
      {
       "id": 3053,
@@ -8029,16 +8024,16 @@
       8345,
       8410
      ],
-     "games": 98,
-     "wins": 47
+     "games": 91,
+     "wins": 43
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 73,
-     "wins": 30
+     "games": 70,
+     "wins": 28
     }
    },
    "BOTTOM": {
@@ -8105,32 +8100,32 @@
   },
   "Orianna": {
    "MIDDLE": {
-    "games": 208,
-    "wins": 117,
+    "games": 202,
+    "wins": 114,
     "items": [
      {
       "id": 2503,
-      "games": 103,
-      "wins": 67
+      "games": 101,
+      "wins": 65
      },
      {
       "id": 3089,
-      "games": 66,
-      "wins": 45
+      "games": 64,
+      "wins": 43
      },
      {
       "id": 4645,
-      "games": 52,
+      "games": 51,
       "wins": 32
      },
      {
       "id": 3152,
-      "games": 48,
-      "wins": 30
+      "games": 47,
+      "wins": 29
      },
      {
       "id": 6655,
-      "games": 41,
+      "games": 40,
       "wins": 20
      },
      {
@@ -8157,33 +8152,33 @@
       8017,
       9105
      ],
-     "games": 50,
-     "wins": 28
+     "games": 48,
+     "wins": 27
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 195,
-     "wins": 111
+     "games": 189,
+     "wins": 108
     }
    }
   },
   "Ornn": {
    "TOP": {
-    "games": 90,
-    "wins": 52,
+    "games": 84,
+    "wins": 51,
     "items": [
      {
-      "id": 2502,
-      "games": 33,
-      "wins": 20
+      "id": 2504,
+      "games": 30,
+      "wins": 17
      },
      {
-      "id": 2504,
-      "games": 31,
-      "wins": 17
+      "id": 2502,
+      "games": 29,
+      "wins": 19
      },
      {
       "id": 3068,
@@ -8197,13 +8192,13 @@
      },
      {
       "id": 3110,
-      "games": 17,
+      "games": 16,
       "wins": 12
      },
      {
       "id": 3143,
-      "games": 16,
-      "wins": 11
+      "games": 15,
+      "wins": 10
      }
     ],
     "boots": null,
@@ -8220,7 +8215,7 @@
       8210,
       8226
      ],
-     "games": 38,
+     "games": 37,
      "wins": 21
     },
     "spells": {
@@ -8228,25 +8223,25 @@
       4,
       12
      ],
-     "games": 70,
-     "wins": 43
+     "games": 66,
+     "wins": 42
     }
    }
   },
   "Pantheon": {
    "JUNGLE": {
-    "games": 27,
-    "wins": 14,
+    "games": 25,
+    "wins": 13,
     "items": [
      {
       "id": 3071,
-      "games": 25,
-      "wins": 13
+      "games": 23,
+      "wins": 12
      },
      {
       "id": 6333,
-      "games": 21,
-      "wins": 13
+      "games": 19,
+      "wins": 12
      },
      {
       "id": 3026,
@@ -8260,7 +8255,7 @@
      },
      {
       "id": 3156,
-      "games": 5,
+      "games": 4,
       "wins": 2
      },
      {
@@ -8283,21 +8278,21 @@
       8304,
       8347
      ],
-     "games": 27,
-     "wins": 14
+     "games": 25,
+     "wins": 13
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 27,
-     "wins": 14
+     "games": 25,
+     "wins": 13
     }
    },
    "TOP": {
-    "games": 58,
-    "wins": 26,
+    "games": 56,
+    "wins": 25,
     "items": [
      {
       "id": 3071,
@@ -8311,13 +8306,13 @@
      },
      {
       "id": 6699,
-      "games": 21,
-      "wins": 12
+      "games": 20,
+      "wins": 11
      },
      {
       "id": 2520,
-      "games": 19,
-      "wins": 10
+      "games": 17,
+      "wins": 9
      },
      {
       "id": 6333,
@@ -8352,8 +8347,8 @@
       4,
       14
      ],
-     "games": 52,
-     "wins": 24
+     "games": 51,
+     "wins": 23
     }
    },
    "UTILITY": {
@@ -8420,12 +8415,12 @@
   },
   "Poppy": {
    "UTILITY": {
-    "games": 83,
+    "games": 82,
     "wins": 41,
     "items": [
      {
       "id": 3190,
-      "games": 53,
+      "games": 52,
       "wins": 28
      },
      {
@@ -8435,7 +8430,7 @@
      },
      {
       "id": 3742,
-      "games": 30,
+      "games": 29,
       "wins": 13
      },
      {
@@ -8468,7 +8463,7 @@
       8306,
       8347
      ],
-     "games": 40,
+     "games": 39,
      "wins": 19
     },
     "spells": {
@@ -8483,28 +8478,28 @@
   },
   "Pyke": {
    "UTILITY": {
-    "games": 193,
-    "wins": 94,
+    "games": 188,
+    "wins": 92,
     "items": [
      {
       "id": 3179,
-      "games": 109,
-      "wins": 49
+      "games": 107,
+      "wins": 48
      },
      {
       "id": 3814,
-      "games": 69,
+      "games": 67,
       "wins": 32
      },
      {
       "id": 3142,
-      "games": 68,
+      "games": 66,
       "wins": 38
      },
      {
       "id": 3190,
-      "games": 32,
-      "wins": 18
+      "games": 31,
+      "wins": 17
      },
      {
       "id": 3109,
@@ -8531,38 +8526,38 @@
       8242,
       8473
      ],
-     "games": 70,
-     "wins": 32
+     "games": 67,
+     "wins": 31
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 150,
-     "wins": 69
+     "games": 147,
+     "wins": 68
     }
    }
   },
   "Qiyana": {
    "MIDDLE": {
-    "games": 64,
-    "wins": 34,
+    "games": 62,
+    "wins": 32,
     "items": [
      {
       "id": 6698,
-      "games": 43,
-      "wins": 24
+      "games": 41,
+      "wins": 22
      },
      {
       "id": 6699,
-      "games": 31,
-      "wins": 15
+      "games": 30,
+      "wins": 14
      },
      {
       "id": 6697,
-      "games": 30,
-      "wins": 17
+      "games": 29,
+      "wins": 16
      },
      {
       "id": 6695,
@@ -8570,14 +8565,14 @@
       "wins": 9
      },
      {
-      "id": 3036,
+      "id": 6694,
       "games": 12,
       "wins": 5
      },
      {
-      "id": 6694,
-      "games": 12,
-      "wins": 5
+      "id": 3036,
+      "games": 11,
+      "wins": 4
      }
     ],
     "boots": {
@@ -8598,51 +8593,51 @@
       8009,
       8299
      ],
-     "games": 36,
-     "wins": 18
+     "games": 34,
+     "wins": 16
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 64,
-     "wins": 34
+     "games": 62,
+     "wins": 32
     }
    },
    "JUNGLE": {
-    "games": 205,
-    "wins": 105,
+    "games": 196,
+    "wins": 98,
     "items": [
      {
       "id": 6699,
-      "games": 189,
-      "wins": 96
+      "games": 180,
+      "wins": 89
      },
      {
       "id": 2520,
-      "games": 135,
-      "wins": 81
+      "games": 128,
+      "wins": 74
      },
      {
       "id": 3814,
-      "games": 89,
-      "wins": 55
+      "games": 87,
+      "wins": 53
      },
      {
       "id": 3036,
-      "games": 85,
-      "wins": 52
+      "games": 81,
+      "wins": 49
      },
      {
       "id": 6695,
-      "games": 52,
-      "wins": 24
+      "games": 48,
+      "wins": 22
      },
      {
       "id": 3179,
-      "games": 42,
-      "wins": 18
+      "games": 41,
+      "wins": 17
      }
     ],
     "boots": null,
@@ -8659,32 +8654,32 @@
       8106,
       8143
      ],
-     "games": 199,
-     "wins": 103
+     "games": 190,
+     "wins": 96
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 205,
-     "wins": 105
+     "games": 196,
+     "wins": 98
     }
    }
   },
   "Quinn": {
    "JUNGLE": {
-    "games": 48,
+    "games": 47,
     "wins": 19,
     "items": [
      {
       "id": 6676,
-      "games": 37,
+      "games": 36,
       "wins": 15
      },
      {
       "id": 3036,
-      "games": 26,
+      "games": 25,
       "wins": 11
      },
      {
@@ -8699,7 +8694,7 @@
      },
      {
       "id": 6698,
-      "games": 16,
+      "games": 15,
       "wins": 5
      },
      {
@@ -8730,7 +8725,7 @@
       4,
       11
      ],
-     "games": 48,
+     "games": 47,
      "wins": 19
     }
    },
@@ -8802,28 +8797,28 @@
   },
   "Rakan": {
    "UTILITY": {
-    "games": 184,
-    "wins": 85,
+    "games": 178,
+    "wins": 81,
     "items": [
      {
       "id": 3050,
-      "games": 100,
-      "wins": 41
+      "games": 97,
+      "wins": 40
      },
      {
       "id": 3190,
-      "games": 87,
-      "wins": 45
+      "games": 84,
+      "wins": 43
      },
      {
       "id": 3109,
-      "games": 74,
-      "wins": 38
+      "games": 72,
+      "wins": 37
      },
      {
       "id": 3222,
-      "games": 25,
-      "wins": 13
+      "games": 24,
+      "wins": 12
      },
      {
       "id": 8020,
@@ -8831,9 +8826,9 @@
       "wins": 7
      },
      {
-      "id": 3152,
+      "id": 6620,
       "games": 10,
-      "wins": 4
+      "wins": 6
      }
     ],
     "boots": null,
@@ -8850,37 +8845,37 @@
       8106,
       8141
      ],
-     "games": 89,
-     "wins": 42
+     "games": 85,
+     "wins": 39
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 153,
-     "wins": 73
+     "games": 148,
+     "wins": 70
     }
    }
   },
   "RekSai": {
    "JUNGLE": {
-    "games": 137,
-    "wins": 84,
+    "games": 133,
+    "wins": 83,
     "items": [
      {
       "id": 3748,
-      "games": 130,
-      "wins": 82
+      "games": 126,
+      "wins": 81
      },
      {
       "id": 3161,
-      "games": 93,
-      "wins": 57
+      "games": 89,
+      "wins": 56
      },
      {
       "id": 6333,
-      "games": 54,
+      "games": 53,
       "wins": 32
      },
      {
@@ -8890,13 +8885,13 @@
      },
      {
       "id": 3053,
-      "games": 19,
+      "games": 18,
       "wins": 13
      },
      {
       "id": 3026,
-      "games": 12,
-      "wins": 7
+      "games": 11,
+      "wins": 6
      }
     ],
     "boots": null,
@@ -8913,7 +8908,7 @@
       8014,
       9104
      ],
-     "games": 86,
+     "games": 84,
      "wins": 52
     },
     "spells": {
@@ -8921,8 +8916,8 @@
       4,
       11
      ],
-     "games": 137,
-     "wins": 84
+     "games": 133,
+     "wins": 83
     }
    },
    "TOP": {
@@ -8989,27 +8984,27 @@
   },
   "Rell": {
    "UTILITY": {
-    "games": 266,
-    "wins": 137,
+    "games": 257,
+    "wins": 135,
     "items": [
      {
       "id": 3050,
-      "games": 154,
-      "wins": 79
+      "games": 148,
+      "wins": 78
      },
      {
       "id": 3190,
-      "games": 149,
-      "wins": 83
+      "games": 145,
+      "wins": 81
      },
      {
       "id": 3109,
-      "games": 118,
-      "wins": 73
+      "games": 113,
+      "wins": 71
      },
      {
       "id": 8020,
-      "games": 34,
+      "games": 32,
       "wins": 17
      },
      {
@@ -9037,33 +9032,33 @@
       8306,
       8347
      ],
-     "games": 252,
-     "wins": 128
+     "games": 244,
+     "wins": 126
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 181,
-     "wins": 86
+     "games": 174,
+     "wins": 85
     }
    }
   },
   "Renata": {
    "UTILITY": {
-    "games": 139,
-    "wins": 78,
+    "games": 136,
+    "wins": 75,
     "items": [
      {
       "id": 3109,
-      "games": 103,
-      "wins": 62
+      "games": 101,
+      "wins": 60
      },
      {
       "id": 3190,
-      "games": 84,
-      "wins": 51
+      "games": 81,
+      "wins": 48
      },
      {
       "id": 3222,
@@ -9077,8 +9072,8 @@
      },
      {
       "id": 2524,
-      "games": 11,
-      "wins": 8
+      "games": 10,
+      "wins": 7
      },
      {
       "id": 3107,
@@ -9100,27 +9095,27 @@
       8105,
       8137
      ],
-     "games": 67,
-     "wins": 38
+     "games": 66,
+     "wins": 37
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 134,
-     "wins": 74
+     "games": 131,
+     "wins": 71
     }
    }
   },
   "Renekton": {
    "TOP": {
-    "games": 161,
+    "games": 160,
     "wins": 78,
     "items": [
      {
       "id": 3071,
-      "games": 98,
+      "games": 97,
       "wins": 50
      },
      {
@@ -9145,7 +9140,7 @@
      },
      {
       "id": 6631,
-      "games": 29,
+      "games": 28,
       "wins": 13
      }
     ],
@@ -9163,7 +9158,7 @@
       8242,
       8473
      ],
-     "games": 128,
+     "games": 127,
      "wins": 61
     },
     "spells": {
@@ -9178,28 +9173,28 @@
   },
   "Rengar": {
    "JUNGLE": {
-    "games": 57,
-    "wins": 22,
+    "games": 54,
+    "wins": 20,
     "items": [
      {
       "id": 3179,
-      "games": 46,
-      "wins": 19
+      "games": 44,
+      "wins": 18
      },
      {
       "id": 6698,
-      "games": 36,
-      "wins": 15
-     },
-     {
-      "id": 3814,
-      "games": 23,
-      "wins": 8
+      "games": 34,
+      "wins": 14
      },
      {
       "id": 3036,
-      "games": 23,
-      "wins": 10
+      "games": 22,
+      "wins": 9
+     },
+     {
+      "id": 3814,
+      "games": 21,
+      "wins": 7
      },
      {
       "id": 6695,
@@ -9234,35 +9229,35 @@
       4,
       11
      ],
-     "games": 57,
-     "wins": 22
+     "games": 54,
+     "wins": 20
     }
    }
   },
   "Riven": {
    "MIDDLE": {
-    "games": 63,
-    "wins": 36,
+    "games": 61,
+    "wins": 35,
     "items": [
      {
       "id": 6333,
-      "games": 49,
-      "wins": 31
+      "games": 47,
+      "wins": 30
      },
      {
       "id": 2517,
-      "games": 42,
-      "wins": 26
+      "games": 40,
+      "wins": 25
      },
      {
       "id": 6696,
-      "games": 27,
+      "games": 26,
       "wins": 14
      },
      {
       "id": 3156,
-      "games": 25,
-      "wins": 16
+      "games": 23,
+      "wins": 15
      },
      {
       "id": 3036,
@@ -9277,8 +9272,8 @@
     ],
     "boots": {
      "id": 3171,
-     "games": 54,
-     "wins": 30
+     "games": 52,
+     "wins": 29
     },
     "runes": {
      "primary": 8000,
@@ -9293,15 +9288,15 @@
       8316,
       8321
      ],
-     "games": 58,
-     "wins": 32
+     "games": 56,
+     "wins": 31
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 57,
+     "games": 56,
      "wins": 32
     }
    },
@@ -9369,13 +9364,13 @@
   },
   "Rumble": {
    "TOP": {
-    "games": 72,
-    "wins": 37,
+    "games": 69,
+    "wins": 34,
     "items": [
      {
       "id": 6653,
-      "games": 68,
-      "wins": 35
+      "games": 66,
+      "wins": 33
      },
      {
       "id": 8010,
@@ -9384,18 +9379,18 @@
      },
      {
       "id": 3157,
-      "games": 32,
-      "wins": 18
+      "games": 31,
+      "wins": 17
      },
      {
       "id": 4645,
-      "games": 11,
-      "wins": 7
+      "games": 10,
+      "wins": 6
      },
      {
       "id": 3152,
-      "games": 7,
-      "wins": 4
+      "games": 6,
+      "wins": 3
      },
      {
       "id": 4633,
@@ -9417,8 +9412,8 @@
       8242,
       8473
      ],
-     "games": 37,
-     "wins": 20
+     "games": 35,
+     "wins": 18
     },
     "spells": {
      "ids": [
@@ -9432,17 +9427,17 @@
   },
   "Ryze": {
    "MIDDLE": {
-    "games": 92,
+    "games": 90,
     "wins": 41,
     "items": [
      {
       "id": 6657,
-      "games": 89,
+      "games": 87,
       "wins": 40
      },
      {
       "id": 2522,
-      "games": 57,
+      "games": 56,
       "wins": 29
      },
      {
@@ -9484,7 +9479,7 @@
       8451,
       8473
      ],
-     "games": 45,
+     "games": 43,
      "wins": 18
     },
     "spells": {
@@ -9492,29 +9487,29 @@
       4,
       6
      ],
-     "games": 79,
+     "games": 77,
      "wins": 34
     }
    }
   },
   "Samira": {
    "BOTTOM": {
-    "games": 48,
-    "wins": 22,
+    "games": 46,
+    "wins": 21,
     "items": [
      {
       "id": 6676,
-      "games": 47,
-      "wins": 21
+      "games": 45,
+      "wins": 20
      },
      {
       "id": 3031,
-      "games": 43,
-      "wins": 22
+      "games": 41,
+      "wins": 21
      },
      {
       "id": 3036,
-      "games": 27,
+      "games": 26,
       "wins": 16
      },
      {
@@ -9547,8 +9542,8 @@
       8321,
       8347
      ],
-     "games": 26,
-     "wins": 12
+     "games": 24,
+     "wins": 11
     },
     "spells": {
      "ids": [
@@ -9562,28 +9557,28 @@
   },
   "Sejuani": {
    "JUNGLE": {
-    "games": 29,
-    "wins": 13,
+    "games": 25,
+    "wins": 10,
     "items": [
      {
       "id": 3084,
-      "games": 21,
-      "wins": 10
+      "games": 19,
+      "wins": 8
      },
      {
       "id": 2525,
-      "games": 12,
-      "wins": 6
+      "games": 11,
+      "wins": 5
      },
      {
       "id": 2502,
-      "games": 10,
-      "wins": 3
+      "games": 9,
+      "wins": 2
      },
      {
       "id": 3050,
-      "games": 8,
-      "wins": 5
+      "games": 6,
+      "wins": 4
      },
      {
       "id": 2504,
@@ -9591,9 +9586,9 @@
       "wins": 2
      },
      {
-      "id": 2524,
+      "id": 3075,
       "games": 4,
-      "wins": 1
+      "wins": 3
      }
     ],
     "boots": null,
@@ -9610,7 +9605,7 @@
       8304,
       8316
      ],
-     "games": 9,
+     "games": 8,
      "wins": 5
     },
     "spells": {
@@ -9618,20 +9613,20 @@
       4,
       11
      ],
-     "games": 29,
-     "wins": 13
+     "games": 25,
+     "wins": 10
     }
    }
   },
   "Senna": {
    "UTILITY": {
-    "games": 165,
-    "wins": 77,
+    "games": 156,
+    "wins": 74,
     "items": [
      {
       "id": 3071,
-      "games": 109,
-      "wins": 51
+      "games": 100,
+      "wins": 48
      },
      {
       "id": 3142,
@@ -9640,18 +9635,18 @@
      },
      {
       "id": 3814,
-      "games": 43,
+      "games": 42,
       "wins": 21
      },
      {
       "id": 3094,
-      "games": 36,
+      "games": 32,
       "wins": 17
      },
      {
       "id": 3087,
-      "games": 31,
-      "wins": 16
+      "games": 29,
+      "wins": 15
      },
      {
       "id": 6695,
@@ -9673,37 +9668,37 @@
       8304,
       8316
      ],
-     "games": 67,
-     "wins": 34
+     "games": 63,
+     "wins": 32
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 161,
-     "wins": 75
+     "games": 153,
+     "wins": 72
     }
    }
   },
   "Seraphine": {
    "UTILITY": {
-    "games": 92,
-    "wins": 50,
+    "games": 88,
+    "wins": 49,
     "items": [
      {
       "id": 6620,
-      "games": 69,
-      "wins": 37
+      "games": 65,
+      "wins": 36
      },
      {
       "id": 6617,
-      "games": 33,
+      "games": 31,
       "wins": 21
      },
      {
       "id": 3222,
-      "games": 22,
+      "games": 21,
       "wins": 15
      },
      {
@@ -9713,8 +9708,8 @@
      },
      {
       "id": 3107,
-      "games": 12,
-      "wins": 7
+      "games": 11,
+      "wins": 6
      },
      {
       "id": 6616,
@@ -9736,7 +9731,7 @@
       8304,
       8347
      ],
-     "games": 50,
+     "games": 49,
      "wins": 27
     },
     "spells": {
@@ -9744,19 +9739,19 @@
       4,
       7
      ],
-     "games": 92,
-     "wins": 50
+     "games": 88,
+     "wins": 49
     }
    }
   },
   "Sett": {
    "TOP": {
-    "games": 60,
+    "games": 59,
     "wins": 33,
     "items": [
      {
       "id": 6631,
-      "games": 59,
+      "games": 58,
       "wins": 32
      },
      {
@@ -9807,35 +9802,35 @@
       4,
       14
      ],
-     "games": 36,
+     "games": 35,
      "wins": 20
     }
    }
   },
   "Shaco": {
    "JUNGLE": {
-    "games": 104,
-    "wins": 58,
+    "games": 99,
+    "wins": 55,
     "items": [
      {
       "id": 3179,
-      "games": 48,
-      "wins": 28
+      "games": 44,
+      "wins": 26
      },
      {
       "id": 2503,
-      "games": 37,
-      "wins": 20
-     },
-     {
-      "id": 6699,
-      "games": 33,
+      "games": 36,
       "wins": 19
      },
      {
-      "id": 4005,
+      "id": 6699,
       "games": 30,
       "wins": 17
+     },
+     {
+      "id": 4005,
+      "games": 29,
+      "wins": 16
      },
      {
       "id": 6653,
@@ -9844,8 +9839,8 @@
      },
      {
       "id": 3036,
-      "games": 23,
-      "wins": 15
+      "games": 22,
+      "wins": 14
      }
     ],
     "boots": null,
@@ -9862,33 +9857,33 @@
       8304,
       8410
      ],
-     "games": 46,
-     "wins": 26
+     "games": 42,
+     "wins": 24
     },
     "spells": {
      "ids": [
       11,
       14
      ],
-     "games": 100,
-     "wins": 56
+     "games": 95,
+     "wins": 53
     }
    }
   },
   "Shen": {
    "TOP": {
-    "games": 60,
-    "wins": 28,
+    "games": 59,
+    "wins": 27,
     "items": [
      {
       "id": 3748,
-      "games": 56,
-      "wins": 26
+      "games": 55,
+      "wins": 25
      },
      {
       "id": 2510,
-      "games": 23,
-      "wins": 11
+      "games": 22,
+      "wins": 10
      },
      {
       "id": 3742,
@@ -9933,23 +9928,23 @@
       4,
       12
      ],
-     "games": 33,
-     "wins": 17
+     "games": 32,
+     "wins": 16
     }
    },
    "UTILITY": {
-    "games": 21,
-    "wins": 8,
+    "games": 20,
+    "wins": 7,
     "items": [
      {
       "id": 3190,
-      "games": 14,
-      "wins": 6
+      "games": 13,
+      "wins": 5
      },
      {
       "id": 2525,
-      "games": 11,
-      "wins": 6
+      "games": 10,
+      "wins": 5
      },
      {
       "id": 3109,
@@ -9986,37 +9981,37 @@
       8304,
       8347
      ],
-     "games": 16,
-     "wins": 7
+     "games": 15,
+     "wins": 6
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 17,
-     "wins": 7
+     "games": 16,
+     "wins": 6
     }
    }
   },
   "Shyvana": {
    "JUNGLE": {
-    "games": 42,
+    "games": 41,
     "wins": 23,
     "items": [
      {
       "id": 3078,
-      "games": 35,
+      "games": 34,
       "wins": 17
      },
      {
       "id": 3161,
-      "games": 27,
+      "games": 26,
       "wins": 14
      },
      {
       "id": 6333,
-      "games": 26,
+      "games": 25,
       "wins": 13
      },
      {
@@ -10026,7 +10021,7 @@
      },
      {
       "id": 6665,
-      "games": 7,
+      "games": 6,
       "wins": 2
      },
      {
@@ -10049,7 +10044,7 @@
       8304,
       8347
      ],
-     "games": 29,
+     "games": 28,
      "wins": 16
     },
     "spells": {
@@ -10057,25 +10052,25 @@
       4,
       11
      ],
-     "games": 42,
+     "games": 41,
      "wins": 23
     }
    }
   },
   "Singed": {
    "TOP": {
-    "games": 29,
-    "wins": 12,
+    "games": 28,
+    "wins": 11,
     "items": [
      {
       "id": 6653,
-      "games": 28,
-      "wins": 11
+      "games": 27,
+      "wins": 10
      },
      {
       "id": 2525,
-      "games": 23,
-      "wins": 10
+      "games": 22,
+      "wins": 9
      },
      {
       "id": 4633,
@@ -10084,8 +10079,8 @@
      },
      {
       "id": 3116,
-      "games": 8,
-      "wins": 3
+      "games": 7,
+      "wins": 2
      },
      {
       "id": 6665,
@@ -10127,13 +10122,13 @@
   },
   "Sion": {
    "TOP": {
-    "games": 171,
-    "wins": 85,
+    "games": 166,
+    "wins": 81,
     "items": [
      {
       "id": 2502,
-      "games": 111,
-      "wins": 56
+      "games": 106,
+      "wins": 52
      },
      {
       "id": 3748,
@@ -10157,8 +10152,8 @@
      },
      {
       "id": 3075,
-      "games": 29,
-      "wins": 18
+      "games": 28,
+      "wins": 17
      }
     ],
     "boots": null,
@@ -10175,16 +10170,16 @@
       8321,
       8410
      ],
-     "games": 151,
-     "wins": 70
+     "games": 146,
+     "wins": 66
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 169,
-     "wins": 83
+     "games": 164,
+     "wins": 79
     }
    },
    "JUNGLE": {
@@ -10251,37 +10246,37 @@
   },
   "Sivir": {
    "BOTTOM": {
-    "games": 67,
-    "wins": 33,
+    "games": 60,
+    "wins": 32,
     "items": [
      {
       "id": 3032,
-      "games": 52,
-      "wins": 28
+      "games": 48,
+      "wins": 27
      },
      {
       "id": 6675,
-      "games": 47,
-      "wins": 26
+      "games": 42,
+      "wins": 25
      },
      {
       "id": 3031,
-      "games": 46,
-      "wins": 26
+      "games": 42,
+      "wins": 25
      },
      {
       "id": 3036,
-      "games": 26,
-      "wins": 17
+      "games": 23,
+      "wins": 16
      },
      {
       "id": 3508,
-      "games": 11,
+      "games": 9,
       "wins": 3
      },
      {
       "id": 3072,
-      "games": 5,
+      "games": 4,
       "wins": 3
      }
     ],
@@ -10299,37 +10294,37 @@
       8313,
       8321
      ],
-     "games": 56,
-     "wins": 27
+     "games": 51,
+     "wins": 26
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 31,
+     "games": 29,
      "wins": 13
     }
    }
   },
   "Skarner": {
    "JUNGLE": {
-    "games": 103,
+    "games": 102,
     "wins": 58,
     "items": [
      {
       "id": 3084,
-      "games": 93,
+      "games": 92,
       "wins": 51
      },
      {
       "id": 2502,
-      "games": 59,
+      "games": 58,
       "wins": 38
      },
      {
       "id": 3065,
-      "games": 23,
+      "games": 22,
       "wins": 12
      },
      {
@@ -10362,7 +10357,7 @@
       8304,
       8410
      ],
-     "games": 98,
+     "games": 97,
      "wins": 56
     },
     "spells": {
@@ -10370,7 +10365,7 @@
       4,
       11
      ],
-     "games": 103,
+     "games": 102,
      "wins": 58
     }
    }
@@ -10440,18 +10435,18 @@
   },
   "Sona": {
    "UTILITY": {
-    "games": 115,
-    "wins": 52,
+    "games": 113,
+    "wins": 50,
     "items": [
      {
       "id": 6616,
-      "games": 44,
-      "wins": 26
+      "games": 42,
+      "wins": 24
      },
      {
       "id": 6620,
-      "games": 36,
-      "wins": 12
+      "games": 35,
+      "wins": 11
      },
      {
       "id": 3190,
@@ -10465,8 +10460,8 @@
      },
      {
       "id": 6621,
-      "games": 9,
-      "wins": 6
+      "games": 7,
+      "wins": 4
      },
      {
       "id": 3065,
@@ -10496,30 +10491,30 @@
       4,
       7
      ],
-     "games": 104,
-     "wins": 47
+     "games": 102,
+     "wins": 45
     }
    }
   },
   "Soraka": {
    "UTILITY": {
-    "games": 69,
-    "wins": 28,
+    "games": 67,
+    "wins": 27,
     "items": [
      {
       "id": 6617,
-      "games": 64,
-      "wins": 25
+      "games": 62,
+      "wins": 24
      },
      {
       "id": 6621,
-      "games": 27,
-      "wins": 14
+      "games": 26,
+      "wins": 13
      },
      {
       "id": 3107,
-      "games": 26,
-      "wins": 10
+      "games": 25,
+      "wins": 9
      },
      {
       "id": 6616,
@@ -10551,27 +10546,27 @@
       8453,
       8473
      ],
-     "games": 62,
-     "wins": 24
+     "games": 60,
+     "wins": 23
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 69,
-     "wins": 28
+     "games": 67,
+     "wins": 27
     }
    }
   },
   "Swain": {
    "BOTTOM": {
-    "games": 24,
+    "games": 23,
     "wins": 11,
     "items": [
      {
       "id": 3116,
-      "games": 17,
+      "games": 16,
       "wins": 7
      },
      {
@@ -10585,14 +10580,14 @@
       "wins": 5
      },
      {
-      "id": 2503,
-      "games": 8,
-      "wins": 5
-     },
-     {
       "id": 3118,
       "games": 8,
       "wins": 4
+     },
+     {
+      "id": 2503,
+      "games": 7,
+      "wins": 5
      },
      {
       "id": 4633,
@@ -10605,17 +10600,17 @@
      "primary": 8000,
      "keystone": 8010,
      "primaryRunes": [
-      9111,
+      8009,
       9105,
-      8017
+      8299
      ],
-     "secondary": 8200,
+     "secondary": 8400,
      "secondaryRunes": [
-      8210,
-      8226
+      8429,
+      8451
      ],
-     "games": 8,
-     "wins": 1
+     "games": 7,
+     "wins": 4
     },
     "spells": {
      "ids": [
@@ -10629,27 +10624,27 @@
   },
   "Sylas": {
    "JUNGLE": {
-    "games": 146,
-    "wins": 76,
+    "games": 140,
+    "wins": 74,
     "items": [
      {
       "id": 3152,
-      "games": 125,
-      "wins": 65
+      "games": 120,
+      "wins": 63
      },
      {
       "id": 4633,
-      "games": 111,
-      "wins": 61
+      "games": 107,
+      "wins": 59
      },
      {
       "id": 3157,
-      "games": 72,
-      "wins": 43
+      "games": 70,
+      "wins": 41
      },
      {
       "id": 8010,
-      "games": 30,
+      "games": 29,
       "wins": 17
      },
      {
@@ -10677,31 +10672,31 @@
       8304,
       8347
      ],
-     "games": 132,
-     "wins": 68
+     "games": 126,
+     "wins": 66
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 146,
-     "wins": 76
+     "games": 140,
+     "wins": 74
     }
    },
    "MIDDLE": {
-    "games": 124,
-    "wins": 63,
+    "games": 121,
+    "wins": 62,
     "items": [
      {
       "id": 3152,
-      "games": 94,
-      "wins": 49
+      "games": 91,
+      "wins": 48
      },
      {
       "id": 4633,
-      "games": 43,
-      "wins": 21
+      "games": 42,
+      "wins": 20
      },
      {
       "id": 3157,
@@ -10710,7 +10705,7 @@
      },
      {
       "id": 4645,
-      "games": 29,
+      "games": 28,
       "wins": 16
      },
      {
@@ -10726,7 +10721,7 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 50,
+     "games": 49,
      "wins": 28
     },
     "runes": {
@@ -10742,21 +10737,21 @@
       8242,
       8444
      ],
-     "games": 57,
-     "wins": 25
+     "games": 55,
+     "wins": 24
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 75,
+     "games": 74,
      "wins": 38
     }
    },
    "UTILITY": {
-    "games": 43,
-    "wins": 28,
+    "games": 42,
+    "wins": 27,
     "items": [
      {
       "id": 3152,
@@ -10770,13 +10765,13 @@
      },
      {
       "id": 4646,
-      "games": 11,
-      "wins": 8
+      "games": 10,
+      "wins": 7
      },
      {
       "id": 4645,
-      "games": 8,
-      "wins": 5
+      "games": 7,
+      "wins": 4
      },
      {
       "id": 8010,
@@ -10811,8 +10806,8 @@
       4,
       14
      ],
-     "games": 42,
-     "wins": 27
+     "games": 41,
+     "wins": 26
     }
    },
    "TOP": {
@@ -10879,44 +10874,44 @@
   },
   "Syndra": {
    "MIDDLE": {
-    "games": 258,
-    "wins": 131,
+    "games": 248,
+    "wins": 124,
     "items": [
      {
       "id": 2503,
-      "games": 173,
-      "wins": 87
+      "games": 168,
+      "wins": 84
      },
      {
       "id": 3089,
-      "games": 72,
-      "wins": 41
-     },
-     {
-      "id": 4629,
-      "games": 69,
+      "games": 70,
       "wins": 39
      },
      {
+      "id": 4629,
+      "games": 66,
+      "wins": 37
+     },
+     {
       "id": 3152,
-      "games": 58,
-      "wins": 34
+      "games": 56,
+      "wins": 32
      },
      {
       "id": 4646,
-      "games": 57,
-      "wins": 30
+      "games": 54,
+      "wins": 28
      },
      {
       "id": 3137,
-      "games": 50,
-      "wins": 25
+      "games": 46,
+      "wins": 21
      }
     ],
     "boots": {
      "id": 3175,
-     "games": 118,
-     "wins": 56
+     "games": 113,
+     "wins": 53
     },
     "runes": {
      "primary": 8200,
@@ -10931,45 +10926,45 @@
       8313,
       8347
      ],
-     "games": 68,
-     "wins": 30
+     "games": 65,
+     "wins": 29
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 239,
-     "wins": 121
+     "games": 231,
+     "wins": 115
     }
    },
    "BOTTOM": {
-    "games": 65,
-    "wins": 37,
+    "games": 62,
+    "wins": 35,
     "items": [
      {
       "id": 2503,
-      "games": 51,
-      "wins": 33
+      "games": 48,
+      "wins": 31
      },
      {
       "id": 3137,
-      "games": 28,
-      "wins": 17
-     },
-     {
-      "id": 3089,
-      "games": 24,
-      "wins": 16
-     },
-     {
-      "id": 4629,
-      "games": 21,
+      "games": 26,
       "wins": 15
      },
      {
+      "id": 3089,
+      "games": 22,
+      "wins": 15
+     },
+     {
+      "id": 4629,
+      "games": 19,
+      "wins": 14
+     },
+     {
       "id": 3157,
-      "games": 16,
+      "games": 15,
       "wins": 5
      },
      {
@@ -10992,33 +10987,33 @@
       8313,
       8347
      ],
-     "games": 33,
-     "wins": 17
+     "games": 31,
+     "wins": 16
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 63,
-     "wins": 37
+     "games": 60,
+     "wins": 35
     }
    }
   },
   "Taliyah": {
    "MIDDLE": {
-    "games": 123,
-    "wins": 68,
+    "games": 121,
+    "wins": 67,
     "items": [
      {
       "id": 2503,
-      "games": 101,
-      "wins": 58
+      "games": 99,
+      "wins": 57
      },
      {
       "id": 3116,
-      "games": 46,
-      "wins": 25
+      "games": 44,
+      "wins": 24
      },
      {
       "id": 3152,
@@ -11043,8 +11038,8 @@
     ],
     "boots": {
      "id": 3171,
-     "games": 71,
-     "wins": 36
+     "games": 69,
+     "wins": 35
     },
     "runes": {
      "primary": 8200,
@@ -11059,7 +11054,7 @@
       8017,
       9105
      ],
-     "games": 53,
+     "games": 52,
      "wins": 30
     },
     "spells": {
@@ -11067,33 +11062,33 @@
       4,
       12
      ],
-     "games": 64,
+     "games": 63,
      "wins": 31
     }
    },
    "JUNGLE": {
-    "games": 159,
-    "wins": 90,
+    "games": 148,
+    "wins": 82,
     "items": [
      {
       "id": 2503,
-      "games": 146,
-      "wins": 83
+      "games": 135,
+      "wins": 75
      },
      {
       "id": 4645,
-      "games": 95,
-      "wins": 50
+      "games": 90,
+      "wins": 47
      },
      {
       "id": 3157,
-      "games": 58,
-      "wins": 36
+      "games": 56,
+      "wins": 35
      },
      {
       "id": 3089,
-      "games": 55,
-      "wins": 36
+      "games": 50,
+      "wins": 32
      },
      {
       "id": 3137,
@@ -11102,8 +11097,8 @@
      },
      {
       "id": 3102,
-      "games": 21,
-      "wins": 14
+      "games": 20,
+      "wins": 13
      }
     ],
     "boots": null,
@@ -11120,16 +11115,16 @@
       8014,
       9105
      ],
-     "games": 47,
-     "wins": 22
+     "games": 43,
+     "wins": 20
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 159,
-     "wins": 90
+     "games": 148,
+     "wins": 82
     }
    },
    "BOTTOM": {
@@ -11196,13 +11191,13 @@
   },
   "Talon": {
    "JUNGLE": {
-    "games": 163,
-    "wins": 85,
+    "games": 159,
+    "wins": 83,
     "items": [
      {
       "id": 3179,
-      "games": 140,
-      "wins": 77
+      "games": 136,
+      "wins": 75
      },
      {
       "id": 6697,
@@ -11211,23 +11206,23 @@
      },
      {
       "id": 6699,
-      "games": 81,
-      "wins": 47
+      "games": 77,
+      "wins": 45
      },
      {
       "id": 3036,
-      "games": 59,
-      "wins": 34
+      "games": 57,
+      "wins": 33
      },
      {
       "id": 3814,
-      "games": 45,
-      "wins": 30
+      "games": 43,
+      "wins": 29
      },
      {
       "id": 6695,
-      "games": 39,
-      "wins": 17
+      "games": 38,
+      "wins": 16
      }
     ],
     "boots": null,
@@ -11244,33 +11239,33 @@
       8304,
       8347
      ],
-     "games": 109,
-     "wins": 64
+     "games": 106,
+     "wins": 62
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 141,
-     "wins": 71
+     "games": 137,
+     "wins": 69
     }
    }
   },
   "Taric": {
    "UTILITY": {
-    "games": 81,
-    "wins": 40,
+    "games": 80,
+    "wins": 39,
     "items": [
      {
       "id": 3190,
-      "games": 68,
-      "wins": 35
+      "games": 67,
+      "wins": 34
      },
      {
       "id": 3109,
-      "games": 44,
-      "wins": 24
+      "games": 43,
+      "wins": 23
      },
      {
       "id": 3222,
@@ -11307,43 +11302,43 @@
       8444,
       8453
      ],
-     "games": 38,
-     "wins": 21
+     "games": 37,
+     "wins": 20
     },
     "spells": {
      "ids": [
       4,
       7
      ],
-     "games": 46,
-     "wins": 25
+     "games": 45,
+     "wins": 24
     }
    }
   },
   "Teemo": {
    "TOP": {
-    "games": 34,
-    "wins": 18,
+    "games": 30,
+    "wins": 16,
     "items": [
      {
       "id": 3087,
-      "games": 28,
-      "wins": 15
+      "games": 24,
+      "wins": 13
      },
      {
       "id": 6653,
-      "games": 23,
-      "wins": 12
-     },
-     {
-      "id": 3118,
-      "games": 13,
-      "wins": 7
+      "games": 20,
+      "wins": 11
      },
      {
       "id": 2510,
       "games": 12,
       "wins": 6
+     },
+     {
+      "id": 3118,
+      "games": 9,
+      "wins": 5
      },
      {
       "id": 8010,
@@ -11370,28 +11365,28 @@
       8234,
       8275
      ],
-     "games": 19,
-     "wins": 11
+     "games": 17,
+     "wins": 10
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 34,
-     "wins": 18
+     "games": 30,
+     "wins": 16
     }
    }
   },
   "Thresh": {
    "UTILITY": {
-    "games": 245,
-    "wins": 125,
+    "games": 244,
+    "wins": 124,
     "items": [
      {
       "id": 3190,
-      "games": 203,
-      "wins": 102
+      "games": 202,
+      "wins": 101
      },
      {
       "id": 3109,
@@ -11448,18 +11443,18 @@
   },
   "Tristana": {
    "MIDDLE": {
-    "games": 41,
-    "wins": 20,
+    "games": 39,
+    "wins": 19,
     "items": [
      {
       "id": 3032,
-      "games": 35,
-      "wins": 18
+      "games": 33,
+      "wins": 17
      },
      {
       "id": 3031,
-      "games": 30,
-      "wins": 18
+      "games": 29,
+      "wins": 17
      },
      {
       "id": 3036,
@@ -11468,8 +11463,8 @@
      },
      {
       "id": 6675,
-      "games": 16,
-      "wins": 9
+      "games": 15,
+      "wins": 8
      },
      {
       "id": 2523,
@@ -11500,45 +11495,45 @@
       8242,
       8473
      ],
-     "games": 20,
-     "wins": 9
+     "games": 19,
+     "wins": 8
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 25,
-     "wins": 13
+     "games": 23,
+     "wins": 12
     }
    },
    "BOTTOM": {
-    "games": 127,
-    "wins": 60,
+    "games": 121,
+    "wins": 56,
     "items": [
      {
       "id": 3031,
-      "games": 110,
-      "wins": 57
+      "games": 104,
+      "wins": 53
      },
      {
       "id": 3032,
-      "games": 103,
-      "wins": 47
+      "games": 98,
+      "wins": 43
      },
      {
       "id": 6675,
-      "games": 74,
-      "wins": 42
+      "games": 71,
+      "wins": 40
      },
      {
       "id": 3036,
-      "games": 59,
-      "wins": 32
+      "games": 56,
+      "wins": 30
      },
      {
       "id": 2523,
-      "games": 26,
+      "games": 25,
       "wins": 12
      },
      {
@@ -11561,28 +11556,28 @@
       8313,
       8321
      ],
-     "games": 108,
-     "wins": 52
+     "games": 103,
+     "wins": 49
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 56,
-     "wins": 26
+     "games": 53,
+     "wins": 24
     }
    }
   },
   "Trundle": {
    "TOP": {
-    "games": 37,
-    "wins": 21,
+    "games": 35,
+    "wins": 19,
     "items": [
      {
       "id": 3074,
-      "games": 37,
-      "wins": 21
+      "games": 35,
+      "wins": 19
      },
      {
       "id": 3078,
@@ -11595,14 +11590,14 @@
       "wins": 4
      },
      {
-      "id": 3153,
-      "games": 7,
-      "wins": 2
-     },
-     {
       "id": 3181,
       "games": 7,
       "wins": 4
+     },
+     {
+      "id": 3153,
+      "games": 6,
+      "wins": 1
      },
      {
       "id": 3071,
@@ -11617,23 +11612,23 @@
      "primaryRunes": [
       9101,
       9104,
-      8017
+      8299
      ],
      "secondary": 8400,
      "secondaryRunes": [
       8451,
       8473
      ],
-     "games": 20,
-     "wins": 9
+     "games": 18,
+     "wins": 7
     },
     "spells": {
      "ids": [
       4,
       14
      ],
-     "games": 18,
-     "wins": 8
+     "games": 17,
+     "wins": 7
     }
    }
   },
@@ -11767,12 +11762,12 @@
   },
   "TwistedFate": {
    "MIDDLE": {
-    "games": 121,
+    "games": 120,
     "wins": 62,
     "items": [
      {
       "id": 6657,
-      "games": 97,
+      "games": 96,
       "wins": 51
      },
      {
@@ -11782,7 +11777,7 @@
      },
      {
       "id": 3100,
-      "games": 70,
+      "games": 69,
       "wins": 38
      },
      {
@@ -11819,7 +11814,7 @@
       8242,
       8473
      ],
-     "games": 65,
+     "games": 64,
      "wins": 33
     },
     "spells": {
@@ -11827,27 +11822,27 @@
       4,
       12
      ],
-     "games": 77,
+     "games": 76,
      "wins": 42
     }
    },
    "TOP": {
-    "games": 25,
+    "games": 24,
     "wins": 12,
     "items": [
      {
       "id": 3032,
-      "games": 21,
+      "games": 20,
       "wins": 11
      },
      {
       "id": 6672,
-      "games": 21,
+      "games": 20,
       "wins": 10
      },
      {
       "id": 3094,
-      "games": 12,
+      "games": 11,
       "wins": 8
      },
      {
@@ -11857,7 +11852,7 @@
      },
      {
       "id": 3036,
-      "games": 5,
+      "games": 4,
       "wins": 2
      },
      {
@@ -11873,14 +11868,14 @@
      "primaryRunes": [
       9111,
       9104,
-      8299
+      8017
      ],
      "secondary": 8300,
      "secondaryRunes": [
       8321,
       8347
      ],
-     "games": 18,
+     "games": 17,
      "wins": 7
     },
     "spells": {
@@ -11888,42 +11883,42 @@
       4,
       6
      ],
-     "games": 13,
+     "games": 12,
      "wins": 7
     }
    },
    "BOTTOM": {
-    "games": 55,
-    "wins": 26,
+    "games": 48,
+    "wins": 24,
     "items": [
      {
       "id": 6672,
-      "games": 51,
-      "wins": 24
+      "games": 44,
+      "wins": 22
      },
      {
       "id": 3032,
-      "games": 50,
-      "wins": 24
+      "games": 43,
+      "wins": 22
      },
      {
       "id": 3124,
-      "games": 38,
-      "wins": 21
+      "games": 33,
+      "wins": 19
      },
      {
       "id": 3094,
-      "games": 29,
-      "wins": 14
+      "games": 25,
+      "wins": 13
      },
      {
       "id": 3302,
-      "games": 26,
-      "wins": 15
+      "games": 23,
+      "wins": 14
      },
      {
       "id": 3031,
-      "games": 9,
+      "games": 7,
       "wins": 2
      }
     ],
@@ -11941,43 +11936,43 @@
       8321,
       8347
      ],
-     "games": 51,
-     "wins": 25
+     "games": 44,
+     "wins": 23
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 42,
-     "wins": 19
+     "games": 35,
+     "wins": 17
     }
    }
   },
   "Twitch": {
    "BOTTOM": {
-    "games": 100,
-    "wins": 50,
+    "games": 99,
+    "wins": 49,
     "items": [
      {
       "id": 3031,
-      "games": 76,
-      "wins": 42
+      "games": 75,
+      "wins": 41
      },
      {
       "id": 3085,
-      "games": 55,
-      "wins": 29
+      "games": 54,
+      "wins": 28
      },
      {
       "id": 6676,
-      "games": 43,
-      "wins": 21
+      "games": 42,
+      "wins": 20
      },
      {
       "id": 3036,
-      "games": 43,
-      "wins": 22
+      "games": 42,
+      "wins": 21
      },
      {
       "id": 3032,
@@ -12004,8 +11999,8 @@
       8135,
       8143
      ],
-     "games": 46,
-     "wins": 20
+     "games": 45,
+     "wins": 19
     },
     "spells": {
      "ids": [
@@ -12019,18 +12014,18 @@
   },
   "Udyr": {
    "JUNGLE": {
-    "games": 39,
-    "wins": 19,
+    "games": 37,
+    "wins": 17,
     "items": [
      {
       "id": 3078,
-      "games": 21,
-      "wins": 12
+      "games": 20,
+      "wins": 11
      },
      {
       "id": 6333,
-      "games": 21,
-      "wins": 13
+      "games": 20,
+      "wins": 12
      },
      {
       "id": 6653,
@@ -12043,14 +12038,14 @@
       "wins": 3
      },
      {
-      "id": 3742,
-      "games": 5,
+      "id": 3073,
+      "games": 4,
       "wins": 2
      },
      {
-      "id": 6631,
-      "games": 5,
-      "wins": 2
+      "id": 3036,
+      "games": 4,
+      "wins": 1
      }
     ],
     "boots": null,
@@ -12075,12 +12070,12 @@
       4,
       11
      ],
-     "games": 39,
-     "wins": 19
+     "games": 37,
+     "wins": 17
     }
    },
    "TOP": {
-    "games": 23,
+    "games": 22,
     "wins": 3,
     "items": [
      {
@@ -12136,25 +12131,25 @@
       4,
       14
      ],
-     "games": 15,
+     "games": 14,
      "wins": 2
     }
    }
   },
   "Urgot": {
    "TOP": {
-    "games": 47,
-    "wins": 27,
+    "games": 43,
+    "wins": 23,
     "items": [
      {
       "id": 3071,
-      "games": 41,
-      "wins": 25
+      "games": 37,
+      "wins": 21
      },
      {
       "id": 3053,
-      "games": 36,
-      "wins": 23
+      "games": 32,
+      "wins": 19
      },
      {
       "id": 2501,
@@ -12199,29 +12194,29 @@
       4,
       14
      ],
-     "games": 42,
-     "wins": 23
+     "games": 38,
+     "wins": 19
     }
    }
   },
   "Varus": {
    "BOTTOM": {
-    "games": 75,
+    "games": 73,
     "wins": 38,
     "items": [
      {
       "id": 3087,
-      "games": 47,
+      "games": 46,
       "wins": 24
      },
      {
       "id": 3124,
-      "games": 43,
+      "games": 42,
       "wins": 22
      },
      {
       "id": 3302,
-      "games": 34,
+      "games": 33,
       "wins": 20
      },
      {
@@ -12231,7 +12226,7 @@
      },
      {
       "id": 6665,
-      "games": 13,
+      "games": 12,
       "wins": 6
      },
      {
@@ -12254,7 +12249,7 @@
       8321,
       8347
      ],
-     "games": 29,
+     "games": 28,
      "wins": 17
     },
     "spells": {
@@ -12262,7 +12257,7 @@
       4,
       21
      ],
-     "games": 37,
+     "games": 35,
      "wins": 20
     }
    },
@@ -12330,23 +12325,23 @@
   },
   "Vayne": {
    "TOP": {
-    "games": 67,
-    "wins": 36,
+    "games": 65,
+    "wins": 34,
     "items": [
      {
       "id": 3078,
-      "games": 34,
-      "wins": 21
+      "games": 33,
+      "wins": 20
      },
      {
       "id": 3124,
-      "games": 24,
-      "wins": 13
+      "games": 23,
+      "wins": 12
      },
      {
       "id": 3095,
-      "games": 22,
-      "wins": 14
+      "games": 21,
+      "wins": 13
      },
      {
       "id": 6672,
@@ -12355,13 +12350,13 @@
      },
      {
       "id": 3302,
-      "games": 12,
-      "wins": 7
+      "games": 11,
+      "wins": 6
      },
      {
       "id": 3153,
-      "games": 12,
-      "wins": 6
+      "games": 11,
+      "wins": 5
      }
     ],
     "boots": null,
@@ -12378,21 +12373,21 @@
       8429,
       8451
      ],
-     "games": 31,
-     "wins": 15
+     "games": 30,
+     "wins": 14
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 36,
-     "wins": 16
+     "games": 35,
+     "wins": 15
     }
    },
    "BOTTOM": {
-    "games": 26,
-    "wins": 9,
+    "games": 25,
+    "wins": 8,
     "items": [
      {
       "id": 6672,
@@ -12410,19 +12405,19 @@
       "wins": 4
      },
      {
-      "id": 3095,
-      "games": 9,
-      "wins": 2
-     },
-     {
       "id": 3078,
       "games": 8,
       "wins": 3
      },
      {
+      "id": 3095,
+      "games": 8,
+      "wins": 1
+     },
+     {
       "id": 3031,
-      "games": 6,
-      "wins": 3
+      "games": 5,
+      "wins": 2
      }
     ],
     "boots": null,
@@ -12454,38 +12449,38 @@
   },
   "Velkoz": {
    "BOTTOM": {
-    "games": 121,
-    "wins": 63,
+    "games": 112,
+    "wins": 58,
     "items": [
      {
       "id": 2503,
-      "games": 108,
-      "wins": 58
+      "games": 100,
+      "wins": 53
      },
      {
       "id": 4645,
-      "games": 89,
-      "wins": 47
+      "games": 84,
+      "wins": 44
      },
      {
       "id": 3157,
-      "games": 34,
-      "wins": 17
-     },
-     {
-      "id": 3089,
-      "games": 31,
+      "games": 33,
       "wins": 16
      },
      {
+      "id": 3089,
+      "games": 27,
+      "wins": 13
+     },
+     {
       "id": 4628,
-      "games": 23,
+      "games": 22,
       "wins": 12
      },
      {
-      "id": 3102,
+      "id": 6655,
       "games": 9,
-      "wins": 5
+      "wins": 3
      }
     ],
     "boots": null,
@@ -12502,25 +12497,25 @@
       8017,
       9105
      ],
-     "games": 118,
-     "wins": 61
+     "games": 109,
+     "wins": 56
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 112,
-     "wins": 56
+     "games": 103,
+     "wins": 51
     }
    },
    "UTILITY": {
-    "games": 26,
+    "games": 24,
     "wins": 14,
     "items": [
      {
       "id": 4628,
-      "games": 11,
+      "games": 10,
       "wins": 6
      },
      {
@@ -12534,19 +12529,19 @@
       "wins": 4
      },
      {
-      "id": 2503,
-      "games": 5,
-      "wins": 2
-     },
-     {
       "id": 6655,
       "games": 4,
       "wins": 3
      },
      {
-      "id": 4645,
+      "id": 2503,
+      "games": 3,
+      "wins": 2
+     },
+     {
+      "id": 3157,
       "games": 2,
-      "wins": 1
+      "wins": 2
      }
     ],
     "boots": null,
@@ -12563,7 +12558,7 @@
       8017,
       9105
      ],
-     "games": 10,
+     "games": 9,
      "wins": 5
     },
     "spells": {
@@ -12571,7 +12566,7 @@
       4,
       7
      ],
-     "games": 26,
+     "games": 24,
      "wins": 14
     }
    }
@@ -12639,32 +12634,32 @@
     }
    },
    "MIDDLE": {
-    "games": 95,
+    "games": 93,
     "wins": 53,
     "items": [
      {
       "id": 4646,
-      "games": 61,
+      "games": 59,
       "wins": 33
      },
      {
       "id": 4645,
-      "games": 45,
+      "games": 44,
       "wins": 29
      },
      {
       "id": 2503,
-      "games": 32,
+      "games": 31,
       "wins": 17
-     },
-     {
-      "id": 3089,
-      "games": 24,
-      "wins": 15
      },
      {
       "id": 3157,
       "games": 23,
+      "wins": 15
+     },
+     {
+      "id": 3089,
+      "games": 22,
       "wins": 15
      },
      {
@@ -12675,7 +12670,7 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 88,
+     "games": 86,
      "wins": 48
     },
     "runes": {
@@ -12691,7 +12686,7 @@
       8017,
       9105
      ],
-     "games": 42,
+     "games": 41,
      "wins": 24
     },
     "spells": {
@@ -12699,35 +12694,35 @@
       4,
       14
      ],
-     "games": 58,
+     "games": 56,
      "wins": 35
     }
    }
   },
   "Vi": {
    "JUNGLE": {
-    "games": 131,
-    "wins": 61,
+    "games": 127,
+    "wins": 58,
     "items": [
      {
       "id": 3078,
-      "games": 123,
-      "wins": 61
+      "games": 119,
+      "wins": 58
      },
      {
       "id": 3071,
-      "games": 95,
-      "wins": 48
+      "games": 92,
+      "wins": 46
      },
      {
       "id": 6333,
-      "games": 49,
-      "wins": 22
+      "games": 48,
+      "wins": 21
      },
      {
       "id": 3026,
-      "games": 36,
-      "wins": 21
+      "games": 35,
+      "wins": 20
      },
      {
       "id": 3156,
@@ -12754,42 +12749,42 @@
       8304,
       8347
      ],
-     "games": 126,
-     "wins": 60
+     "games": 122,
+     "wins": 57
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 131,
-     "wins": 61
+     "games": 127,
+     "wins": 58
     }
    }
   },
   "Viego": {
    "JUNGLE": {
-    "games": 125,
+    "games": 123,
     "wins": 59,
     "items": [
      {
       "id": 6672,
-      "games": 87,
+      "games": 86,
       "wins": 41
      },
      {
       "id": 6673,
-      "games": 75,
+      "games": 74,
       "wins": 41
      },
      {
       "id": 6676,
-      "games": 74,
+      "games": 72,
       "wins": 34
      },
      {
       "id": 3036,
-      "games": 52,
+      "games": 50,
       "wins": 26
      },
      {
@@ -12817,7 +12812,7 @@
       8304,
       8347
      ],
-     "games": 79,
+     "games": 78,
      "wins": 34
     },
     "spells": {
@@ -12825,20 +12820,20 @@
       4,
       11
      ],
-     "games": 125,
+     "games": 123,
      "wins": 59
     }
    }
   },
   "Viktor": {
    "BOTTOM": {
-    "games": 76,
-    "wins": 41,
+    "games": 74,
+    "wins": 39,
     "items": [
      {
       "id": 2503,
-      "games": 71,
-      "wins": 38
+      "games": 69,
+      "wins": 36
      },
      {
       "id": 4645,
@@ -12846,14 +12841,14 @@
       "wins": 18
      },
      {
-      "id": 3100,
-      "games": 18,
-      "wins": 8
-     },
-     {
       "id": 3135,
       "games": 17,
       "wins": 10
+     },
+     {
+      "id": 3100,
+      "games": 16,
+      "wins": 6
      },
      {
       "id": 3157,
@@ -12862,8 +12857,8 @@
      },
      {
       "id": 3089,
-      "games": 13,
-      "wins": 7
+      "games": 12,
+      "wins": 6
      }
     ],
     "boots": null,
@@ -12880,57 +12875,57 @@
       8017,
       9105
      ],
-     "games": 52,
-     "wins": 30
+     "games": 51,
+     "wins": 29
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 57,
-     "wins": 34
+     "games": 56,
+     "wins": 33
     }
    },
    "MIDDLE": {
-    "games": 178,
-    "wins": 83,
+    "games": 170,
+    "wins": 79,
     "items": [
      {
       "id": 2503,
-      "games": 149,
-      "wins": 71
+      "games": 141,
+      "wins": 67
      },
      {
       "id": 3157,
-      "games": 47,
+      "games": 46,
       "wins": 20
      },
      {
       "id": 3152,
-      "games": 46,
+      "games": 45,
       "wins": 26
      },
      {
       "id": 3089,
-      "games": 36,
+      "games": 35,
       "wins": 20
      },
      {
       "id": 3100,
-      "games": 32,
-      "wins": 13
+      "games": 29,
+      "wins": 11
      },
      {
       "id": 4645,
-      "games": 30,
-      "wins": 15
+      "games": 28,
+      "wins": 14
      }
     ],
     "boots": {
      "id": 3171,
-     "games": 81,
-     "wins": 33
+     "games": 75,
+     "wins": 30
     },
     "runes": {
      "primary": 8200,
@@ -12945,16 +12940,16 @@
       8401,
       8473
      ],
-     "games": 89,
-     "wins": 40
+     "games": 83,
+     "wins": 37
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 160,
-     "wins": 77
+     "games": 154,
+     "wins": 74
     }
    }
   },
@@ -13025,13 +13020,13 @@
     }
    },
    "BOTTOM": {
-    "games": 42,
-    "wins": 22,
+    "games": 39,
+    "wins": 20,
     "items": [
      {
       "id": 4646,
-      "games": 37,
-      "wins": 18
+      "games": 35,
+      "wins": 16
      },
      {
       "id": 6653,
@@ -13040,18 +13035,18 @@
      },
      {
       "id": 3135,
-      "games": 18,
-      "wins": 9
+      "games": 17,
+      "wins": 8
      },
      {
       "id": 3089,
-      "games": 16,
-      "wins": 10
+      "games": 13,
+      "wins": 8
      },
      {
       "id": 4633,
-      "games": 11,
-      "wins": 3
+      "games": 9,
+      "wins": 2
      },
      {
       "id": 3157,
@@ -13073,26 +13068,26 @@
       8017,
       9105
      ],
-     "games": 41,
-     "wins": 21
+     "games": 39,
+     "wins": 20
     },
     "spells": {
      "ids": [
       4,
       6
      ],
-     "games": 40,
-     "wins": 20
+     "games": 37,
+     "wins": 18
     }
    },
    "TOP": {
-    "games": 35,
-    "wins": 19,
+    "games": 32,
+    "wins": 17,
     "items": [
      {
       "id": 4646,
-      "games": 26,
-      "wins": 14
+      "games": 23,
+      "wins": 12
      },
      {
       "id": 3089,
@@ -13106,8 +13101,8 @@
      },
      {
       "id": 4633,
-      "games": 11,
-      "wins": 7
+      "games": 10,
+      "wins": 6
      },
      {
       "id": 4629,
@@ -13142,14 +13137,14 @@
       4,
       6
      ],
-     "games": 17,
+     "games": 16,
      "wins": 9
     }
    }
   },
   "Xayah": {
    "BOTTOM": {
-    "games": 114,
+    "games": 113,
     "wins": 56,
     "items": [
      {
@@ -13159,12 +13154,12 @@
      },
      {
       "id": 3031,
-      "games": 75,
+      "games": 74,
       "wins": 38
      },
      {
       "id": 3032,
-      "games": 68,
+      "games": 67,
       "wins": 36
      },
      {
@@ -13273,32 +13268,32 @@
     }
    },
    "MIDDLE": {
-    "games": 66,
-    "wins": 37,
+    "games": 64,
+    "wins": 36,
     "items": [
      {
       "id": 6655,
-      "games": 55,
-      "wins": 31
+      "games": 53,
+      "wins": 30
      },
      {
       "id": 4628,
-      "games": 26,
-      "wins": 17
+      "games": 25,
+      "wins": 16
      },
      {
       "id": 4645,
-      "games": 24,
+      "games": 23,
       "wins": 15
      },
      {
       "id": 4646,
-      "games": 23,
-      "wins": 14
+      "games": 22,
+      "wins": 13
      },
      {
       "id": 3089,
-      "games": 15,
+      "games": 14,
       "wins": 6
      },
      {
@@ -13309,8 +13304,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 65,
-     "wins": 37
+     "games": 63,
+     "wins": 36
     },
     "runes": {
      "primary": 8200,
@@ -13325,8 +13320,8 @@
       8009,
       8017
      ],
-     "games": 50,
-     "wins": 28
+     "games": 48,
+     "wins": 27
     },
     "spells": {
      "ids": [
@@ -13340,33 +13335,33 @@
   },
   "XinZhao": {
    "JUNGLE": {
-    "games": 94,
-    "wins": 45,
+    "games": 85,
+    "wins": 40,
     "items": [
      {
       "id": 3748,
-      "games": 81,
-      "wins": 40
+      "games": 73,
+      "wins": 36
      },
      {
       "id": 3071,
-      "games": 63,
-      "wins": 32
+      "games": 55,
+      "wins": 28
      },
      {
       "id": 6333,
-      "games": 44,
-      "wins": 23
+      "games": 40,
+      "wins": 20
      },
      {
       "id": 3065,
-      "games": 12,
-      "wins": 6
+      "games": 11,
+      "wins": 5
      },
      {
       "id": 3026,
-      "games": 11,
-      "wins": 8
+      "games": 9,
+      "wins": 6
      },
      {
       "id": 3156,
@@ -13388,53 +13383,53 @@
       8304,
       8347
      ],
-     "games": 90,
-     "wins": 43
+     "games": 81,
+     "wins": 38
     },
     "spells": {
      "ids": [
       4,
       11
      ],
-     "games": 94,
-     "wins": 45
+     "games": 85,
+     "wins": 40
     }
    }
   },
   "Yasuo": {
    "MIDDLE": {
-    "games": 150,
-    "wins": 68,
+    "games": 143,
+    "wins": 66,
     "items": [
      {
       "id": 6673,
-      "games": 127,
-      "wins": 59
+      "games": 122,
+      "wins": 57
      },
      {
       "id": 3031,
-      "games": 95,
-      "wins": 46
+      "games": 92,
+      "wins": 44
      },
      {
       "id": 6333,
-      "games": 51,
-      "wins": 26
+      "games": 48,
+      "wins": 24
      },
      {
       "id": 3095,
-      "games": 24,
+      "games": 22,
       "wins": 13
      },
      {
       "id": 3036,
-      "games": 20,
+      "games": 19,
       "wins": 10
      },
      {
       "id": 3026,
-      "games": 11,
-      "wins": 6
+      "games": 10,
+      "wins": 5
      }
     ],
     "boots": {
@@ -13455,41 +13450,41 @@
       8401,
       8473
      ],
-     "games": 117,
-     "wins": 51
+     "games": 111,
+     "wins": 49
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 112,
-     "wins": 50
+     "games": 106,
+     "wins": 48
     }
    },
    "BOTTOM": {
-    "games": 107,
-    "wins": 56,
+    "games": 106,
+    "wins": 55,
     "items": [
      {
       "id": 6673,
-      "games": 89,
-      "wins": 49
+      "games": 88,
+      "wins": 48
      },
      {
       "id": 3031,
-      "games": 70,
-      "wins": 35
+      "games": 69,
+      "wins": 34
      },
      {
       "id": 6333,
-      "games": 38,
-      "wins": 21
+      "games": 37,
+      "wins": 20
      },
      {
       "id": 3095,
-      "games": 22,
-      "wins": 13
+      "games": 21,
+      "wins": 12
      },
      {
       "id": 3026,
@@ -13516,8 +13511,8 @@
       8401,
       8444
      ],
-     "games": 101,
-     "wins": 53
+     "games": 100,
+     "wins": 52
     },
     "spells": {
      "ids": [
@@ -13592,27 +13587,27 @@
   },
   "Yone": {
    "TOP": {
-    "games": 183,
-    "wins": 90,
+    "games": 173,
+    "wins": 87,
     "items": [
      {
       "id": 6673,
-      "games": 160,
-      "wins": 80
+      "games": 150,
+      "wins": 77
      },
      {
       "id": 3031,
-      "games": 110,
-      "wins": 59
+      "games": 101,
+      "wins": 56
      },
      {
       "id": 6333,
-      "games": 48,
+      "games": 47,
       "wins": 21
      },
      {
       "id": 3153,
-      "games": 46,
+      "games": 44,
       "wins": 19
      },
      {
@@ -13621,9 +13616,9 @@
       "wins": 10
      },
      {
-      "id": 3139,
+      "id": 3095,
       "games": 10,
-      "wins": 6
+      "wins": 5
      }
     ],
     "boots": null,
@@ -13640,35 +13635,35 @@
       8444,
       8451
      ],
-     "games": 168,
-     "wins": 82
+     "games": 158,
+     "wins": 79
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 125,
-     "wins": 61
+     "games": 116,
+     "wins": 59
     }
    },
    "BOTTOM": {
-    "games": 22,
+    "games": 21,
     "wins": 9,
     "items": [
      {
       "id": 6673,
-      "games": 19,
+      "games": 18,
       "wins": 9
      },
      {
       "id": 3031,
-      "games": 16,
+      "games": 15,
       "wins": 7
      },
      {
       "id": 6333,
-      "games": 6,
+      "games": 5,
       "wins": 2
      },
      {
@@ -13701,7 +13696,7 @@
       8444,
       8451
      ],
-     "games": 20,
+     "games": 19,
      "wins": 9
     },
     "spells": {
@@ -13709,43 +13704,43 @@
       3,
       4
      ],
-     "games": 21,
+     "games": 20,
      "wins": 9
     }
    },
    "MIDDLE": {
-    "games": 257,
-    "wins": 142,
+    "games": 248,
+    "wins": 137,
     "items": [
      {
       "id": 6673,
-      "games": 239,
-      "wins": 135
+      "games": 231,
+      "wins": 131
      },
      {
       "id": 3031,
-      "games": 190,
-      "wins": 111
+      "games": 184,
+      "wins": 108
      },
      {
       "id": 6333,
-      "games": 102,
+      "games": 101,
       "wins": 64
      },
      {
       "id": 3036,
-      "games": 23,
-      "wins": 11
+      "games": 22,
+      "wins": 10
      },
      {
       "id": 3095,
-      "games": 23,
+      "games": 22,
       "wins": 11
      },
      {
       "id": 3153,
-      "games": 22,
-      "wins": 12
+      "games": 21,
+      "wins": 11
      }
     ],
     "boots": null,
@@ -13762,27 +13757,27 @@
       8444,
       8451
      ],
-     "games": 170,
-     "wins": 91
+     "games": 163,
+     "wins": 87
     },
     "spells": {
      "ids": [
       3,
       4
      ],
-     "games": 142,
-     "wins": 75
+     "games": 137,
+     "wins": 72
     }
    }
   },
   "Yorick": {
    "TOP": {
-    "games": 48,
+    "games": 46,
     "wins": 22,
     "items": [
      {
       "id": 3078,
-      "games": 42,
+      "games": 40,
       "wins": 20
      },
      {
@@ -13791,13 +13786,13 @@
       "wins": 9
      },
      {
-      "id": 3053,
+      "id": 3181,
       "games": 11,
       "wins": 5
      },
      {
-      "id": 3181,
-      "games": 11,
+      "id": 3053,
+      "games": 10,
       "wins": 5
      },
      {
@@ -13833,44 +13828,44 @@
       4,
       12
      ],
-     "games": 37,
+     "games": 36,
      "wins": 18
     }
    }
   },
   "Yunara": {
    "BOTTOM": {
-    "games": 387,
-    "wins": 190,
+    "games": 374,
+    "wins": 183,
     "items": [
      {
       "id": 3085,
-      "games": 339,
-      "wins": 176
-     },
-     {
-      "id": 3032,
-      "games": 240,
-      "wins": 123
+      "games": 328,
+      "wins": 169
      },
      {
       "id": 3031,
-      "games": 238,
-      "wins": 143
+      "games": 230,
+      "wins": 137
+     },
+     {
+      "id": 3032,
+      "games": 230,
+      "wins": 116
      },
      {
       "id": 3036,
-      "games": 144,
-      "wins": 82
+      "games": 139,
+      "wins": 78
      },
      {
       "id": 6672,
-      "games": 108,
+      "games": 106,
       "wins": 48
      },
      {
       "id": 2523,
-      "games": 81,
+      "games": 79,
       "wins": 49
      }
     ],
@@ -13888,32 +13883,32 @@
       8321,
       8347
      ],
-     "games": 366,
-     "wins": 180
+     "games": 354,
+     "wins": 173
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 181,
-     "wins": 89
+     "games": 174,
+     "wins": 85
     }
    }
   },
   "Yuumi": {
    "UTILITY": {
-    "games": 46,
+    "games": 44,
     "wins": 19,
     "items": [
      {
       "id": 3504,
-      "games": 30,
+      "games": 28,
       "wins": 13
      },
      {
       "id": 3222,
-      "games": 27,
+      "games": 26,
       "wins": 11
      },
      {
@@ -13951,7 +13946,7 @@
       8453,
       8463
      ],
-     "games": 31,
+     "games": 30,
      "wins": 13
     },
     "spells": {
@@ -13959,25 +13954,25 @@
       3,
       7
      ],
-     "games": 42,
+     "games": 40,
      "wins": 19
     }
    }
   },
   "Zaahen": {
    "TOP": {
-    "games": 103,
-    "wins": 52,
+    "games": 96,
+    "wins": 48,
     "items": [
      {
       "id": 3078,
-      "games": 74,
-      "wins": 36
+      "games": 68,
+      "wins": 33
      },
      {
       "id": 6631,
-      "games": 60,
-      "wins": 31
+      "games": 55,
+      "wins": 29
      },
      {
       "id": 6333,
@@ -13986,8 +13981,8 @@
      },
      {
       "id": 3071,
-      "games": 21,
-      "wins": 14
+      "games": 20,
+      "wins": 13
      },
      {
       "id": 3156,
@@ -14014,30 +14009,30 @@
       8345,
       8347
      ],
-     "games": 35,
-     "wins": 21
+     "games": 31,
+     "wins": 19
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 58,
-     "wins": 38
+     "games": 53,
+     "wins": 34
     }
    },
    "JUNGLE": {
-    "games": 23,
+    "games": 22,
     "wins": 12,
     "items": [
      {
       "id": 3078,
-      "games": 19,
+      "games": 18,
       "wins": 9
      },
      {
       "id": 6333,
-      "games": 11,
+      "games": 10,
       "wins": 7
      },
      {
@@ -14068,14 +14063,14 @@
      "primaryRunes": [
       9111,
       9104,
-      8017
+      8299
      ],
      "secondary": 8300,
      "secondaryRunes": [
       8304,
       8347
      ],
-     "games": 18,
+     "games": 17,
      "wins": 9
     },
     "spells": {
@@ -14083,20 +14078,20 @@
       4,
       11
      ],
-     "games": 23,
+     "games": 22,
      "wins": 12
     }
    }
   },
   "Zed": {
    "MIDDLE": {
-    "games": 135,
-    "wins": 61,
+    "games": 130,
+    "wins": 58,
     "items": [
      {
       "id": 6699,
-      "games": 121,
-      "wins": 53
+      "games": 116,
+      "wins": 50
      },
      {
       "id": 6696,
@@ -14104,30 +14099,30 @@
       "wins": 27
      },
      {
-      "id": 6695,
-      "games": 40,
-      "wins": 16
-     },
-     {
       "id": 2520,
-      "games": 40,
-      "wins": 19
-     },
-     {
-      "id": 3036,
-      "games": 31,
+      "games": 38,
       "wins": 17
      },
      {
+      "id": 6695,
+      "games": 37,
+      "wins": 14
+     },
+     {
+      "id": 3036,
+      "games": 28,
+      "wins": 14
+     },
+     {
       "id": 6692,
-      "games": 27,
-      "wins": 15
+      "games": 26,
+      "wins": 14
      }
     ],
     "boots": {
      "id": 3171,
-     "games": 101,
-     "wins": 48
+     "games": 97,
+     "wins": 45
     },
     "runes": {
      "primary": 8100,
@@ -14142,7 +14137,7 @@
       8210,
       8237
      ],
-     "games": 49,
+     "games": 48,
      "wins": 21
     },
     "spells": {
@@ -14150,17 +14145,17 @@
       4,
       14
      ],
-     "games": 112,
-     "wins": 45
+     "games": 109,
+     "wins": 44
     }
    },
    "TOP": {
-    "games": 25,
+    "games": 24,
     "wins": 13,
     "items": [
      {
       "id": 6699,
-      "games": 22,
+      "games": 21,
       "wins": 11
      },
      {
@@ -14175,12 +14170,12 @@
      },
      {
       "id": 6692,
-      "games": 8,
+      "games": 7,
       "wins": 4
      },
      {
       "id": 6695,
-      "games": 8,
+      "games": 7,
       "wins": 5
      },
      {
@@ -14211,40 +14206,40 @@
       4,
       14
      ],
-     "games": 18,
+     "games": 17,
      "wins": 9
     }
    }
   },
   "Zeri": {
    "BOTTOM": {
-    "games": 248,
-    "wins": 121,
+    "games": 240,
+    "wins": 116,
     "items": [
      {
       "id": 3085,
-      "games": 205,
-      "wins": 104
+      "games": 198,
+      "wins": 99
      },
      {
       "id": 3031,
-      "games": 167,
-      "wins": 96
+      "games": 163,
+      "wins": 93
      },
      {
       "id": 3032,
-      "games": 136,
+      "games": 135,
       "wins": 67
      },
      {
       "id": 3095,
-      "games": 106,
-      "wins": 51
+      "games": 99,
+      "wins": 46
      },
      {
       "id": 3036,
-      "games": 92,
-      "wins": 54
+      "games": 86,
+      "wins": 50
      },
      {
       "id": 3033,
@@ -14266,48 +14261,48 @@
       8321,
       8347
      ],
-     "games": 169,
-     "wins": 85
+     "games": 164,
+     "wins": 81
     },
     "spells": {
      "ids": [
       4,
       21
      ],
-     "games": 124,
-     "wins": 65
+     "games": 121,
+     "wins": 64
     }
    }
   },
   "Ziggs": {
    "BOTTOM": {
-    "games": 75,
-    "wins": 41,
+    "games": 72,
+    "wins": 39,
     "items": [
      {
       "id": 4645,
-      "games": 53,
-      "wins": 29
+      "games": 51,
+      "wins": 28
      },
      {
       "id": 6655,
-      "games": 44,
-      "wins": 24
+      "games": 43,
+      "wins": 23
      },
      {
       "id": 3089,
-      "games": 35,
-      "wins": 18
+      "games": 33,
+      "wins": 16
      },
      {
       "id": 2503,
-      "games": 32,
-      "wins": 18
+      "games": 30,
+      "wins": 17
      },
      {
       "id": 3135,
-      "games": 14,
-      "wins": 8
+      "games": 13,
+      "wins": 7
      },
      {
       "id": 3157,
@@ -14329,23 +14324,23 @@
       8017,
       9105
      ],
-     "games": 41,
-     "wins": 22
+     "games": 40,
+     "wins": 21
     },
     "spells": {
      "ids": [
       4,
       12
      ],
-     "games": 74,
-     "wins": 40
+     "games": 71,
+     "wins": 38
     }
    }
   },
   "Zilean": {
    "UTILITY": {
-    "games": 61,
-    "wins": 29,
+    "games": 60,
+    "wins": 28,
     "items": [
      {
       "id": 3190,
@@ -14354,8 +14349,8 @@
      },
      {
       "id": 3109,
-      "games": 26,
-      "wins": 14
+      "games": 25,
+      "wins": 13
      },
      {
       "id": 2065,
@@ -14364,8 +14359,8 @@
      },
      {
       "id": 3222,
-      "games": 15,
-      "wins": 8
+      "games": 14,
+      "wins": 7
      },
      {
       "id": 2524,
@@ -14468,12 +14463,12 @@
     }
    },
    "MIDDLE": {
-    "games": 132,
-    "wins": 58,
+    "games": 129,
+    "wins": 57,
     "items": [
      {
       "id": 6655,
-      "games": 96,
+      "games": 95,
       "wins": 44
      },
      {
@@ -14483,12 +14478,12 @@
      },
      {
       "id": 4646,
-      "games": 36,
+      "games": 35,
       "wins": 16
      },
      {
       "id": 4628,
-      "games": 31,
+      "games": 30,
       "wins": 8
      },
      {
@@ -14504,8 +14499,8 @@
     ],
     "boots": {
      "id": 3175,
-     "games": 97,
-     "wins": 44
+     "games": 94,
+     "wins": 43
     },
     "runes": {
      "primary": 8100,
@@ -14528,8 +14523,8 @@
       4,
       14
      ],
-     "games": 115,
-     "wins": 55
+     "games": 113,
+     "wins": 54
     }
    },
    "UTILITY": {
@@ -14596,13 +14591,13 @@
   },
   "Zyra": {
    "JUNGLE": {
-    "games": 155,
-    "wins": 76,
+    "games": 152,
+    "wins": 75,
     "items": [
      {
       "id": 6653,
-      "games": 154,
-      "wins": 76
+      "games": 151,
+      "wins": 75
      },
      {
       "id": 3157,
@@ -14611,7 +14606,7 @@
      },
      {
       "id": 4645,
-      "games": 63,
+      "games": 62,
       "wins": 33
      },
      {
@@ -14621,13 +14616,13 @@
      },
      {
       "id": 3116,
-      "games": 27,
+      "games": 26,
       "wins": 10
      },
      {
       "id": 2503,
-      "games": 21,
-      "wins": 11
+      "games": 20,
+      "wins": 10
      }
     ],
     "boots": null,
@@ -14644,7 +14639,7 @@
       8017,
       9105
      ],
-     "games": 109,
+     "games": 108,
      "wins": 52
     },
     "spells": {
@@ -14652,8 +14647,8 @@
       4,
       11
      ],
-     "games": 155,
-     "wins": 76
+     "games": 152,
+     "wins": 75
     }
    }
   }
